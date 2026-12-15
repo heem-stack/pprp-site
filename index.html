@@ -111,6 +111,7 @@ a { color: var(--blue); }
 .site-header {
   background: var(--navy);
   border-bottom: 4px solid var(--blue);
+  overflow-x: hidden;
 }
 .header-inner {
   max-width: var(--container);
@@ -3066,7 +3067,9 @@ button.service-index-item:hover .si-title { color: var(--blue); }
       }
 
       form.hidden = true;
-      document.getElementById('contact-success').hidden = false;
+      var successEl = document.getElementById('contact-success');
+      successEl.removeAttribute('hidden');
+      successEl.style.display = 'block';
     }
 
     // Initialize first page
