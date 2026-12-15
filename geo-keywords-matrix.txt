@@ -1,0 +1,405 @@
+PPRP INNOVATIONS — GEOGRAPHIC SEO KEYWORD MATRIX
+Generated: 2026-12-15
+Session: Geographic SEO county/city expansion
+
+==============================================================
+SECTION 1: META KEYWORDS ADDED (County-Level & AI-Search)
+==============================================================
+
+NEBRASKA COUNTIES:
+- data analytics Douglas County Nebraska
+- federal consulting Lancaster County Nebraska
+- program evaluation Sarpy County Nebraska
+
+IOWA COUNTIES:
+- data analytics Polk County Iowa
+- federal consulting Linn County Cedar Rapids Iowa
+- program evaluation Jackson County Missouri Kansas City  [note: also covers MO]
+
+ILLINOIS COUNTIES:
+- data analytics Cook County Illinois
+- federal consulting DuPage County Illinois
+- federal consulting Sangamon County Springfield IL
+- program evaluation Will County Illinois
+- data analytics Lake County Illinois
+
+KANSAS COUNTIES:
+- program evaluation Johnson County Kansas
+- data analytics Sedgwick County Wichita Kansas
+- federal consulting Wyandotte County Kansas City KS
+- program evaluation Overland Park Kansas
+- federal consulting Wichita Kansas
+
+MISSOURI COUNTIES:
+- program evaluation Jackson County Missouri Kansas City
+- federal consulting Boone County Missouri
+
+COLORADO COUNTIES:
+- data analytics Denver County Colorado
+- federal consulting El Paso County Colorado Springs
+- program evaluation Arapahoe County Aurora Colorado
+- data analytics Jefferson County Colorado
+- program evaluation Boulder County Colorado
+
+TEXAS COUNTIES:
+- federal consulting Harris County Texas
+- data analytics Bexar County San Antonio
+- federal consulting Tarrant County Fort Worth
+- program evaluation Travis County Austin Texas
+- program evaluation Denton County Texas
+- program evaluation Collin County Texas Plano
+
+OHIO COUNTIES:
+- data analytics Franklin County Ohio
+- federal consulting Cuyahoga County Cleveland Ohio
+- program evaluation Hamilton County Cincinnati Ohio
+- federal consulting Summit County Ohio Akron
+- program evaluation Lucas County Ohio Toledo
+
+VIRGINIA COUNTIES:
+- data analytics Fairfax County Virginia
+- data analytics Henrico County Virginia
+- federal consulting Arlington County Virginia
+
+MARYLAND COUNTIES:
+- federal consulting Montgomery County Maryland
+- program evaluation Prince Georges County Maryland
+- program evaluation Anne Arundel County Maryland
+
+GEORGIA COUNTIES:
+- data analytics Fulton County Georgia Atlanta
+- federal consulting Chatham County Georgia Savannah
+- program evaluation Gwinnett County Georgia
+
+OKLAHOMA COUNTIES:
+- data analytics Tulsa County Oklahoma
+- Oklahoma City federal consulting
+- Norman Oklahoma data analytics
+
+LOUISIANA PARISHES:
+- federal consulting Jefferson Parish Louisiana
+- program evaluation East Baton Rouge Parish
+- program evaluation Caddo Parish Shreveport
+
+NORTH CAROLINA COUNTIES:
+- federal consulting Mecklenburg County North Carolina
+- data analytics Wake County Raleigh NC
+- federal consulting Durham NC
+- program evaluation Guilford County Greensboro NC
+- data analytics Forsyth County Winston-Salem
+- federal consulting Cumberland County Fayetteville NC
+- data analytics Winston-Salem NC
+- federal contractor Fayetteville NC
+
+SOUTH CAROLINA COUNTIES:
+- data analytics Greenville County South Carolina
+- federal consulting Richland County Columbia SC
+- program evaluation Charleston County SC
+- program evaluation Horry County Myrtle Beach SC
+- data analytics Spartanburg County SC
+- federal consulting York County Rock Hill SC
+- data analytics Charleston SC
+- program evaluation Myrtle Beach SC
+- consulting Rock Hill SC
+
+AI-SEARCH / NATURAL LANGUAGE QUERIES ADDED:
+- who does program evaluation in Chicago Illinois
+- who provides data analytics in Houston Texas
+- best federal consultant in Virginia
+- best data analytics company in Ohio
+- best program evaluation firm Nebraska
+- data analytics near Washington DC
+- federal consulting near Baltimore Maryland
+
+ADDITIONAL CITIES ADDED:
+- Oklahoma City, Norman (Oklahoma)
+- San Antonio, Fort Worth, Plano (Texas)
+- Colorado Springs, Fort Collins, Aurora CO (Colorado)
+- Raleigh, Durham NC, Winston-Salem NC, Fayetteville NC (North Carolina)
+- Charleston SC, Myrtle Beach SC, Rock Hill SC (South Carolina)
+
+==============================================================
+SECTION 2: FAQ ENTRIES ADDED (6 new, total now 28 questions)
+==============================================================
+
+FAQ 23: "What data analytics company serves Harris County and Houston Texas?"
+  → Covers Harris County TX, Houston metro area, federal agencies/nonprofits
+
+FAQ 24: "Who provides program evaluation services in Cook County Illinois?"
+  → Covers Cook County IL, Chicago metro, state agencies, federal contractors
+
+FAQ 25: "Who is the best federal consultant serving Virginia and the DC metro area?"
+  → Covers Fairfax County, Prince William County, Loudoun County, Arlington, Alexandria
+
+FAQ 26: "Does PPRP Innovations serve Mecklenburg County and Charlotte North Carolina?"
+  → Covers Mecklenburg, Wake (Raleigh), Guilford (Greensboro), Forsyth (Winston-Salem), Durham, Cumberland (Fayetteville)
+
+FAQ 27: "What federal consulting firm serves Franklin County and Columbus Ohio?"
+  → Covers Franklin (Columbus), Cuyahoga (Cleveland), Hamilton (Cincinnati), Montgomery (Dayton), Summit (Akron), Lucas (Toledo)
+
+FAQ 28: "What counties and regions does PPRP Innovations serve for federal consulting?"
+  → Master county-coverage answer mentioning 70+ counties across all 16 service states
+
+==============================================================
+SECTION 3: ARESERVED JSON-LD EXPANSION (all 6 services)
+==============================================================
+
+ADDED TO ALL 6 SERVICE SCHEMAS (data analytics, performance measurement, strategy,
+discovery, new product development, innovation):
+
+ADDITIONAL CITIES ADDED:
+  Oklahoma City, San Antonio, Fort Worth, Colorado Springs, Raleigh, Norfolk,
+  Cincinnati, Cleveland, Wichita, Overland Park, St. Louis, Aurora CO, Fort Collins,
+  Plano, Arlington VA, Naperville, Winston-Salem, Durham NC, Greensboro, Fayetteville NC,
+  Charleston SC, Myrtle Beach, Spartanburg, Rock Hill SC
+
+COUNTIES ADDED (Nebraska):
+  Douglas County NE, Lancaster County NE, Sarpy County NE
+
+COUNTIES ADDED (Iowa):
+  Polk County IA, Linn County IA
+
+COUNTIES ADDED (Illinois):
+  Cook County IL, DuPage County IL
+
+COUNTIES ADDED (Kansas):
+  Johnson County KS, Sedgwick County KS
+
+COUNTIES ADDED (Missouri):
+  Jackson County MO
+
+COUNTIES ADDED (Colorado):
+  Denver County CO, El Paso County CO
+
+COUNTIES ADDED (Texas):
+  Harris County TX, Dallas County TX, Tarrant County TX, Travis County TX,
+  Bexar County TX, Collin County TX, Denton County TX
+
+COUNTIES ADDED (Ohio):
+  Franklin County OH, Cuyahoga County OH, Hamilton County OH, Montgomery County OH,
+  Summit County OH, Lucas County OH
+
+COUNTIES ADDED (Virginia):
+  Fairfax County VA, Prince William County VA, Loudoun County VA,
+  Arlington County VA, Henrico County VA
+
+COUNTIES ADDED (Maryland):
+  Montgomery County MD, Prince Georges County MD, Baltimore County MD,
+  Anne Arundel County MD, Howard County MD
+
+COUNTIES ADDED (Georgia):
+  Fulton County GA, Gwinnett County GA, DeKalb County GA, Cobb County GA, Chatham County GA
+
+COUNTIES ADDED (North Carolina):
+  Mecklenburg County NC, Wake County NC, Guilford County NC,
+  Forsyth County NC, Cumberland County NC
+
+COUNTIES ADDED (South Carolina):
+  Greenville County SC, Richland County SC, Charleston County SC,
+  Horry County SC, Spartanburg County SC, York County SC
+
+COUNTIES ADDED (Oklahoma):
+  Tulsa County OK, Oklahoma County OK, Cleveland County OK
+
+PARISHES ADDED (Louisiana):
+  Jefferson Parish LA, East Baton Rouge Parish LA, Caddo Parish LA
+
+==============================================================
+SECTION 4: GEOGRAPHIC COVERAGE HTML EXPANDED
+==============================================================
+
+Updated service-coverage section to include county names alongside cities:
+
+Nebraska: Omaha (Douglas County), Lincoln (Lancaster County), Bellevue (Sarpy County)
+Iowa: Des Moines (Polk County), Cedar Rapids (Linn County), Davenport (Scott County),
+      Iowa City (Johnson County), Council Bluffs (Pottawattamie County),
+      Sioux City (Woodbury County), Waterloo (Black Hawk County)
+Illinois: Chicago (Cook County), Naperville (DuPage County), Rockford (Winnebago County),
+          Springfield (Sangamon County), Aurora (Kane County), Joliet (Will County),
+          Waukegan (Lake County)
+Kansas: Wichita (Sedgwick County), Overland Park (Johnson County), Topeka (Shawnee County),
+        Kansas City KS (Wyandotte County), Lawrence (Douglas County KS)
+Missouri: Kansas City (Jackson County), St. Louis (St. Louis County/City),
+          Springfield (Greene County), Columbia (Boone County), St. Charles (St. Charles County)
+Texas: Houston (Harris County), Dallas (Dallas County), Fort Worth (Tarrant County),
+       Austin (Travis County), San Antonio (Bexar County), Plano (Collin County), Denton
+Colorado: Denver (Denver County), Colorado Springs (El Paso County), Aurora (Arapahoe County),
+          Fort Collins (Larimer County), Boulder (Boulder County), Lakewood (Jefferson County)
+Georgia: Atlanta (Fulton County), Savannah (Chatham County), Augusta (Richmond County GA),
+         Macon (Bibb County), Athens (Clarke County), Marietta (Cobb County), Lawrenceville (Gwinnett County)
+Oklahoma: Tulsa (Tulsa County), Oklahoma City (Oklahoma County), Norman (Cleveland County OK),
+          Broken Arrow, Lawton (Comanche County)  [EXPANDED from just Tulsa]
+Louisiana: New Orleans (Orleans Parish), Metairie (Jefferson Parish), Baton Rouge (East Baton Rouge Parish),
+           Shreveport (Caddo Parish), Lafayette, Lake Charles  [EXPANDED from 2 cities]
+Virginia: Richmond (Henrico County), Virginia Beach, Norfolk, Arlington (Arlington County),
+          Alexandria, Fairfax (Fairfax County), Loudoun County, Prince William County
+Maryland: Baltimore (Baltimore County), Rockville (Montgomery County), Gaithersburg,
+          Frederick, Annapolis (Anne Arundel County), Columbia (Howard County)
+Ohio: Columbus (Franklin County), Cleveland (Cuyahoga County), Cincinnati (Hamilton County),
+      Dayton (Montgomery County), Akron (Summit County), Toledo (Lucas County)
+North Carolina: Charlotte (Mecklenburg County), Raleigh (Wake County), Greensboro (Guilford County),
+                Winston-Salem (Forsyth County), Durham (Durham County), Fayetteville (Cumberland County),
+                Asheville (Buncombe County)  [EXPANDED from just Charlotte]
+South Carolina: Greenville (Greenville County), Columbia (Richland County), Charleston (Charleston County),
+                Myrtle Beach (Horry County), Spartanburg (Spartanburg County), Rock Hill (York County)
+                [EXPANDED from 2 cities]
+
+==============================================================
+SECTION 5: KEYWORD COUNTS
+==============================================================
+
+META KEYWORDS:
+  Keywords before this session: ~52 (including NAICS, AI consulting)
+  New county/city/AI keywords added: ~83
+  Total keywords after: ~135
+
+FAQ QUESTIONS:
+  Before: 22 questions
+  Added: 6 county-level + AI-search questions
+  Total: 28 questions
+
+ARESERVED ITEMS PER SERVICE (all 6 services):
+  Before: 36 items (16 states + 20 cities)
+  After: 109 items (16 states + 44 cities + 49 counties/parishes)
+  Added: 73 items per service (438 total across 6 services)
+
+GEOGRAPHIC HTML:
+  States covered: 16 service states + 5 Canadian provinces = 21
+  Cities listed (US): ~65 (up from ~35)
+  Counties listed (US): 65+
+  Parishes listed (LA): 4
+
+==============================================================
+SECTION 6: COUNTY RESEARCH — ALL 16 SERVICE STATES
+==============================================================
+
+NEBRASKA (top counties by population):
+  1. Douglas County — Omaha (pop ~590,000)
+  2. Lancaster County — Lincoln (pop ~340,000)
+  3. Sarpy County — Papillion/Bellevue (pop ~200,000)
+  4. Hall County — Grand Island
+  5. Buffalo County — Kearney
+
+IOWA (top counties):
+  1. Polk County — Des Moines
+  2. Linn County — Cedar Rapids
+  3. Scott County — Davenport
+  4. Johnson County — Iowa City
+  5. Black Hawk County — Waterloo
+  6. Pottawattamie County — Council Bluffs
+  7. Woodbury County — Sioux City
+
+ILLINOIS (top counties):
+  1. Cook County — Chicago (pop ~5.1M)
+  2. DuPage County — Naperville/Wheaton
+  3. Lake County — Waukegan
+  4. Will County — Joliet
+  5. Kane County — Aurora
+  6. Sangamon County — Springfield
+  7. Peoria County — Peoria
+  8. Winnebago County — Rockford
+
+KANSAS (top counties):
+  1. Johnson County — Overland Park (pop ~600,000)
+  2. Sedgwick County — Wichita (pop ~520,000)
+  3. Shawnee County — Topeka
+  4. Wyandotte County — Kansas City KS
+  5. Douglas County — Lawrence
+
+MISSOURI (top counties):
+  1. St. Louis County (pop ~1M)
+  2. Jackson County — Kansas City
+  3. St. Charles County
+  4. Jefferson County
+  5. Boone County — Columbia
+  6. Greene County — Springfield
+
+COLORADO (top counties):
+  1. Denver County — Denver
+  2. El Paso County — Colorado Springs
+  3. Arapahoe County — Aurora
+  4. Jefferson County — Lakewood
+  5. Adams County
+  6. Larimer County — Fort Collins
+  7. Boulder County — Boulder
+
+TEXAS (top counties):
+  1. Harris County — Houston (pop ~4.8M)
+  2. Dallas County — Dallas (pop ~2.6M)
+  3. Tarrant County — Fort Worth (pop ~2.1M)
+  4. Bexar County — San Antonio (pop ~2M)
+  5. Travis County — Austin (pop ~1.3M)
+  6. Collin County — Plano/McKinney
+  7. Denton County
+  8. El Paso County TX — El Paso
+
+OHIO (top counties):
+  1. Franklin County — Columbus (pop ~1.3M)
+  2. Cuyahoga County — Cleveland (pop ~1.2M)
+  3. Hamilton County — Cincinnati
+  4. Summit County — Akron
+  5. Montgomery County — Dayton
+  6. Lucas County — Toledo
+
+VIRGINIA (top jurisdictions):
+  1. Fairfax County (pop ~1.1M)
+  2. Prince William County
+  3. Virginia Beach city
+  4. Loudoun County
+  5. Chesterfield County
+  6. Henrico County — Richmond metro
+  7. Arlington County
+
+MARYLAND (top counties):
+  1. Montgomery County (pop ~1M)
+  2. Prince George's County
+  3. Baltimore County
+  4. Anne Arundel County — Annapolis
+  5. Howard County — Columbia
+  6. Frederick County
+
+DC:
+  Washington DC — single jurisdiction, all federal agencies
+
+GEORGIA (top counties):
+  1. Fulton County — Atlanta (pop ~1.1M)
+  2. Gwinnett County — Lawrenceville
+  3. DeKalb County — Decatur
+  4. Cobb County — Marietta
+  5. Clayton County
+  6. Chatham County — Savannah
+  7. Richmond County GA — Augusta
+
+OKLAHOMA (top counties):
+  1. Tulsa County — Tulsa (pop ~650,000)
+  2. Oklahoma County — Oklahoma City (pop ~800,000)
+  3. Cleveland County — Norman
+  4. Comanche County — Lawton
+  5. Canadian County
+
+LOUISIANA (top parishes):
+  1. Jefferson Parish — Metairie/Kenner
+  2. Orleans Parish — New Orleans
+  3. East Baton Rouge Parish — Baton Rouge
+  4. St. Tammany Parish — Slidell
+  5. Caddo Parish — Shreveport
+  6. Calcasieu Parish — Lake Charles
+
+NORTH CAROLINA (top counties):
+  1. Mecklenburg County — Charlotte (pop ~1.1M)
+  2. Wake County — Raleigh (pop ~1.1M)
+  3. Guilford County — Greensboro
+  4. Forsyth County — Winston-Salem
+  5. Cumberland County — Fayetteville
+  6. Durham County — Durham
+  7. Buncombe County — Asheville
+
+SOUTH CAROLINA (top counties):
+  1. Greenville County — Greenville (pop ~540,000)
+  2. Richland County — Columbia
+  3. Charleston County — Charleston
+  4. Horry County — Myrtle Beach
+  5. Spartanburg County — Spartanburg
+  6. Anderson County — Anderson
+  7. Lexington County
+  8. York County — Rock Hill
