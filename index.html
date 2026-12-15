@@ -490,6 +490,16 @@ a { color: var(--blue); }
   transition: background 0.1s;
 }
 .service-index-item:hover { background: var(--gray-bg); }
+.service-index-item:focus { outline: 3px solid var(--blue); outline-offset: 2px; background: var(--gray-bg); }
+button.service-index-item {
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  font: inherit;
+  text-align: left;
+  width: 100%;
+  background: var(--white);
+}
 .si-title {
   font-family: 'Merriweather', serif;
   font-weight: 700;
@@ -502,6 +512,7 @@ a { color: var(--blue); }
   text-decoration: none;
 }
 .si-title a:hover { color: var(--blue); text-decoration: underline; }
+button.service-index-item:hover .si-title { color: var(--blue); }
 .si-desc {
   font-size: 14px;
   color: var(--text-muted);
@@ -577,7 +588,7 @@ a { color: var(--blue); }
   align-items: center;
   justify-content: center;
 }
-.phase-content h4 {
+.phase-content h3 {
   font-family: 'Merriweather', serif;
   font-weight: 700;
   font-size: 15px;
@@ -1138,6 +1149,12 @@ a { color: var(--blue); }
     "Strategy and Strategic Planning","Discovery and User Research",
     "New Product and Business Development","Innovation Development"
   ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "areaServed": "US",
+    "availableLanguage": "English"
+  },
   "sameAs": ["https://pprpinnovations.com"]
 }
 </script>
@@ -1382,7 +1399,7 @@ a { color: var(--blue); }
 <header class="site-header" role="banner">
   <div class="header-inner">
     <a class="site-logo" onclick="showPage('page-home');return false;" href="#" aria-label="PPRP Innovations Home">
-      <img src="logo-wordmark.png" alt="PPRP Innovations" class="logo-img">
+      <img src="logo-wordmark.png" alt="PPRP Innovations" class="logo-img" width="160" height="40">
       <div class="logo-divider" aria-hidden="true"></div>
       <span class="logo-tagline">Data Driven Solutions<br>for Evidence Based Results</span>
     </a>
@@ -1390,15 +1407,15 @@ a { color: var(--blue); }
       <span></span><span></span><span></span>
     </button>
     <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
-      <a onclick="showPage('page-home')" class="active">Home</a>
-      <a onclick="showPage('page-data')">Data &amp; Analytics</a>
-      <a onclick="showPage('page-performance')">Performance</a>
-      <a onclick="showPage('page-strategy')">Strategy</a>
-      <a onclick="showPage('page-discovery')">Discovery</a>
-      <a onclick="showPage('page-newproduct')">New Product</a>
-      <a onclick="showPage('page-innovation')">Innovation</a>
-      <a onclick="showPage('page-about')">About</a>
-      <a onclick="showPage('page-contact')" class="nav-cta">Contact Us</a>
+      <a href="#" class="nav-link active" data-page="page-home" onclick="showPage('page-home');return false;" aria-current="page">Home</a>
+      <a href="#" class="nav-link" data-page="page-data" onclick="showPage('page-data');return false;">Data &amp; Analytics</a>
+      <a href="#" class="nav-link" data-page="page-performance" onclick="showPage('page-performance');return false;">Performance</a>
+      <a href="#" class="nav-link" data-page="page-strategy" onclick="showPage('page-strategy');return false;">Strategy</a>
+      <a href="#" class="nav-link" data-page="page-discovery" onclick="showPage('page-discovery');return false;">Discovery</a>
+      <a href="#" class="nav-link" data-page="page-newproduct" onclick="showPage('page-newproduct');return false;">New Product</a>
+      <a href="#" class="nav-link" data-page="page-innovation" onclick="showPage('page-innovation');return false;">Innovation</a>
+      <a href="#" class="nav-link" data-page="page-about" onclick="showPage('page-about');return false;">About</a>
+      <a href="#" class="nav-link nav-cta" data-page="page-contact" onclick="showPage('page-contact');return false;">Contact Us</a>
     </nav>
   </div>
 </header>
@@ -1406,7 +1423,7 @@ a { color: var(--blue); }
 <main id="main-content">
 
 <!-- HOME -->
-<section id="page-home" class="page active" aria-label="Home">
+<section id="page-home" class="page active" aria-hidden="false" aria-label="Home">
 
   <div class="hero">
     <div class="hero-inner">
@@ -1419,7 +1436,7 @@ a { color: var(--blue); }
         </div>
       </div>
       <div class="hero-panel">
-        <h3>Federal Contractor Credentials</h3>
+        <h2>Federal Contractor Credentials</h2>
         <div class="cred-badges">
           <div class="cred-badge">Established 2016</div>
           <div class="cred-badge">Registered in SAM.gov</div>
@@ -1446,30 +1463,30 @@ a { color: var(--blue); }
         <div class="stat-cell"><div class="stat-number">6</div><div class="stat-label">Service Areas</div></div>
       </div>
       <div class="service-index">
-        <div class="service-index-item" onclick="showPage('page-data')">
-          <div class="si-title"><a onclick="showPage('page-data');return false;" href="#">Data Management &amp; Analytics</a></div>
+        <button type="button" class="service-index-item" onclick="showPage('page-data')">
+          <div class="si-title">Data Management &amp; Analytics</div>
           <div class="si-desc">Transform raw data into actionable intelligence with rigorous data governance, analytics, and reporting frameworks built for public-sector requirements.</div>
-        </div>
-        <div class="service-index-item" onclick="showPage('page-performance')">
-          <div class="si-title"><a onclick="showPage('page-performance');return false;" href="#">Performance Measurement &amp; Evaluation</a></div>
+        </button>
+        <button type="button" class="service-index-item" onclick="showPage('page-performance')">
+          <div class="si-title">Performance Measurement &amp; Evaluation</div>
           <div class="si-desc">Design and implement performance measurement systems and program evaluations that demonstrate effectiveness and support continuous improvement.</div>
-        </div>
-        <div class="service-index-item" onclick="showPage('page-strategy')">
-          <div class="si-title"><a onclick="showPage('page-strategy');return false;" href="#">Strategy &amp; Strategic Planning</a></div>
+        </button>
+        <button type="button" class="service-index-item" onclick="showPage('page-strategy')">
+          <div class="si-title">Strategy &amp; Strategic Planning</div>
           <div class="si-desc">Develop comprehensive strategic plans that translate organizational priorities into actionable roadmaps with measurable outcomes.</div>
-        </div>
-        <div class="service-index-item" onclick="showPage('page-discovery')">
-          <div class="si-title"><a onclick="showPage('page-discovery');return false;" href="#">Discovery &amp; User Research</a></div>
+        </button>
+        <button type="button" class="service-index-item" onclick="showPage('page-discovery')">
+          <div class="si-title">Discovery &amp; User Research</div>
           <div class="si-desc">Uncover user and stakeholder needs through systematic discovery and UX research that drives evidence-based program and product decisions.</div>
-        </div>
-        <div class="service-index-item" onclick="showPage('page-newproduct')">
-          <div class="si-title"><a onclick="showPage('page-newproduct');return false;" href="#">New Product &amp; Business Development</a></div>
+        </button>
+        <button type="button" class="service-index-item" onclick="showPage('page-newproduct')">
+          <div class="si-title">New Product &amp; Business Development</div>
           <div class="si-desc">Launch and grow new offerings with structured product development frameworks and federal business development strategies.</div>
-        </div>
-        <div class="service-index-item" onclick="showPage('page-innovation')">
-          <div class="si-title"><a onclick="showPage('page-innovation');return false;" href="#">Innovation Development</a></div>
+        </button>
+        <button type="button" class="service-index-item" onclick="showPage('page-innovation')">
+          <div class="si-title">Innovation Development</div>
           <div class="si-desc">Build the organizational culture and processes needed to generate, develop, and scale innovative solutions to complex public-sector challenges.</div>
-        </div>
+        </button>
       </div>
 
       <h2 style="margin-top:40px;">Who We Serve</h2>
@@ -1496,19 +1513,19 @@ a { color: var(--blue); }
           <ul class="phase-list">
             <li class="phase-item">
               <div class="phase-num">1</div>
-              <div class="phase-content"><h4>Discovery &amp; Assessment</h4><p>Deep-dive analysis of organizational context, stakeholder landscape, and target outcomes to establish an evidence foundation.</p></div>
+              <div class="phase-content"><h3>Discovery &amp; Assessment</h3><p>Deep-dive analysis of organizational context, stakeholder landscape, and target outcomes to establish an evidence foundation.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">2</div>
-              <div class="phase-content"><h4>Strategy &amp; Planning</h4><p>Development of data-driven strategies and actionable roadmaps directly aligned to mission objectives and resource realities.</p></div>
+              <div class="phase-content"><h3>Strategy &amp; Planning</h3><p>Development of data-driven strategies and actionable roadmaps directly aligned to mission objectives and resource realities.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">3</div>
-              <div class="phase-content"><h4>Implementation &amp; Execution</h4><p>Hands-on support through implementation with continuous progress monitoring and adaptive management.</p></div>
+              <div class="phase-content"><h3>Implementation &amp; Execution</h3><p>Hands-on support through implementation with continuous progress monitoring and adaptive management.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">4</div>
-              <div class="phase-content"><h4>Measurement &amp; Evaluation</h4><p>Rigorous evaluation against defined metrics to demonstrate impact and inform continuous program improvement.</p></div>
+              <div class="phase-content"><h3>Measurement &amp; Evaluation</h3><p>Rigorous evaluation against defined metrics to demonstrate impact and inform continuous program improvement.</p></div>
             </li>
           </ul>
         </div>
@@ -1538,7 +1555,7 @@ a { color: var(--blue); }
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      DATA MANAGEMENT & ANALYTICS
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<section id="page-data" class="page" aria-label="Data Management and Analytics">
+<section id="page-data" class="page" aria-hidden="true" aria-label="Data Management and Analytics">
 
   <div class="page-header">
     <div class="page-header-inner">
@@ -1676,7 +1693,7 @@ a { color: var(--blue); }
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      PERFORMANCE MEASUREMENT
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<section id="page-performance" class="page" aria-label="Performance Measurement and Evaluation">
+<section id="page-performance" class="page" aria-hidden="true" aria-label="Performance Measurement and Evaluation">
 
   <div class="page-header">
     <div class="page-header-inner">
@@ -1693,23 +1710,23 @@ a { color: var(--blue); }
       <ul class="phase-list">
         <li class="phase-item">
           <div class="phase-num">1</div>
-          <div class="phase-content"><h4>Program Theory &amp; Logic Model Development</h4><p>Articulate the program's theory of change, map inputs and activities to outputs and outcomes, and establish the logical framework underpinning all measurement activity.</p></div>
+          <div class="phase-content"><h3>Program Theory &amp; Logic Model Development</h3><p>Articulate the program's theory of change, map inputs and activities to outputs and outcomes, and establish the logical framework underpinning all measurement activity.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">2</div>
-          <div class="phase-content"><h4>Indicator Design &amp; Data Collection Planning</h4><p>Select meaningful, measurable indicators aligned to program goals; design data collection instruments and protocols for reliable, consistent data capture.</p></div>
+          <div class="phase-content"><h3>Indicator Design &amp; Data Collection Planning</h3><p>Select meaningful, measurable indicators aligned to program goals; design data collection instruments and protocols for reliable, consistent data capture.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">3</div>
-          <div class="phase-content"><h4>Baseline Measurement &amp; Target Setting</h4><p>Establish baseline performance levels and set evidence-informed targets that reflect program ambition, resource availability, and population context.</p></div>
+          <div class="phase-content"><h3>Baseline Measurement &amp; Target Setting</h3><p>Establish baseline performance levels and set evidence-informed targets that reflect program ambition, resource availability, and population context.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">4</div>
-          <div class="phase-content"><h4>Monitoring, Analysis &amp; Reporting</h4><p>Implement ongoing monitoring systems, conduct regular data analysis, and produce performance reports for internal management and external stakeholders.</p></div>
+          <div class="phase-content"><h3>Monitoring, Analysis &amp; Reporting</h3><p>Implement ongoing monitoring systems, conduct regular data analysis, and produce performance reports for internal management and external stakeholders.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">5</div>
-          <div class="phase-content"><h4>Evaluation &amp; Learning</h4><p>Conduct formal program evaluations &mdash; process, outcome, and impact &mdash; and translate findings into actionable recommendations for continuous improvement.</p></div>
+          <div class="phase-content"><h3>Evaluation &amp; Learning</h3><p>Conduct formal program evaluations &mdash; process, outcome, and impact &mdash; and translate findings into actionable recommendations for continuous improvement.</p></div>
         </li>
       </ul>
     </div>
@@ -1826,7 +1843,7 @@ a { color: var(--blue); }
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      STRATEGY
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<section id="page-strategy" class="page" aria-label="Strategy and Strategic Planning">
+<section id="page-strategy" class="page" aria-hidden="true" aria-label="Strategy and Strategic Planning">
 
   <div class="page-header">
     <div class="page-header-inner">
@@ -1853,19 +1870,19 @@ a { color: var(--blue); }
           <ul class="phase-list">
             <li class="phase-item">
               <div class="phase-num">1</div>
-              <div class="phase-content"><h4>Environmental Scanning &amp; Assessment</h4><p>Comprehensive analysis of internal strengths, external environment, stakeholder landscape, and competitive positioning.</p></div>
+              <div class="phase-content"><h3>Environmental Scanning &amp; Assessment</h3><p>Comprehensive analysis of internal strengths, external environment, stakeholder landscape, and competitive positioning.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">2</div>
-              <div class="phase-content"><h4>Strategic Direction Setting</h4><p>Facilitated stakeholder engagement to define mission clarity, vision articulation, and strategic priority areas.</p></div>
+              <div class="phase-content"><h3>Strategic Direction Setting</h3><p>Facilitated stakeholder engagement to define mission clarity, vision articulation, and strategic priority areas.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">3</div>
-              <div class="phase-content"><h4>Strategy Development &amp; Roadmapping</h4><p>Translation of priorities into goals, objectives, initiatives, and actionable roadmaps with clear accountabilities.</p></div>
+              <div class="phase-content"><h3>Strategy Development &amp; Roadmapping</h3><p>Translation of priorities into goals, objectives, initiatives, and actionable roadmaps with clear accountabilities.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">4</div>
-              <div class="phase-content"><h4>Implementation &amp; Performance Integration</h4><p>Align strategic plan to operational work plans, performance measurement systems, and resource allocation.</p></div>
+              <div class="phase-content"><h3>Implementation &amp; Performance Integration</h3><p>Align strategic plan to operational work plans, performance measurement systems, and resource allocation.</p></div>
             </li>
           </ul>
         </div>
@@ -1971,7 +1988,7 @@ a { color: var(--blue); }
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      DISCOVERY
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<section id="page-discovery" class="page" aria-label="Discovery and User Research">
+<section id="page-discovery" class="page" aria-hidden="true" aria-label="Discovery and User Research">
 
   <div class="page-header">
     <div class="page-header-inner">
@@ -2048,19 +2065,19 @@ a { color: var(--blue); }
       <ul class="phase-list">
         <li class="phase-item">
           <div class="phase-num">1</div>
-          <div class="phase-content"><h4>Before Launching a New Program</h4><p>Validate that your program design aligns with real constituent needs, existing service landscapes, and available evidence before committing resources to full implementation.</p></div>
+          <div class="phase-content"><h3>Before Launching a New Program</h3><p>Validate that your program design aligns with real constituent needs, existing service landscapes, and available evidence before committing resources to full implementation.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">2</div>
-          <div class="phase-content"><h4>Before Major Technology Investments</h4><p>Understand how staff and users actually work before selecting or building systems &mdash; avoiding costly tools that fail adoption because they were built without user insight.</p></div>
+          <div class="phase-content"><h3>Before Major Technology Investments</h3><p>Understand how staff and users actually work before selecting or building systems &mdash; avoiding costly tools that fail adoption because they were built without user insight.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">3</div>
-          <div class="phase-content"><h4>Before Policy Changes Affecting Constituents</h4><p>Surface how proposed policy changes will affect the people they serve, identify unintended consequences early, and build stakeholder credibility through inclusive engagement.</p></div>
+          <div class="phase-content"><h3>Before Policy Changes Affecting Constituents</h3><p>Surface how proposed policy changes will affect the people they serve, identify unintended consequences early, and build stakeholder credibility through inclusive engagement.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">4</div>
-          <div class="phase-content"><h4>After Program Underperformance Is Identified</h4><p>Diagnose the root causes of performance gaps through structured discovery &mdash; distinguishing design failures, implementation breakdowns, and contextual factors before redesigning.</p></div>
+          <div class="phase-content"><h3>After Program Underperformance Is Identified</h3><p>Diagnose the root causes of performance gaps through structured discovery &mdash; distinguishing design failures, implementation breakdowns, and contextual factors before redesigning.</p></div>
         </li>
       </ul>
     </div>
@@ -2091,7 +2108,7 @@ a { color: var(--blue); }
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      NEW PRODUCT
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<section id="page-newproduct" class="page" aria-label="New Product and Business Development">
+<section id="page-newproduct" class="page" aria-hidden="true" aria-label="New Product and Business Development">
 
   <div class="page-header">
     <div class="page-header-inner">
@@ -2230,7 +2247,7 @@ a { color: var(--blue); }
 <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      INNOVATION
 â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<section id="page-innovation" class="page" aria-label="Innovation Development">
+<section id="page-innovation" class="page" aria-hidden="true" aria-label="Innovation Development">
 
   <div class="page-header">
     <div class="page-header-inner">
@@ -2247,15 +2264,15 @@ a { color: var(--blue); }
       <ul class="phase-list">
         <li class="phase-item">
           <div class="phase-num">1</div>
-          <div class="phase-content"><h4>Innovation Culture Assessment &amp; Foundation</h4><p>Assess organizational readiness for innovation, identify cultural barriers and enablers, and build the foundational structures &mdash; governance, processes, incentives &mdash; that support systematic innovation.</p></div>
+          <div class="phase-content"><h3>Innovation Culture Assessment &amp; Foundation</h3><p>Assess organizational readiness for innovation, identify cultural barriers and enablers, and build the foundational structures &mdash; governance, processes, incentives &mdash; that support systematic innovation.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">2</div>
-          <div class="phase-content"><h4>Ideation &amp; Concept Development</h4><p>Facilitate structured ideation processes that generate high-quality solution concepts, apply design thinking methodologies, and prioritize opportunities based on impact potential and feasibility.</p></div>
+          <div class="phase-content"><h3>Ideation &amp; Concept Development</h3><p>Facilitate structured ideation processes that generate high-quality solution concepts, apply design thinking methodologies, and prioritize opportunities based on impact potential and feasibility.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">3</div>
-          <div class="phase-content"><h4>Implementation &amp; Scale</h4><p>Develop implementation roadmaps, build pilot programs, establish learning loops, and create the systems needed to scale successful innovations across the organization.</p></div>
+          <div class="phase-content"><h3>Implementation &amp; Scale</h3><p>Develop implementation roadmaps, build pilot programs, establish learning loops, and create the systems needed to scale successful innovations across the organization.</p></div>
         </li>
       </ul>
     </div>
@@ -2433,7 +2450,7 @@ a { color: var(--blue); }
       <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
            ABOUT PAGE
       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-      <section id="page-about" class="page" role="main" aria-label="About PPRP Innovations">
+      <section id="page-about" class="page" aria-hidden="true" role="main" aria-label="About PPRP Innovations">
         <div class="page-hero">
           <div class="container">
             <div class="page-hero-content">
@@ -2606,7 +2623,7 @@ a { color: var(--blue); }
       <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
            CONTACT PAGE
       â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-      <section id="page-contact" class="page" role="main" aria-label="Contact PPRP Innovations">
+      <section id="page-contact" class="page" aria-hidden="true" role="main" aria-label="Contact PPRP Innovations">
         <div class="page-hero">
           <div class="container">
             <div class="page-hero-content">
@@ -2984,12 +3001,12 @@ a { color: var(--blue); }
   <script>
     function showPage(id) {
       document.querySelectorAll('.page').forEach(function(p) {
-        p.classList.remove('page-active');
+        p.classList.remove('active');
         p.setAttribute('aria-hidden', 'true');
       });
       var target = document.getElementById(id);
       if (target) {
-        target.classList.add('page-active');
+        target.classList.add('active');
         target.setAttribute('aria-hidden', 'false');
       }
       document.querySelectorAll('.nav-link').forEach(function(a) {
@@ -2998,14 +3015,14 @@ a { color: var(--blue); }
         a.setAttribute('aria-current', active ? 'page' : 'false');
       });
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      document.querySelector('.nav-menu').classList.remove('nav-open');
+      document.querySelector('.site-nav').classList.remove('nav-open');
       document.querySelector('.nav-toggle').setAttribute('aria-expanded', 'false');
       var heading = target && target.querySelector('h1');
       if (heading) { heading.focus(); }
     }
 
     function toggleNav() {
-      var menu = document.querySelector('.nav-menu');
+      var menu = document.querySelector('.site-nav');
       var btn = document.querySelector('.nav-toggle');
       var isOpen = menu.classList.toggle('nav-open');
       btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
