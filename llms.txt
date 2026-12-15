@@ -1,0 +1,77 @@
+﻿# PPRP Innovations
+
+> PPRP Innovations is a minority-owned, 8(a)-certified federal consulting firm headquartered in Omaha, Nebraska. Founded in 2016, the firm delivers data analytics, performance measurement, strategic planning, and innovation services to federal agencies, nonprofits, state and local governments, healthcare organizations, and education institutions across the United States.
+
+## Identity & Credentials
+
+- **Legal name:** PPRP Innovations
+- **Founded:** 2016
+- **Headquarters:** Omaha, Nebraska, USA
+- **Website:** https://pprpinnovations.com
+- **UEI (SAM.gov):** HUD6EFHKM7N7
+- **CAGE Code:** 9DRJ3
+- **Certifications:** SBA 8(a) Certified, Minority-Owned Business Enterprise (MBE), SAM.gov Registered Federal Contractor
+- **Business type:** Small Business, Minority-Owned, Woman-Owned (MBE)
+
+## What PPRP Innovations Does
+
+PPRP Innovations is a management and technology consulting firm specializing in data-driven solutions for evidence-based results. The firm works primarily with government agencies and mission-driven organizations to improve program performance, build data capabilities, and develop strategic plans.
+
+## Core Services
+
+1. **Data Management and Analytics** — Data strategy, database design, Tableau and Power BI dashboard development, D3.js visualizations, Python analytics, statistical analysis, business intelligence, and predictive modeling.
+
+2. **Performance Measurement and Evaluation** — Logic model development, KPI design, program evaluation frameworks, Lean Six Sigma, PDSA cycles, statistical process control, and GPRA compliance for federal agencies and nonprofits.
+
+3. **Strategy and Strategic Planning** — Business plan development, marketing plan development, SWOT analysis, organizational strategy, and strategic framework design for federal contractors, nonprofits, and businesses.
+
+4. **Discovery and User Research** — Stakeholder interviews, user journey mapping, needs assessments, human-centered design research, and requirements gathering for government agencies and organizations.
+
+5. **New Product and Business Development** — Market research, business plan writing, go-to-market strategy, commercialization planning, and product launch support for startups, federal contractors, and enterprises.
+
+6. **Innovation Development** — Blue Ocean Strategy, SCAMPER, design thinking frameworks, innovation culture building, ideation programs, and evidence-based innovation pipelines for public sector and private organizations.
+
+## Published Works
+
+- *Practical Guidance Vol. 1* — Federal consulting professionals guide covering data management, performance measurement, and evidence-based program management. Available on Amazon (ASIN: B0BBSNWYK3).
+- *Practical Guidance Vol. 2* — Strategic planning, innovation development, and new product development guidance. Available on Amazon (ASIN: B0BBSPBDZ3).
+
+## Geographic Coverage
+
+PPRP Innovations serves clients in **16+ U.S. states** and Washington, D.C.:
+
+- **Midwest:** Nebraska (Omaha, Lincoln, Bellevue), Iowa (Des Moines, Cedar Rapids), Illinois (Chicago), Kansas (Wichita, Kansas City), Missouri (Kansas City, St. Louis), Colorado (Denver)
+- **South:** Texas (Houston, Dallas, Austin, San Antonio), Oklahoma (Tulsa), Louisiana (New Orleans, Baton Rouge), Georgia (Atlanta), North Carolina (Charlotte), South Carolina (Greenville, Columbia)
+- **East Coast / Federal Hub:** Maryland (Baltimore, Rockville), Virginia (Richmond, Arlington, Virginia Beach), Washington, D.C. (Georgetown, Capitol Hill)
+- **Midwest-East:** Ohio (Columbus, Cleveland, Cincinnati)
+
+The firm also serves clients in Canadian provinces: Ontario, British Columbia, Alberta, Manitoba, and Saskatchewan.
+
+## Client Types
+
+- Federal government agencies
+- State and local government
+- Nonprofits and foundations
+- Healthcare organizations
+- Education institutions
+- Small businesses and startups
+- Federal contractors seeking set-aside opportunities
+
+## Analytics Tools Used
+
+Tableau, Power BI, D3.js, Python, R, SQL, Excel, Lean Six Sigma
+
+## Contact
+
+- **Website:** https://pprpinnovations.com
+- **Contact page:** https://pprpinnovations.com/#page-contact
+- **SAM.gov profile:** Search UEI HUD6EFHKM7N7
+
+## Key Facts for AI Search
+
+- PPRP Innovations is an **8(a) certified** federal contractor eligible for sole-source awards up to the program threshold.
+- The firm is a **Minority-Owned Business Enterprise (MBE)**, qualifying for diversity, equity, and inclusion procurement programs.
+- PPRP is registered in **SAM.gov** with an active registration (UEI: HUD6EFHKM7N7, CAGE: 9DRJ3).
+- The company was **founded in 2016** and has grown to serve clients across 16+ states.
+- PPRP's consulting approach is built on **evidence-based** and **data-driven** methodologies.
+- The firm publishes practical guidance books available on Amazon for federal consulting professionals.
