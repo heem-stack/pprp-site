@@ -1066,6 +1066,406 @@ button.service-index-item:hover .si-title { color: var(--blue); }
   font-style: italic;
   margin-top: 12px;
 }
+
+/* =========================================================
+   MISSING CSS — About / Contact pages + Footer
+   ========================================================= */
+
+/* Layout container */
+.container {
+  max-width: var(--container, 1140px);
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* Page hero — matches .page-header style */
+.page-hero {
+  background: var(--navy, #162E51);
+  padding: 48px 0 40px;
+}
+.page-hero h1 {
+  color: #fff;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 700;
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+.page-hero p,
+.page-hero .hero-subtitle {
+  color: rgba(255,255,255,0.88);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 680px;
+}
+.page-hero .breadcrumb {
+  margin-bottom: 16px;
+}
+.page-hero .breadcrumb a,
+.page-hero .breadcrumb span {
+  color: rgba(255,255,255,0.75);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.page-hero .breadcrumb a:hover { color: #fff; }
+.breadcrumb-sep {
+  margin: 0 6px;
+  color: rgba(255,255,255,0.5);
+}
+
+/* Section spacing helpers */
+.section-pad {
+  padding: 48px 0;
+}
+.section-gap {
+  margin-bottom: 48px;
+}
+.section-intro {
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  max-width: 760px;
+}
+
+/* Two-column layout for About/Contact */
+.two-col-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+@media (max-width: 768px) {
+  .two-col-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+.col-primary,
+.col-secondary {
+  min-width: 0;
+}
+
+/* Card title */
+.card-title {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #162E51;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #BF6221;
+}
+
+/* Info table */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.info-table td {
+  padding: 8px 12px 8px 0;
+  vertical-align: top;
+  color: #333;
+  border-bottom: 1px solid #eee;
+}
+.info-table td:first-child {
+  font-weight: 600;
+  color: #162E51;
+  white-space: nowrap;
+  padding-right: 20px;
+  width: 40%;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.status-active {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* Geo tags grid */
+.geo-tags-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.geo-tag-canada {
+  background: #e8f4fd;
+  color: #0a4f8c;
+  border: 1px solid #bee3f8;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* Philosophy grid */
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+.philosophy-letter {
+  text-align: center;
+  padding: 24px 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-top: 3px solid #BF6221;
+}
+.philosophy-letter .letter {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #162E51;
+  display: block;
+  margin-bottom: 8px;
+}
+.philosophy-letter h3 {
+  font-size: 0.95rem;
+  color: #162E51;
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+.philosophy-letter p {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Three-col cards */
+.three-col-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+.feature-icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Founder layout */
+.founder-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  align-items: start;
+  margin-top: 24px;
+}
+@media (max-width: 768px) {
+  .founder-layout { grid-template-columns: 1fr; }
+}
+.founder-credentials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.credential-tag {
+  background: #162E51;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* CTA band extras */
+.cta-band-text {
+  flex: 1;
+}
+.cta-band-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.btn-lg {
+  padding: 14px 28px;
+  font-size: 1rem;
+}
+
+/* Contact form */
+.form-row {
+  margin-bottom: 20px;
+}
+.two-col-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 600px) {
+  .two-col-form { grid-template-columns: 1fr; }
+}
+.required {
+  color: #c0392b;
+  margin-left: 2px;
+}
+.field-error {
+  color: #c0392b;
+  font-size: 0.82rem;
+  margin-top: 4px;
+  display: none;
+}
+.form-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 24px;
+}
+.form-success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin-top: 20px;
+  font-weight: 600;
+  display: none;
+}
+
+/* Contact info card */
+.contact-info-card {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 28px;
+  border-left: 4px solid #005EA2;
+}
+.contact-address {
+  margin-bottom: 20px;
+}
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.contact-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.business-hours {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #dee2e6;
+}
+.business-hours h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #162E51;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Federal reg card */
+.federal-reg-card {
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 24px;
+  margin-top: 24px;
+}
+.reg-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.reg-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+}
+.reg-row:last-child { border-bottom: none; }
+.reg-row strong {
+  color: #162E51;
+}
+
+/* Process steps */
+.process-steps {
+  counter-reset: steps;
+  margin-top: 24px;
+}
+.process-step {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 24px;
+  align-items: flex-start;
+}
+.step-number {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: #005EA2;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.step-content h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #162E51;
+  margin: 0 0 6px;
+}
+.step-content p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Footer bottom inner */
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Footer link buttons — remove browser default white box */
+.footer-link {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.875rem;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: none;
+  line-height: 1.6;
+  transition: color 0.2s;
+}
+.footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
 </style>
 <!-- Structured Data: Organization -->
 <script type="application/ld+json">
