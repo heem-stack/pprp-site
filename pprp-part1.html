@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPRP Innovations – Data-Driven Solutions for Mission-Critical Programs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================================
+       DESIGN SYSTEM – CSS CUSTOM PROPERTIES
+       ============================================================ */
+    :root {
+      --orange:    #BF6221;
+      --orange-dk: #9B4D18;
+      --orange-lt: #F7EFE7;
+      --navy:      #1B2744;
+      --dark:      #1A1A1A;
+      --gray:      #555555;
+      --gray-lt:   #F4F4F2;
+      --border:    #D8D8D0;
+      --white:     #FFFFFF;
+      --serif:     'Merriweather', Georgia, serif;
+      --sans:      'Source Sans 3', Arial, system-ui, sans-serif;
+    }
+
+    /* ============================================================
+       RESET & BASE
+       ============================================================ */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--gray);
+      background: var(--white);
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: var(--orange); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { list-style: none; }
+
+    /* ============================================================
+       TYPOGRAPHY
+       ============================================================ */
+    h1 {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.2;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.875rem;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.25;
+    }
+    h3 {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.3;
+    }
+    h4 {
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+    p { margin-bottom: 1rem; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ============================================================
+       LAYOUT
+       ============================================================ */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section--white  { background: var(--white); }
+    .section--gray   { background: var(--gray-lt); }
+    .section--orange { background: var(--orange); }
+    .section--navy   { background: var(--navy); }
+
+    .section__header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .section__header p {
+      max-width: 680px;
+      margin: 0.75rem auto 0;
+      font-size: 1.125rem;
+    }
+
+    /* ============================================================
+       IDENTITY BANNER
+       ============================================================ */
+    .identity-banner {
+      background: var(--navy);
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .identity-banner span {
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      color: var(--white);
+      letter-spacing: 0.04em;
+    }
+
+    /* ============================================================
+       MAIN HEADER
+       ============================================================ */
+    .site-header {
+      background: var(--white);
+      border-bottom: 2px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .site-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+    .site-logo {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--orange);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .site-logo:hover { color: var(--orange-dk); text-decoration: none; }
+
+    /* ============================================================
+       NAVIGATION
+       ============================================================ */
+    .site-nav { display: flex; align-items: center; }
+    .site-nav__list {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .site-nav__item {}
+    .site-nav__link {
+      display: block;
+      padding: 0.5rem 0.75rem;
+      font-family: var(--sans);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--dark);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.15s;
+    }
+    .site-nav__link:hover,
+    .site-nav__link.active {
+      color: var(--orange);
+      text-decoration: none;
+    }
+
+    /* Hamburger */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--dark);
+      transition: all 0.25s;
+    }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ============================================================
+       BUTTONS
+       ============================================================ */
+    .btn {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 0.75rem 1.75rem;
+      border: 2px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+      white-space: nowrap;
+    }
+    .btn--primary {
+      background: var(--orange);
+      color: var(--white);
+      border-color: var(--orange);
+    }
+    .btn--primary:hover {
+      background: var(--orange-dk);
+      border-color: var(--orange-dk);
+      text-decoration: none;
+      color: var(--white);
+    }
+    .btn--outline-white {
+      background: transparent;
+      color: var(--white);
+      border-color: var(--white);
+    }
+    .btn--outline-white:hover {
+      background: var(--white);
+      color: var(--orange);
+      text-decoration: none;
+    }
+    .btn--outline-orange {
+      background: transparent;
+      color: var(--orange);
+      border-color: var(--orange);
+    }
+    .btn--outline-orange:hover {
+      background: var(--orange);
+      color: var(--white);
+      text-decoration: none;
+    }
+    .btn--white {
+      background: var(--white);
+      color: var(--orange);
+      border-color: var(--white);
+    }
+    .btn--white:hover {
+      background: var(--orange-lt);
+      text-decoration: none;
+      color: var(--orange-dk);
+    }
+
+    /* ============================================================
+       CARDS
+       ============================================================ */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--orange);
+      padding: 24px;
+    }
+    .card h3 { margin-bottom: 0.75rem; }
+    .card p { font-size: 0.9375rem; }
+
+    /* Grid helpers */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .hero {
+      background: var(--orange);
+      padding: 100px 0;
+    }
+    .hero h1 {
+      color: var(--white);
+      font-size: 2.75rem;
+      max-width: 760px;
+      margin-bottom: 1.25rem;
+    }
+    .hero p {
+      color: rgba(255,255,255,0.92);
+      font-size: 1.125rem;
+      max-width: 640px;
+      margin-bottom: 2rem;
+    }
+    .hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    /* ============================================================
+       STATS BAND
+       ============================================================ */
+    .stats-band {
+      background: var(--orange);
+      padding: 60px 0;
+    }
+    .stats-band__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .stats-band__item {}
+    .stats-band__number {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: var(--white);
+      display: block;
+      line-height: 1.1;
+      margin-bottom: 0.4rem;
+    }
+    .stats-band__label {
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.88);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* ============================================================
+       SERVICE CARD LEARN MORE LINK
+       ============================================================ */
+    .service-card__link {
+      display: inline-block;
+      margin-top: 1rem;
+      font-family: var(--sans);
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: var(--orange);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .service-card__link:hover { color: var(--orange-dk); text-decoration: underline; }
+
+    /* ============================================================
+       DELIVERABLES LIST
+       ============================================================ */
+    .deliverables {
+      margin-top: 1rem;
+      padding-left: 0;
+    }
+    .deliverables li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.4rem;
+      font-size: 0.9375rem;
+      color: var(--gray);
+    }
+    .deliverables li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--orange);
+      font-weight: 700;
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .site-footer {
+      background: var(--navy);
+      padding: 64px 0 0;
+    }
+    .site-footer__grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 48px;
+    }
+    .footer-col__logo {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--white);
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+    .footer-col p {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.9375rem;
+      line-height: 1.65;
+    }
+    .footer-col h4 {
+      color: var(--white);
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+    }
+    .footer-col ul li {
+      margin-bottom: 0.4rem;
+    }
+    .footer-col ul a {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.9375rem;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .footer-col ul a:hover { color: var(--white); text-decoration: underline; }
+    .footer-contact-item {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.9375rem;
+      margin-bottom: 0.5rem;
+    }
+    .footer-contact-item a {
+      color: rgba(255,255,255,0.72);
+    }
+    .footer-contact-item a:hover { color: var(--white); }
+    .site-footer__bar {
+      border-top: 1px solid rgba(255,255,255,0.15);
+      padding: 1.25rem 0;
+    }
+    .site-footer__bar p {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.875rem;
+      margin: 0;
+      text-align: center;
+    }
+    .cert-badge {
+      display: inline-block;
+      margin-top: 0.75rem;
+      background: rgba(191,98,33,0.25);
+      border: 1px solid rgba(191,98,33,0.6);
+      color: rgba(255,255,255,0.9);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      font-family: var(--sans);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.75rem;
+    }
+
+    /* ============================================================
+       PAGE VISIBILITY
+       ============================================================ */
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* ============================================================
+       RESPONSIVE
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .site-nav__link { padding: 0.5rem 0.5rem; font-size: 0.8125rem; }
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
+      .hero h1 { font-size: 2rem; }
+      .section { padding: 56px 0; }
+
+      .nav-toggle { display: flex; }
+
+      .site-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        border-bottom: 2px solid var(--border);
+        display: none;
+        z-index: 99;
+      }
+      .site-nav.open { display: block; }
+      .site-nav__list {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.5rem;
+        gap: 0;
+      }
+      .site-nav__link { padding: 0.6rem 0; width: 100%; font-size: 0.9375rem; }
+
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .stats-band__grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .site-footer__grid { grid-template-columns: 1fr; gap: 2rem; }
+      .hero__actions { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- IDENTITY BANNER -->
+  <div class="identity-banner">
+    <span>PPRP Innovations &nbsp;|&nbsp; Virginia Beach, VA &nbsp;|&nbsp; (757) 209-7229</span>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="#" class="site-logo" onclick="showPage('page-home'); return false;">PPRP INNOVATIONS</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li class="site-nav__item"><a href="#" class="site-nav__link active" data-page="page-home"      onclick="showPage('page-home'); return false;">Home</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-services"  onclick="showPage('page-services'); return false;">Services</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-data"      onclick="showPage('page-data'); return false;">Data Management</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-innovation" onclick="showPage('page-innovation'); return false;">Innovation</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-new-product" onclick="showPage('page-new-product'); return false;">New Product Dev</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-performance" onclick="showPage('page-performance'); return false;">Performance</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-strategy"  onclick="showPage('page-strategy'); return false;">Strategy</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-discovery" onclick="showPage('page-discovery'); return false;">Discovery</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-books"     onclick="showPage('page-books'); return false;">Books &amp; Publications</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-about"     onclick="showPage('page-about'); return false;">About</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-contact"   onclick="showPage('page-contact'); return false;">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT AREA
+       ============================================================ -->
+  <main>
+
+    <!-- ============================================================
+         PAGE: HOME
+         ============================================================ -->
+    <section class="page active" id="page-home">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="container">
+          <h1>Data-Driven Solutions for<br>Mission-Critical Programs</h1>
+          <p>PPRP Innovations partners with federal agencies and government contractors to deliver evidence-based consulting that transforms complex program challenges into measurable, lasting results. We bring 20 years of federal sector expertise to every engagement.</p>
+          <div class="hero__actions">
+            <a href="#" class="btn btn--white" onclick="showPage('page-services'); return false;">Explore Our Services</a>
+            <a href="#" class="btn btn--outline-white" onclick="showPage('page-contact'); return false;">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Value Props -->
+      <div class="section section--gray">
+        <div class="container">
+          <div class="section__header">
+            <h2>Why PPRP Innovations</h2>
+            <p>We combine deep federal program knowledge with rigorous analytical methods to help agencies and contractors achieve mission outcomes with confidence.</p>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <h3>Federal Expertise</h3>
+              <p>With more than 20 years of direct experience supporting federal agency missions across defense, civilian, and intelligence sectors, our team understands the unique constraints, compliance requirements, and stakeholder dynamics of government programs.</p>
+            </div>
+            <div class="card">
+              <h3>Data-Driven Results</h3>
+              <p>We apply evidence-based analytical frameworks to every engagement, ensuring that strategic decisions and program investments are grounded in rigorous analysis rather than assumption. Our quantitative and qualitative methods produce defensible, actionable findings.</p>
+            </div>
+            <div class="card">
+              <h3>Trusted Partner</h3>
+              <p>As a Woman-Owned Small Business (WOSB) certified firm, PPRP Innovations delivers the agility and responsiveness of a small business alongside a commitment to quality and accountability that federal clients require from a long-term strategic partner.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Services -->
+      <div class="section section--white">
+        <div class="container">
+          <div class="section__header">
+            <h2>Our Core Services</h2>
+            <p>From data infrastructure to innovation strategy, our integrated service portfolio addresses the full spectrum of federal program management and organizational performance needs.</p>
+          </div>
+          <div class="grid-3">
+
+            <div class="card">
+              <h3>Data Management &amp; Analytics</h3>
+              <p>We design and implement data governance frameworks, analytics pipelines, and reporting infrastructure that enable agencies to make informed, real-time program management decisions. Our solutions ensure data quality, security, and accessibility at every stage of the information lifecycle.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-data'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Innovation Development</h3>
+              <p>PPRP applies structured innovation methodologies to identify, develop, and validate new approaches to persistent federal program challenges. We help agencies move from idea generation through piloting and scaled implementation with a disciplined, stakeholder-centered process.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-innovation'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>New Product &amp; Business Development</h3>
+              <p>We support both government contractors and federal program offices in scoping, designing, and launching new service offerings and program initiatives. Our business development expertise spans market analysis, capture strategy, proposal development, and go-to-market planning.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-new-product'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Performance Measurement &amp; Evaluation</h3>
+              <p>Our performance measurement practice builds logic models, develops key performance indicators, and designs evaluation frameworks that demonstrate program effectiveness and satisfy federal reporting requirements. We translate complex outcomes data into clear narratives for decision-makers.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-performance'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Strategy &amp; Strategic Planning</h3>
+              <p>PPRP facilitates strategic planning processes that align organizational resources, capabilities, and priorities with long-range mission objectives. Our strategy engagements produce practical roadmaps that leadership can execute and that remain relevant as federal priorities evolve.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-strategy'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Discovery &amp; User Research</h3>
+              <p>We conduct rigorous discovery research and human-centered design studies to ensure that federal programs and technology solutions address the actual needs of end users and stakeholders. Our research methods include stakeholder interviews, surveys, journey mapping, and usability testing.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-discovery'); return false;">Learn More</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Band -->
+      <div class="stats-band">
+        <div class="container">
+          <div class="stats-band__grid">
+            <div class="stats-band__item">
+              <span class="stats-band__number">20+</span>
+              <span class="stats-band__label">Years Federal Experience</span>
+            </div>
+            <div class="stats-band__item">
+              <span class="stats-band__number">150+</span>
+              <span class="stats-band__label">Projects Delivered</span>
+            </div>
+            <div class="stats-band__item">
+              <span class="stats-band__number">100%</span>
+              <span class="stats-band__label">Mission Focus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="section section--gray">
+        <div class="container" style="text-align: center;">
+          <h2>Ready to Advance Your Mission?</h2>
+          <p style="max-width: 600px; margin: 0.75rem auto 2rem;">Whether you are facing a complex data challenge, planning a new program initiative, or seeking an independent evaluation of current operations, PPRP Innovations is ready to partner with your team.</p>
+          <a href="#" class="btn btn--primary" onclick="showPage('page-contact'); return false;">Partner With PPRP</a>
+        </div>
+      </div>
+
+    </section>
+    <!-- END page-home -->
+
+
+    <!-- ============================================================
+         PAGE: SERVICES OVERVIEW
+         ============================================================ -->
+    <section class="page" id="page-services">
+
+      <!-- Intro -->
+      <div class="section section--white">
+        <div class="container">
+          <div class="section__header">
+            <h1>Comprehensive Consulting Services</h1>
+            <p>PPRP Innovations delivers an integrated portfolio of federal consulting services designed to address the interconnected challenges of program performance, data-informed decision-making, and organizational innovation. Our multidisciplinary teams combine subject matter expertise with proven methodologies to produce outcomes that advance your agency's mission.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Detail Cards -->
+      <div class="section section--gray">
+        <div class="container">
+          <div class="grid-2">
+
+            <div class="card">
+              <h3>Data Management &amp; Analytics</h3>
+              <p>Federal agencies generate and depend on vast volumes of data, yet many organizations struggle to transform raw data into timely, decision-ready intelligence. PPRP designs end-to-end data management architectures that align with federal data standards, security requirements, and mission priorities. Our analytics solutions range from descriptive dashboards to predictive models that surface actionable insights for program managers and senior leadership.</p>
+              <ul class="deliverables">
+                <li>Data governance frameworks and policy development</li>
+                <li>Analytics platform design, integration, and implementation support</li>
+                <li>Data quality assessment and remediation planning</li>
+                <li>Custom dashboards and executive reporting tools</li>
+                <li>Federal data standards compliance and interoperability review</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-data'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Innovation Development</h3>
+              <p>Mission success increasingly depends on an agency's ability to adopt new approaches faster than the complexity of its operating environment grows. PPRP applies human-centered design thinking and structured innovation frameworks to help federal organizations move from problem identification through solution development and pilot implementation. We manage the full innovation lifecycle, ensuring new approaches are grounded in evidence and built for the realities of federal program environments.</p>
+              <ul class="deliverables">
+                <li>Innovation strategy and opportunity landscape assessments</li>
+                <li>Design thinking workshops and facilitated ideation sessions</li>
+                <li>Prototype development and rapid experimentation planning</li>
+                <li>Pilot program design, execution support, and learning documentation</li>
+                <li>Change management and scaled implementation roadmaps</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-innovation'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>New Product &amp; Business Development</h3>
+              <p>PPRP supports government contractors and federal program offices in identifying, designing, and launching new service offerings that respond to emerging mission requirements. We bring structured business development methodology to the federal contracting environment, helping clients build compelling value propositions, develop winning proposals, and execute successful program launches. Our experience spans both prime and subcontract pursuit strategies across multiple agencies and contract vehicles.</p>
+              <ul class="deliverables">
+                <li>Federal market analysis and opportunity identification</li>
+                <li>Capture strategy development and competitive positioning</li>
+                <li>Proposal writing, review, and color team facilitation</li>
+                <li>Program launch planning and go-to-market strategy</li>
+                <li>Teaming arrangement evaluation and partner vetting</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-new-product'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Performance Measurement &amp; Evaluation</h3>
+              <p>Demonstrating program effectiveness is both a federal mandate and a strategic imperative for sustained mission investment. PPRP designs performance measurement systems that satisfy OMB and agency reporting requirements while producing meaningful evidence of program impact. Our program evaluations employ rigorous mixed-methods designs and deliver findings and recommendations that program offices can act upon with confidence.</p>
+              <ul class="deliverables">
+                <li>Logic model and theory of change development</li>
+                <li>Key performance indicator (KPI) frameworks aligned to strategic goals</li>
+                <li>Program evaluation design and independent assessment execution</li>
+                <li>Performance data collection tools and reporting templates</li>
+                <li>Findings briefings and evidence-based improvement recommendations</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-performance'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Strategy &amp; Strategic Planning</h3>
+              <p>Effective strategy in the federal sector requires translating high-level policy direction into executable organizational plans that align resources, priorities, and stakeholder expectations. PPRP facilitates strategic planning processes that bring clarity to complex mission environments and produce actionable roadmaps. We support agencies from environmental scanning and strategic goal-setting through implementation planning and progress monitoring frameworks.</p>
+              <ul class="deliverables">
+                <li>Strategic plan development and facilitation for headquarters and field components</li>
+                <li>Environmental scanning, SWOT analysis, and trend synthesis</li>
+                <li>Organizational alignment workshops and priority-setting sessions</li>
+                <li>Implementation roadmaps with milestones, owners, and success criteria</li>
+                <li>Strategic plan monitoring, refresh, and stakeholder communication support</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-strategy'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Discovery &amp; User Research</h3>
+              <p>Federal programs and technology investments succeed when they are designed around the people who use and depend on them. PPRP conducts structured discovery research that surfaces the needs, behaviors, and pain points of federal employees, program beneficiaries, and other key stakeholders. Our research findings directly inform program design decisions, technology requirements, and service delivery improvements across the federal enterprise.</p>
+              <ul class="deliverables">
+                <li>Stakeholder interview design, facilitation, and analysis</li>
+                <li>Survey instrument development and administration</li>
+                <li>Journey mapping and service blueprint development</li>
+                <li>Usability testing for federal digital products and services</li>
+                <li>Research synthesis reports with prioritized design recommendations</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-discovery'); return false;">Learn More</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="section section--white">
+        <div class="container" style="text-align: center;">
+          <h2>Discuss Your Requirements</h2>
+          <p style="max-width: 580px; margin: 0.75rem auto 2rem;">Our team is ready to learn about your program challenges and explore how PPRP Innovations can support your mission objectives. Reach out to schedule an initial consultation.</p>
+          <a href="#" class="btn btn--primary" onclick="showPage('page-contact'); return false;">Discuss Your Requirements</a>
+        </div>
+      </div>
+
+    </section>
+    <!-- END page-services -->
+
+
+    <!-- PART2_SECTIONS -->
+    <!-- PART3_SECTIONS -->
+    <!-- PART4_SECTIONS -->
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+
+        <!-- Col 1: Brand -->
+        <div class="footer-col">
+          <span class="footer-col__logo">PPRP Innovations</span>
+          <p>Data-Driven Solutions for Mission-Critical Programs. Serving federal agencies and government contractors from Virginia Beach, VA.</p>
+          <span class="cert-badge">Woman-Owned Small Business (WOSB)</span>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('page-home'); return false;">Home</a></li>
+            <li><a href="#" onclick="showPage('page-services'); return false;">Services Overview</a></li>
+            <li><a href="#" onclick="showPage('page-data'); return false;">Data Management</a></li>
+            <li><a href="#" onclick="showPage('page-innovation'); return false;">Innovation Development</a></li>
+            <li><a href="#" onclick="showPage('page-new-product'); return false;">New Product Dev</a></li>
+            <li><a href="#" onclick="showPage('page-performance'); return false;">Performance Measurement</a></li>
+            <li><a href="#" onclick="showPage('page-strategy'); return false;">Strategy</a></li>
+            <li><a href="#" onclick="showPage('page-discovery'); return false;">Discovery &amp; User Research</a></li>
+            <li><a href="#" onclick="showPage('page-books'); return false;">Books &amp; Publications</a></li>
+            <li><a href="#" onclick="showPage('page-about'); return false;">About PPRP</a></li>
+            <li><a href="#" onclick="showPage('page-contact'); return false;">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Contact -->
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <p class="footer-contact-item">Virginia Beach, VA 23462<br>Hampton Roads Region</p>
+          <p class="footer-contact-item"><a href="tel:7572097229">(757) 209-7229</a></p>
+          <p class="footer-contact-item"><a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a></p>
+          <p class="footer-contact-item" style="margin-top: 1rem; font-size: 0.875rem; color: rgba(255,255,255,0.5);">NAICS: 541611, 541618, 541720<br>Certified WOSB</p>
+        </div>
+
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <div class="container">
+        <p>&copy; 2024 PPRP Innovations. All rights reserved. Virginia Beach, VA. &nbsp;|&nbsp; <a href="#" style="color: rgba(255,255,255,0.5);" onclick="showPage('page-contact'); return false;">Privacy &amp; Contact</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+       ============================================================ -->
+  <script>
+    // Page switcher
+    function showPage(pageId) {
+      // Hide all pages
+      document.querySelectorAll('.page').forEach(function(page) {
+        page.classList.remove('active');
+      });
+
+      // Show target page
+      var target = document.getElementById(pageId);
+      if (target) {
+        target.classList.add('active');
+      }
+
+      // Update nav active state
+      document.querySelectorAll('.site-nav__link').forEach(function(link) {
+        link.classList.remove('active');
+        if (link.getAttribute('data-page') === pageId) {
+          link.classList.add('active');
+        }
+      });
+
+      // Close mobile nav
+      var nav = document.getElementById('siteNav');
+      var toggle = document.getElementById('navToggle');
+      if (nav) nav.classList.remove('open');
+      if (toggle) {
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+
+      // Scroll to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Mobile hamburger toggle
+    document.getElementById('navToggle').addEventListener('click', function() {
+      var nav = document.getElementById('siteNav');
+      var isOpen = nav.classList.toggle('open');
+      this.classList.toggle('open', isOpen);
+      this.setAttribute('aria-expanded', isOpen.toString());
+    });
+
+    // Initialize: show home page
+    showPage('page-home');
+  </script>
+
+</body>
+</html>

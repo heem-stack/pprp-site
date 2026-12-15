@@ -1,0 +1,2416 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPRP Innovations – Data-Driven Solutions for Mission-Critical Programs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================================
+       DESIGN SYSTEM – CSS CUSTOM PROPERTIES
+       ============================================================ */
+    :root {
+      --orange:    #BF6221;
+      --orange-dk: #9B4D18;
+      --orange-lt: #F7EFE7;
+      --navy:      #1B2744;
+      --dark:      #1A1A1A;
+      --gray:      #555555;
+      --gray-lt:   #F4F4F2;
+      --border:    #D8D8D0;
+      --white:     #FFFFFF;
+      --serif:     'Merriweather', Georgia, serif;
+      --sans:      'Source Sans 3', Arial, system-ui, sans-serif;
+    }
+
+    /* ============================================================
+       RESET & BASE
+       ============================================================ */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--gray);
+      background: var(--white);
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: var(--orange); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { list-style: none; }
+
+    /* ============================================================
+       TYPOGRAPHY
+       ============================================================ */
+    h1 {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.2;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.875rem;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.25;
+    }
+    h3 {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.3;
+    }
+    h4 {
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+    p { margin-bottom: 1rem; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ============================================================
+       LAYOUT
+       ============================================================ */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section--white  { background: var(--white); }
+    .section--gray   { background: var(--gray-lt); }
+    .section--orange { background: var(--orange); }
+    .section--navy   { background: var(--navy); }
+
+    .section__header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .section__header p {
+      max-width: 680px;
+      margin: 0.75rem auto 0;
+      font-size: 1.125rem;
+    }
+
+    /* ============================================================
+       IDENTITY BANNER
+       ============================================================ */
+    .identity-banner {
+      background: var(--navy);
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .identity-banner span {
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      color: var(--white);
+      letter-spacing: 0.04em;
+    }
+
+    /* ============================================================
+       MAIN HEADER
+       ============================================================ */
+    .site-header {
+      background: var(--white);
+      border-bottom: 2px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .site-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+    .site-logo {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--orange);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .site-logo:hover { color: var(--orange-dk); text-decoration: none; }
+
+    /* ============================================================
+       NAVIGATION
+       ============================================================ */
+    .site-nav { display: flex; align-items: center; }
+    .site-nav__list {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .site-nav__item {}
+    .site-nav__link {
+      display: block;
+      padding: 0.5rem 0.75rem;
+      font-family: var(--sans);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--dark);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.15s;
+    }
+    .site-nav__link:hover,
+    .site-nav__link.active {
+      color: var(--orange);
+      text-decoration: none;
+    }
+
+    /* Hamburger */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--dark);
+      transition: all 0.25s;
+    }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ============================================================
+       BUTTONS
+       ============================================================ */
+    .btn {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 0.75rem 1.75rem;
+      border: 2px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+      white-space: nowrap;
+    }
+    .btn--primary {
+      background: var(--orange);
+      color: var(--white);
+      border-color: var(--orange);
+    }
+    .btn--primary:hover {
+      background: var(--orange-dk);
+      border-color: var(--orange-dk);
+      text-decoration: none;
+      color: var(--white);
+    }
+    .btn--outline-white {
+      background: transparent;
+      color: var(--white);
+      border-color: var(--white);
+    }
+    .btn--outline-white:hover {
+      background: var(--white);
+      color: var(--orange);
+      text-decoration: none;
+    }
+    .btn--outline-orange {
+      background: transparent;
+      color: var(--orange);
+      border-color: var(--orange);
+    }
+    .btn--outline-orange:hover {
+      background: var(--orange);
+      color: var(--white);
+      text-decoration: none;
+    }
+    .btn--white {
+      background: var(--white);
+      color: var(--orange);
+      border-color: var(--white);
+    }
+    .btn--white:hover {
+      background: var(--orange-lt);
+      text-decoration: none;
+      color: var(--orange-dk);
+    }
+
+    /* ============================================================
+       CARDS
+       ============================================================ */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--orange);
+      padding: 24px;
+    }
+    .card h3 { margin-bottom: 0.75rem; }
+    .card p { font-size: 0.9375rem; }
+
+    /* Grid helpers */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .hero {
+      background: var(--orange);
+      padding: 100px 0;
+    }
+    .hero h1 {
+      color: var(--white);
+      font-size: 2.75rem;
+      max-width: 760px;
+      margin-bottom: 1.25rem;
+    }
+    .hero p {
+      color: rgba(255,255,255,0.92);
+      font-size: 1.125rem;
+      max-width: 640px;
+      margin-bottom: 2rem;
+    }
+    .hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    /* ============================================================
+       STATS BAND
+       ============================================================ */
+    .stats-band {
+      background: var(--orange);
+      padding: 60px 0;
+    }
+    .stats-band__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .stats-band__item {}
+    .stats-band__number {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: var(--white);
+      display: block;
+      line-height: 1.1;
+      margin-bottom: 0.4rem;
+    }
+    .stats-band__label {
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.88);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* ============================================================
+       SERVICE CARD LEARN MORE LINK
+       ============================================================ */
+    .service-card__link {
+      display: inline-block;
+      margin-top: 1rem;
+      font-family: var(--sans);
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: var(--orange);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .service-card__link:hover { color: var(--orange-dk); text-decoration: underline; }
+
+    /* ============================================================
+       DELIVERABLES LIST
+       ============================================================ */
+    .deliverables {
+      margin-top: 1rem;
+      padding-left: 0;
+    }
+    .deliverables li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.4rem;
+      font-size: 0.9375rem;
+      color: var(--gray);
+    }
+    .deliverables li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--orange);
+      font-weight: 700;
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .site-footer {
+      background: var(--navy);
+      padding: 64px 0 0;
+    }
+    .site-footer__grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 48px;
+    }
+    .footer-col__logo {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--white);
+      display: block;
+      margin-bottom: 0.75rem;
+    }
+    .footer-col p {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.9375rem;
+      line-height: 1.65;
+    }
+    .footer-col h4 {
+      color: var(--white);
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+    }
+    .footer-col ul li {
+      margin-bottom: 0.4rem;
+    }
+    .footer-col ul a {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.9375rem;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .footer-col ul a:hover { color: var(--white); text-decoration: underline; }
+    .footer-contact-item {
+      color: rgba(255,255,255,0.72);
+      font-size: 0.9375rem;
+      margin-bottom: 0.5rem;
+    }
+    .footer-contact-item a {
+      color: rgba(255,255,255,0.72);
+    }
+    .footer-contact-item a:hover { color: var(--white); }
+    .site-footer__bar {
+      border-top: 1px solid rgba(255,255,255,0.15);
+      padding: 1.25rem 0;
+    }
+    .site-footer__bar p {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.875rem;
+      margin: 0;
+      text-align: center;
+    }
+    .cert-badge {
+      display: inline-block;
+      margin-top: 0.75rem;
+      background: rgba(191,98,33,0.25);
+      border: 1px solid rgba(191,98,33,0.6);
+      color: rgba(255,255,255,0.9);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      font-family: var(--sans);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.75rem;
+    }
+
+    /* ============================================================
+       PAGE VISIBILITY
+       ============================================================ */
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* ============================================================
+       RESPONSIVE
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .site-nav__link { padding: 0.5rem 0.5rem; font-size: 0.8125rem; }
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
+      .hero h1 { font-size: 2rem; }
+      .section { padding: 56px 0; }
+
+      .nav-toggle { display: flex; }
+
+      .site-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        border-bottom: 2px solid var(--border);
+        display: none;
+        z-index: 99;
+      }
+      .site-nav.open { display: block; }
+      .site-nav__list {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.5rem;
+        gap: 0;
+      }
+      .site-nav__link { padding: 0.6rem 0; width: 100%; font-size: 0.9375rem; }
+
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .stats-band__grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .site-footer__grid { grid-template-columns: 1fr; gap: 2rem; }
+      .hero__actions { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- IDENTITY BANNER -->
+  <div class="identity-banner">
+    <span>PPRP Innovations &nbsp;|&nbsp; Virginia Beach, VA &nbsp;|&nbsp; (757) 209-7229</span>
+  </div>
+
+  <!-- MAIN HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="#" class="site-logo" onclick="showPage('page-home'); return false;">PPRP INNOVATIONS</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li class="site-nav__item"><a href="#" class="site-nav__link active" data-page="page-home"      onclick="showPage('page-home'); return false;">Home</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-services"  onclick="showPage('page-services'); return false;">Services</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-data"      onclick="showPage('page-data'); return false;">Data Management</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-innovation" onclick="showPage('page-innovation'); return false;">Innovation</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-new-product" onclick="showPage('page-new-product'); return false;">New Product Dev</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-performance" onclick="showPage('page-performance'); return false;">Performance</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-strategy"  onclick="showPage('page-strategy'); return false;">Strategy</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-discovery" onclick="showPage('page-discovery'); return false;">Discovery</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-books"     onclick="showPage('page-books'); return false;">Books &amp; Publications</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-about"     onclick="showPage('page-about'); return false;">About</a></li>
+            <li class="site-nav__item"><a href="#" class="site-nav__link"        data-page="page-contact"   onclick="showPage('page-contact'); return false;">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT AREA
+       ============================================================ -->
+  <main>
+
+    <!-- ============================================================
+         PAGE: HOME
+         ============================================================ -->
+    <section class="page active" id="page-home">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="container">
+          <h1>Data-Driven Solutions for<br>Mission-Critical Programs</h1>
+          <p>PPRP Innovations partners with federal agencies and government contractors to deliver evidence-based consulting that transforms complex program challenges into measurable, lasting results. We bring 20 years of federal sector expertise to every engagement.</p>
+          <div class="hero__actions">
+            <a href="#" class="btn btn--white" onclick="showPage('page-services'); return false;">Explore Our Services</a>
+            <a href="#" class="btn btn--outline-white" onclick="showPage('page-contact'); return false;">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Value Props -->
+      <div class="section section--gray">
+        <div class="container">
+          <div class="section__header">
+            <h2>Why PPRP Innovations</h2>
+            <p>We combine deep federal program knowledge with rigorous analytical methods to help agencies and contractors achieve mission outcomes with confidence.</p>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <h3>Federal Expertise</h3>
+              <p>With more than 20 years of direct experience supporting federal agency missions across defense, civilian, and intelligence sectors, our team understands the unique constraints, compliance requirements, and stakeholder dynamics of government programs.</p>
+            </div>
+            <div class="card">
+              <h3>Data-Driven Results</h3>
+              <p>We apply evidence-based analytical frameworks to every engagement, ensuring that strategic decisions and program investments are grounded in rigorous analysis rather than assumption. Our quantitative and qualitative methods produce defensible, actionable findings.</p>
+            </div>
+            <div class="card">
+              <h3>Trusted Partner</h3>
+              <p>As a Woman-Owned Small Business (WOSB) certified firm, PPRP Innovations delivers the agility and responsiveness of a small business alongside a commitment to quality and accountability that federal clients require from a long-term strategic partner.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Services -->
+      <div class="section section--white">
+        <div class="container">
+          <div class="section__header">
+            <h2>Our Core Services</h2>
+            <p>From data infrastructure to innovation strategy, our integrated service portfolio addresses the full spectrum of federal program management and organizational performance needs.</p>
+          </div>
+          <div class="grid-3">
+
+            <div class="card">
+              <h3>Data Management &amp; Analytics</h3>
+              <p>We design and implement data governance frameworks, analytics pipelines, and reporting infrastructure that enable agencies to make informed, real-time program management decisions. Our solutions ensure data quality, security, and accessibility at every stage of the information lifecycle.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-data'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Innovation Development</h3>
+              <p>PPRP applies structured innovation methodologies to identify, develop, and validate new approaches to persistent federal program challenges. We help agencies move from idea generation through piloting and scaled implementation with a disciplined, stakeholder-centered process.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-innovation'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>New Product &amp; Business Development</h3>
+              <p>We support both government contractors and federal program offices in scoping, designing, and launching new service offerings and program initiatives. Our business development expertise spans market analysis, capture strategy, proposal development, and go-to-market planning.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-new-product'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Performance Measurement &amp; Evaluation</h3>
+              <p>Our performance measurement practice builds logic models, develops key performance indicators, and designs evaluation frameworks that demonstrate program effectiveness and satisfy federal reporting requirements. We translate complex outcomes data into clear narratives for decision-makers.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-performance'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Strategy &amp; Strategic Planning</h3>
+              <p>PPRP facilitates strategic planning processes that align organizational resources, capabilities, and priorities with long-range mission objectives. Our strategy engagements produce practical roadmaps that leadership can execute and that remain relevant as federal priorities evolve.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-strategy'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Discovery &amp; User Research</h3>
+              <p>We conduct rigorous discovery research and human-centered design studies to ensure that federal programs and technology solutions address the actual needs of end users and stakeholders. Our research methods include stakeholder interviews, surveys, journey mapping, and usability testing.</p>
+              <a href="#" class="service-card__link" onclick="showPage('page-discovery'); return false;">Learn More</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Band -->
+      <div class="stats-band">
+        <div class="container">
+          <div class="stats-band__grid">
+            <div class="stats-band__item">
+              <span class="stats-band__number">20+</span>
+              <span class="stats-band__label">Years Federal Experience</span>
+            </div>
+            <div class="stats-band__item">
+              <span class="stats-band__number">150+</span>
+              <span class="stats-band__label">Projects Delivered</span>
+            </div>
+            <div class="stats-band__item">
+              <span class="stats-band__number">100%</span>
+              <span class="stats-band__label">Mission Focus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="section section--gray">
+        <div class="container" style="text-align: center;">
+          <h2>Ready to Advance Your Mission?</h2>
+          <p style="max-width: 600px; margin: 0.75rem auto 2rem;">Whether you are facing a complex data challenge, planning a new program initiative, or seeking an independent evaluation of current operations, PPRP Innovations is ready to partner with your team.</p>
+          <a href="#" class="btn btn--primary" onclick="showPage('page-contact'); return false;">Partner With PPRP</a>
+        </div>
+      </div>
+
+    </section>
+    <!-- END page-home -->
+
+
+    <!-- ============================================================
+         PAGE: SERVICES OVERVIEW
+         ============================================================ -->
+    <section class="page" id="page-services">
+
+      <!-- Intro -->
+      <div class="section section--white">
+        <div class="container">
+          <div class="section__header">
+            <h1>Comprehensive Consulting Services</h1>
+            <p>PPRP Innovations delivers an integrated portfolio of federal consulting services designed to address the interconnected challenges of program performance, data-informed decision-making, and organizational innovation. Our multidisciplinary teams combine subject matter expertise with proven methodologies to produce outcomes that advance your agency's mission.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Detail Cards -->
+      <div class="section section--gray">
+        <div class="container">
+          <div class="grid-2">
+
+            <div class="card">
+              <h3>Data Management &amp; Analytics</h3>
+              <p>Federal agencies generate and depend on vast volumes of data, yet many organizations struggle to transform raw data into timely, decision-ready intelligence. PPRP designs end-to-end data management architectures that align with federal data standards, security requirements, and mission priorities. Our analytics solutions range from descriptive dashboards to predictive models that surface actionable insights for program managers and senior leadership.</p>
+              <ul class="deliverables">
+                <li>Data governance frameworks and policy development</li>
+                <li>Analytics platform design, integration, and implementation support</li>
+                <li>Data quality assessment and remediation planning</li>
+                <li>Custom dashboards and executive reporting tools</li>
+                <li>Federal data standards compliance and interoperability review</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-data'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Innovation Development</h3>
+              <p>Mission success increasingly depends on an agency's ability to adopt new approaches faster than the complexity of its operating environment grows. PPRP applies human-centered design thinking and structured innovation frameworks to help federal organizations move from problem identification through solution development and pilot implementation. We manage the full innovation lifecycle, ensuring new approaches are grounded in evidence and built for the realities of federal program environments.</p>
+              <ul class="deliverables">
+                <li>Innovation strategy and opportunity landscape assessments</li>
+                <li>Design thinking workshops and facilitated ideation sessions</li>
+                <li>Prototype development and rapid experimentation planning</li>
+                <li>Pilot program design, execution support, and learning documentation</li>
+                <li>Change management and scaled implementation roadmaps</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-innovation'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>New Product &amp; Business Development</h3>
+              <p>PPRP supports government contractors and federal program offices in identifying, designing, and launching new service offerings that respond to emerging mission requirements. We bring structured business development methodology to the federal contracting environment, helping clients build compelling value propositions, develop winning proposals, and execute successful program launches. Our experience spans both prime and subcontract pursuit strategies across multiple agencies and contract vehicles.</p>
+              <ul class="deliverables">
+                <li>Federal market analysis and opportunity identification</li>
+                <li>Capture strategy development and competitive positioning</li>
+                <li>Proposal writing, review, and color team facilitation</li>
+                <li>Program launch planning and go-to-market strategy</li>
+                <li>Teaming arrangement evaluation and partner vetting</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-new-product'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Performance Measurement &amp; Evaluation</h3>
+              <p>Demonstrating program effectiveness is both a federal mandate and a strategic imperative for sustained mission investment. PPRP designs performance measurement systems that satisfy OMB and agency reporting requirements while producing meaningful evidence of program impact. Our program evaluations employ rigorous mixed-methods designs and deliver findings and recommendations that program offices can act upon with confidence.</p>
+              <ul class="deliverables">
+                <li>Logic model and theory of change development</li>
+                <li>Key performance indicator (KPI) frameworks aligned to strategic goals</li>
+                <li>Program evaluation design and independent assessment execution</li>
+                <li>Performance data collection tools and reporting templates</li>
+                <li>Findings briefings and evidence-based improvement recommendations</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-performance'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Strategy &amp; Strategic Planning</h3>
+              <p>Effective strategy in the federal sector requires translating high-level policy direction into executable organizational plans that align resources, priorities, and stakeholder expectations. PPRP facilitates strategic planning processes that bring clarity to complex mission environments and produce actionable roadmaps. We support agencies from environmental scanning and strategic goal-setting through implementation planning and progress monitoring frameworks.</p>
+              <ul class="deliverables">
+                <li>Strategic plan development and facilitation for headquarters and field components</li>
+                <li>Environmental scanning, SWOT analysis, and trend synthesis</li>
+                <li>Organizational alignment workshops and priority-setting sessions</li>
+                <li>Implementation roadmaps with milestones, owners, and success criteria</li>
+                <li>Strategic plan monitoring, refresh, and stakeholder communication support</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-strategy'); return false;">Learn More</a>
+            </div>
+
+            <div class="card">
+              <h3>Discovery &amp; User Research</h3>
+              <p>Federal programs and technology investments succeed when they are designed around the people who use and depend on them. PPRP conducts structured discovery research that surfaces the needs, behaviors, and pain points of federal employees, program beneficiaries, and other key stakeholders. Our research findings directly inform program design decisions, technology requirements, and service delivery improvements across the federal enterprise.</p>
+              <ul class="deliverables">
+                <li>Stakeholder interview design, facilitation, and analysis</li>
+                <li>Survey instrument development and administration</li>
+                <li>Journey mapping and service blueprint development</li>
+                <li>Usability testing for federal digital products and services</li>
+                <li>Research synthesis reports with prioritized design recommendations</li>
+              </ul>
+              <a href="#" class="service-card__link" onclick="showPage('page-discovery'); return false;">Learn More</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="section section--white">
+        <div class="container" style="text-align: center;">
+          <h2>Discuss Your Requirements</h2>
+          <p style="max-width: 580px; margin: 0.75rem auto 2rem;">Our team is ready to learn about your program challenges and explore how PPRP Innovations can support your mission objectives. Reach out to schedule an initial consultation.</p>
+          <a href="#" class="btn btn--primary" onclick="showPage('page-contact'); return false;">Discuss Your Requirements</a>
+        </div>
+      </div>
+
+    </section>
+    <!-- END page-services -->
+
+
+    <!-- PAGE: Data Management & Analytics -->
+<section id="page-data" class="page">
+
+  <!-- Hero -->
+  <div class="page-hero" style="background: var(--gray-lt);">
+    <div class="container">
+      <h1>Data Management &amp; Analytics</h1>
+      <p class="lead">Federal agencies sit on vast reserves of program, operational, and mission data — yet turning that data into decisions requires governance, architecture, and analytical rigor that most agencies lack in-house. PPRP Innovations delivers end-to-end data management and analytics capabilities that help civilian and defense agencies build authoritative data programs, reduce data debt, and derive actionable intelligence from their existing investments.</p>
+    </div>
+  </div>
+
+  <!-- Core Capabilities -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Core Capabilities</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Data Governance &amp; Policy</h3>
+          <p>PPRP establishes agency-wide data governance frameworks that align with OMB Circular A-130, the Federal Data Strategy, and applicable NIST guidance, creating sustainable stewardship structures.</p>
+          <ul>
+            <li>Data governance operating model design</li>
+            <li>Data stewardship roles and accountability mapping</li>
+            <li>Policy development for data classification and access control</li>
+            <li>CDO office establishment and maturity assessments</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Data Quality Management</h3>
+          <p>Unreliable data undermines program decisions and regulatory compliance. PPRP implements systematic data quality programs that profile, cleanse, and monitor enterprise data throughout its lifecycle.</p>
+          <ul>
+            <li>Data quality assessment and profiling</li>
+            <li>Cleansing rules, validation logic, and remediation workflows</li>
+            <li>Ongoing quality monitoring dashboards and KPIs</li>
+            <li>Data lineage documentation and trust scoring</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Analytics Architecture &amp; BI</h3>
+          <p>From enterprise data warehouses to self-service dashboards, PPRP designs and deploys analytics platforms aligned to agency reporting requirements and Authority to Operate (ATO) constraints.</p>
+          <ul>
+            <li>Data warehouse and data lake architecture design</li>
+            <li>Power BI, Tableau, and cloud-native BI deployment</li>
+            <li>Executive dashboard and KPI framework development</li>
+            <li>FedRAMP-authorized platform selection and configuration</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Master Data Management</h3>
+          <p>Duplicated, conflicting records across legacy systems erode trust and waste resources. PPRP implements master data management solutions that create a single authoritative record for entities critical to mission delivery.</p>
+          <ul>
+            <li>Golden record design for person, organization, and asset domains</li>
+            <li>MDM platform evaluation and implementation</li>
+            <li>System-of-record designation and integration architecture</li>
+            <li>Deduplication, matching, and survivorship rules</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Cloud Data Migration</h3>
+          <p>PPRP guides agencies through the full arc of cloud data migration — from portfolio inventory and sequencing through cutover and post-migration optimization — with minimal operational disruption.</p>
+          <ul>
+            <li>Data migration strategy and sequencing roadmaps</li>
+            <li>Extract, transform, and load (ETL/ELT) pipeline development</li>
+            <li>AWS GovCloud, Azure Government, and Google Cloud for Government</li>
+            <li>Data validation, reconciliation, and rollback planning</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Advanced Analytics &amp; AI/ML</h3>
+          <p>PPRP applies machine learning and predictive modeling to mission-critical problems — from fraud detection to supply chain forecasting — within the security and ethical AI frameworks federal agencies require.</p>
+          <ul>
+            <li>Predictive and prescriptive modeling for program outcomes</li>
+            <li>Natural language processing for document and records analysis</li>
+            <li>AI governance, bias assessment, and responsible use frameworks</li>
+            <li>Model deployment, monitoring, and retraining pipelines</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Federal Use Cases -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Federal Application Areas</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Department of Defense — Logistics Analytics</h3>
+          <p>DoD logistics enterprises generate hundreds of millions of records across maintenance, supply, and transportation systems. PPRP has supported readiness analytics programs that integrate GCSS-Army, SAP ECC, and legacy depot data to surface predictive maintenance signals and reduce parts-induced mission downtime. Our work directly supports NDAA-required data reporting and audit-readiness mandates under DoD's Financial Improvement and Audit Remediation (FIAR) program.</p>
+        </div>
+
+        <div class="card">
+          <h3>HHS — Program Data &amp; Outcomes Measurement</h3>
+          <p>Human services agencies at HHS and their state grant recipients manage complex datasets spanning eligibility, enrollment, service delivery, and health outcomes. PPRP has designed data integration and reporting frameworks that connect Medicaid Management Information System (MMIS) records with social determinants data, enabling program managers to identify service gaps and demonstrate outcomes to congressional appropriators.</p>
+        </div>
+
+        <div class="card">
+          <h3>DHS — Performance Metrics &amp; Operational Intelligence</h3>
+          <p>DHS components operate under intense public accountability and cross-agency data-sharing requirements. PPRP supports DHS programs in building performance measurement architectures aligned to GPRA Modernization Act requirements, integrating operational data across CBP, TSA, and FEMA systems to produce integrated performance reporting for agency leadership and OMB.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Methodology -->
+  <div class="section-band">
+    <div class="container">
+      <h2>The PPRP Data Methodology</h2>
+      <div class="card-grid two-col">
+
+        <div class="card">
+          <h3>Assess</h3>
+          <p>Every engagement begins with a structured data maturity assessment covering current-state architecture, data quality, governance posture, and organizational capability. We interview program staff and IT stakeholders, catalog data sources, identify critical data elements, and score maturity against the Data Management Capability Assessment Model (DCAM) and federal benchmarks. The assessment produces a gap analysis and prioritized roadmap that grounds all downstream work in evidence rather than assumptions.</p>
+        </div>
+
+        <div class="card">
+          <h3>Design</h3>
+          <p>PPRP architects target-state solutions tailored to the agency's mission context, existing technology investments, and security classification requirements. We produce reference architectures, data flow diagrams, governance operating models, and technology selection guidance — all reviewed against agency enterprise architecture standards and security control baselines before a single line of code is written.</p>
+        </div>
+
+        <div class="card">
+          <h3>Implement</h3>
+          <p>Implementation follows an agile, sprint-based delivery model that surfaces working capabilities early and incorporates stakeholder feedback continuously. PPRP manages full delivery including platform configuration, ETL development, data quality rule implementation, dashboard construction, and integration testing — coordinating with agency ISSO, CIO, and program offices to ensure ATO alignment and change management readiness throughout.</p>
+        </div>
+
+        <div class="card">
+          <h3>Sustain</h3>
+          <p>Lasting data programs require institutionalized practices, trained staff, and documented processes. PPRP delivers knowledge transfer, standard operating procedure development, and ongoing performance monitoring frameworks that enable agency teams to maintain and extend solutions after the initial engagement concludes. We also offer retainer-based advisory services for agencies that need ongoing data program support as requirements evolve.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="orange-band section-band">
+    <div class="container" style="text-align: center;">
+      <h2 style="color: #fff;">Transform Your Data Program</h2>
+      <p class="lead" style="color: #fff; max-width: 640px; margin: 0 auto 32px;">Whether you're establishing data governance from scratch or modernizing a legacy analytics environment, PPRP brings the federal-domain expertise and technical depth to deliver results that last.</p>
+      <a href="#page-contact" class="btn-primary">Start a Conversation</a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- PAGE: Innovation Development -->
+<section id="page-innovation" class="page">
+
+  <!-- Hero -->
+  <div class="page-hero" style="background: var(--gray-lt);">
+    <div class="container">
+      <h1>Innovation Development</h1>
+      <p class="lead">Government agencies face relentless pressure to do more with constrained resources, evolving mission requirements, and an accelerating technology landscape. PPRP Innovations helps federal clients move from ad hoc experimentation to structured innovation programs — establishing the strategies, processes, and organizational capabilities that translate emerging technology into mission advantage at scale.</p>
+    </div>
+  </div>
+
+  <!-- Innovation Services -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Innovation Services</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Innovation Strategy Development</h3>
+          <p>PPRP works with agency leadership to define an innovation vision that connects to mission priorities, budget realities, and workforce capacity — producing a strategy that earns executive sponsorship and survives leadership transitions.</p>
+          <ul>
+            <li>Innovation vision and strategic objective development</li>
+            <li>Stakeholder alignment and executive sponsorship workshops</li>
+            <li>Investment portfolio and prioritization frameworks</li>
+            <li>Innovation governance model and accountability structures</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Technology Scouting &amp; Assessment</h3>
+          <p>Identifying which emerging technologies warrant investment requires systematic scanning, structured evaluation, and honest risk assessment. PPRP provides ongoing technology intelligence calibrated to agency mission domains.</p>
+          <ul>
+            <li>Emerging technology landscape analysis and trend reporting</li>
+            <li>Technology readiness level (TRL) assessment</li>
+            <li>Vendor and solution market scans</li>
+            <li>Proof-of-concept design and evaluation criteria development</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>R&amp;D Program Management</h3>
+          <p>Federal R&amp;D investments require rigorous portfolio management to ensure milestones are met, resources are deployed effectively, and results are captured in a form that decision-makers can act on.</p>
+          <ul>
+            <li>R&amp;D program portfolio design and governance</li>
+            <li>Milestone tracking, risk management, and reporting frameworks</li>
+            <li>Transition planning from research to operational deployment</li>
+            <li>SBIR/STTR program management and transition support</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Innovation Lab Design &amp; Operations</h3>
+          <p>Innovation labs succeed when they have clear charters, dedicated resources, and disciplined processes for evaluating and transitioning solutions. PPRP designs and stands up labs that deliver measurable outputs, not just optics.</p>
+          <ul>
+            <li>Lab charter, mandate, and operating model development</li>
+            <li>Physical and virtual lab environment design</li>
+            <li>Experiment pipeline, review cadence, and decision criteria</li>
+            <li>Lab performance measurement and executive reporting</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Emerging Technology Integration</h3>
+          <p>Moving a technology from pilot to production in a federal environment requires navigating security accreditation, acquisition vehicles, legacy integration, and workforce adoption — a path PPRP has traveled many times.</p>
+          <ul>
+            <li>ATO pathway planning for emerging technology deployments</li>
+            <li>Legacy system integration architecture and sequencing</li>
+            <li>Acquisition strategy and contract vehicle identification</li>
+            <li>Phased rollout planning and risk mitigation frameworks</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Change Management &amp; Adoption</h3>
+          <p>Technology without adoption is sunk cost. PPRP applies proven change management frameworks — grounded in federal workforce dynamics — to build the organizational readiness that sustains innovation outcomes beyond initial deployment.</p>
+          <ul>
+            <li>Stakeholder impact analysis and resistance assessment</li>
+            <li>Communication strategy and leadership alignment</li>
+            <li>Training program design and delivery</li>
+            <li>Adoption measurement and reinforcement planning</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Innovation Framework -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>The PPRP Innovation Framework</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Discover</h3>
+          <p>Innovation begins with a clear-eyed view of the problem landscape. In the Discover phase, PPRP conducts structured discovery with program staff, frontline operators, and leadership to surface high-value innovation opportunities, map capability gaps against mission requirements, and align the innovation agenda to agency strategic priorities.</p>
+        </div>
+
+        <div class="card">
+          <h3>Ideate</h3>
+          <p>Structured ideation sessions — drawing on internal expertise, technology scouting findings, and cross-agency benchmarking — generate a portfolio of candidate solutions. PPRP facilitates rapid idea development and preliminary feasibility screening, applying the agency's risk tolerance and acquisition constraints as filters from the start.</p>
+        </div>
+
+        <div class="card">
+          <h3>Prototype</h3>
+          <p>High-potential ideas advance to rapid prototyping cycles using lightweight, low-cost development methods. PPRP designs experiments with predefined success criteria, manages prototype development, and facilitates structured user feedback sessions to validate assumptions before significant investment is committed.</p>
+        </div>
+
+        <div class="card">
+          <h3>Pilot</h3>
+          <p>Validated concepts move to controlled operational pilots within defined environments. PPRP manages pilot operations, tracks performance against baseline metrics, documents lessons learned, and produces an evidence-based recommendation on whether to scale, iterate, or retire each initiative.</p>
+        </div>
+
+        <div class="card">
+          <h3>Scale</h3>
+          <p>Successful pilots are transitioned to full operational deployment using acquisition strategies, integration plans, and change management programs developed in earlier phases. PPRP coordinates across program, IT, acquisition, and workforce functions to ensure the transition from pilot to production is planned, resourced, and executed without mission disruption.</p>
+        </div>
+
+        <div class="card">
+          <h3>Sustain</h3>
+          <p>Operational innovations require ongoing performance monitoring, continuous improvement, and periodic technology refresh. PPRP establishes the governance structures and performance frameworks that keep deployed solutions aligned to evolving mission requirements and technology standards.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Outcomes -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Measurable Results</h2>
+      <div class="card-grid two-col">
+
+        <div class="card" style="text-align: center;">
+          <h3 style="font-size: 2.4rem; color: var(--orange);">35%</h3>
+          <p><strong>Average reduction in time-to-capability</strong> for technology initiatives managed through the PPRP Innovation Framework versus traditional waterfall delivery approaches.</p>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <h3 style="font-size: 2.4rem; color: var(--orange);">12+</h3>
+          <p><strong>Federal innovation labs established</strong> across civilian and defense agencies, each with documented charters, operating models, and performance measurement frameworks.</p>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <h3 style="font-size: 2.4rem; color: var(--orange);">80%</h3>
+          <p><strong>Pilot-to-production transition rate</strong> for PPRP-managed technology pilots, compared to a government-wide average of less than 30% based on published federal IT program data.</p>
+        </div>
+
+        <div class="card" style="text-align: center;">
+          <h3 style="font-size: 2.4rem; color: var(--orange);">$40M+</h3>
+          <p><strong>In R&amp;D portfolio value managed</strong> across SBIR transitions, emerging technology programs, and innovation lab investments under PPRP advisory and program management support.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="orange-band section-band">
+    <div class="container" style="text-align: center;">
+      <h2 style="color: #fff;">Build a Federal Innovation Capability That Lasts</h2>
+      <p class="lead" style="color: #fff; max-width: 640px; margin: 0 auto 32px;">PPRP brings the structured methodology and federal operating experience to move your agency from isolated experiments to a repeatable, mission-aligned innovation program.</p>
+      <a href="#page-contact" class="btn-primary">Start a Conversation</a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- PAGE: New Product & Business Development -->
+<section id="page-new-product" class="page">
+
+  <!-- Hero -->
+  <div class="page-hero" style="background: var(--gray-lt);">
+    <div class="container">
+      <h1>New Product &amp; Business Development</h1>
+      <p class="lead">Bringing a new product or capability to the federal market requires more than a compelling concept — it demands rigorous market validation, acquisition-aware go-to-market strategy, and deep knowledge of how government agencies make buy decisions. PPRP Innovations supports both government program offices developing new internal capabilities and private-sector firms seeking to enter or expand their federal market position.</p>
+    </div>
+  </div>
+
+  <!-- Service Offerings -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Service Offerings</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Concept Development &amp; Validation</h3>
+          <p>PPRP applies structured concept development methods that move promising ideas through rapid validation cycles — pressure-testing assumptions against real user needs and operational constraints before commitment decisions are made.</p>
+          <ul>
+            <li>Problem framing and opportunity definition workshops</li>
+            <li>User research and needs validation</li>
+            <li>Concept design sprints and rapid prototyping</li>
+            <li>Feasibility analysis across technical, organizational, and cost dimensions</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Market Analysis &amp; Competitive Intelligence</h3>
+          <p>Federal market success requires understanding not just the size of the opportunity but the acquisition patterns, incumbent landscape, and decision-making dynamics that determine how contracts are won and held.</p>
+          <ul>
+            <li>Federal market sizing and segmentation analysis</li>
+            <li>Incumbent analysis and competitive positioning</li>
+            <li>Procurement pattern and vehicle utilization research</li>
+            <li>Agency budget and strategic plan alignment mapping</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Business Case Development</h3>
+          <p>Federal decision-makers require structured, evidence-based business cases that quantify benefits in terms of mission impact, cost avoidance, and risk reduction — framed against the agency's specific strategic priorities.</p>
+          <ul>
+            <li>Cost-benefit analysis and return on investment modeling</li>
+            <li>Alternatives analysis aligned to OMB A-11 requirements</li>
+            <li>Risk register and sensitivity analysis</li>
+            <li>Executive briefing materials and decision-ready presentations</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Go-to-Market Strategy</h3>
+          <p>A federal go-to-market strategy must account for long acquisition cycles, teaming requirements, proposal timing, and the relationship-building that precedes formal procurements. PPRP designs strategies grounded in how agencies actually buy.</p>
+          <ul>
+            <li>Target agency identification and prioritization</li>
+            <li>Teaming strategy and partner ecosystem development</li>
+            <li>Contract vehicle selection and vehicle access roadmaps</li>
+            <li>Capture planning and opportunity pipeline development</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Product Lifecycle Management</h3>
+          <p>Federal technology products require disciplined lifecycle management to remain compliant, competitive, and aligned to agency requirements across multi-year contract periods and evolving technology landscapes.</p>
+          <ul>
+            <li>Product roadmap development and stakeholder alignment</li>
+            <li>Feature prioritization and backlog management frameworks</li>
+            <li>Technology refresh planning and sunset strategy</li>
+            <li>Performance measurement and customer feedback systems</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Federal Market Entry Strategy</h3>
+          <p>For companies new to federal contracting, PPRP provides end-to-end market entry guidance — from SAM registration and socioeconomic certification strategy through first contract award and performance management.</p>
+          <ul>
+            <li>Registrations, certifications, and set-aside qualification assessment</li>
+            <li>NAICS code strategy and capability statement development</li>
+            <li>Small business program navigation (8(a), WOSB, HUBZone, SDVOSB)</li>
+            <li>Prime and subcontractor teaming strategy</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Methodology -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>PPRP's Development Methodology</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Ideate</h3>
+          <p>Structured ideation workshops bring together program stakeholders, subject matter experts, and end users to surface unmet needs and generate candidate solutions. PPRP facilitates these sessions using design thinking methods adapted for federal operating environments, producing a prioritized concept portfolio grounded in real user and mission requirements.</p>
+        </div>
+
+        <div class="card">
+          <h3>Validate</h3>
+          <p>Each candidate concept is subjected to rapid validation — testing core assumptions against user needs, acquisition constraints, and organizational readiness before resources are committed to development. PPRP designs low-cost validation experiments that answer the riskiest questions first, dramatically reducing the cost of discovering flawed assumptions.</p>
+        </div>
+
+        <div class="card">
+          <h3>Build</h3>
+          <p>Validated concepts advance to development with clear success criteria, defined user acceptance standards, and an acquisition strategy in place. PPRP provides product management support, technical oversight, and stakeholder communication to keep development aligned to mission requirements and schedule commitments throughout the build phase.</p>
+        </div>
+
+        <div class="card">
+          <h3>Launch</h3>
+          <p>Successful launches in federal environments require coordinated training, communication, and operational readiness activities that begin well before go-live. PPRP develops and executes launch plans that account for agency change management dynamics, legacy system transitions, and the stakeholder communication required to build early adoption and sustain momentum.</p>
+        </div>
+
+        <div class="card">
+          <h3>Optimize</h3>
+          <p>Post-launch performance monitoring surfaces the product usage patterns, user feedback, and operational data needed to prioritize improvements and demonstrate return on investment. PPRP establishes the measurement frameworks and review cadences that keep deployed products evolving in response to user needs and mission changes.</p>
+        </div>
+
+        <div class="card">
+          <h3>Scale</h3>
+          <p>Proven products are positioned for agency-wide or cross-agency adoption through targeted expansion strategies, additional contract vehicle access, and updated business cases that reflect operational track records. PPRP supports replication planning, new agency onboarding, and the enterprise architecture alignment required for broader deployment.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Federal Focus -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Federal Market Expertise</h2>
+      <p style="max-width: 800px; margin-bottom: 40px;">The federal market operates on fundamentally different rules than commercial markets — longer procurement cycles, complex socioeconomic programs, mandatory contract vehicles, and procurement regulations that shape every aspect of how products are developed, priced, and sold. PPRP's team includes former contracting officers, program managers, and industry capture professionals who bring insider knowledge to both sides of the market.</p>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Federal Acquisition Strategy</h3>
+          <p>Winning federal contracts requires understanding not just what agencies need but how they buy — which contract vehicles they prefer, how they structure source selections, and what acquisition strategies open or foreclose opportunities. PPRP advises clients on acquisition strategies that match the opportunity to the client's strengths and competitive position.</p>
+          <ul>
+            <li>FAR/DFARS compliance and acquisition planning</li>
+            <li>Contract vehicle identification (GSA MAS, GWACs, IDIQs, BPAs)</li>
+            <li>Price-to-win analysis and competitive pricing strategy</li>
+            <li>Proposal strategy, writing support, and color team facilitation</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>SBIR/STTR Program Navigation</h3>
+          <p>The Small Business Innovation Research and Small Business Technology Transfer programs represent a critical pathway for technology companies seeking to commercialize innovations in the federal market. PPRP provides end-to-end support for companies pursuing Phase I, Phase II, and Phase III awards across DoD, NIH, NSF, and civilian agency SBIR programs.</p>
+          <ul>
+            <li>Topic identification, feasibility assessment, and proposal development</li>
+            <li>Technical volume writing and commercialization plan development</li>
+            <li>Phase II to Phase III transition planning and advocacy</li>
+            <li>Direct-to-Phase II and sole-source award strategy</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Contract Vehicle Strategy</h3>
+          <p>Access to the right contract vehicles is a prerequisite for competing effectively in the federal market. PPRP advises clients on building a contract vehicle portfolio that matches their target agencies, capability mix, and growth strategy — from initial GSA Schedule onboarding through pursuit of large IDIQ vehicles.</p>
+          <ul>
+            <li>Contract vehicle gap analysis and prioritization</li>
+            <li>GSA MAS offer preparation and negotiation support</li>
+            <li>GWAC and agency IDIQ pursuit strategy</li>
+            <li>Teaming to access vehicles held by partners</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="orange-band section-band">
+    <div class="container" style="text-align: center;">
+      <h2 style="color: #fff;">Accelerate Your Federal Market Position</h2>
+      <p class="lead" style="color: #fff; max-width: 640px; margin: 0 auto 32px;">Whether you're developing a new product for internal agency use or building a commercial offering for the federal market, PPRP brings the acquisition knowledge, market intelligence, and product development expertise to get you there faster.</p>
+      <a href="#page-contact" class="btn-primary">Start a Conversation</a>
+    </div>
+  </div>
+
+</section>
+
+    <!-- ============================================================
+     PAGE: Performance Measurement & Evaluation
+     id="page-performance"
+     ============================================================ -->
+<section class="page" id="page-performance">
+
+  <!-- HERO -->
+  <div class="page-hero section-band gray-lt">
+    <div class="container">
+      <h1>Performance Measurement &amp; Evaluation</h1>
+      <p class="lead">Federal agencies are under increasing pressure to demonstrate that programs produce measurable results for the American public. PPRP Innovations partners with agency program offices, evaluation units, and budget teams to design rigorous measurement frameworks, conduct independent evaluations, and produce the evidence needed to meet GPRA Modernization Act requirements, OMB performance reporting mandates, and agency strategic plan commitments. Our work turns accountability requirements into genuine management tools that improve decision-making and program outcomes.</p>
+    </div>
+  </div>
+
+  <!-- CORE SERVICES -->
+  <div class="section-band">
+    <div class="container">
+      <h2>What We Deliver</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Logic Model Development</h3>
+          <p>We work with program staff to articulate the theory of change linking inputs, activities, outputs, and short-, medium-, and long-term outcomes. A well-constructed logic model is the foundation of every evaluation and performance measurement system we build.</p>
+          <ul>
+            <li>Program logic model workshops and facilitation</li>
+            <li>Theory of change documentation</li>
+            <li>Assumption mapping and risk identification</li>
+            <li>Visual logic model diagrams for stakeholder communication</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>KPI Framework Design</h3>
+          <p>We translate strategic goals into measurable performance indicators that are meaningful, feasible to collect, and aligned with OMB and agency reporting requirements. Our KPI frameworks distinguish between output, outcome, and efficiency measures and include clear operational definitions.</p>
+          <ul>
+            <li>Performance indicator inventory and gap analysis</li>
+            <li>Indicator selection and prioritization</li>
+            <li>Operational definitions and data collection protocols</li>
+            <li>Baseline establishment and target-setting methodology</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Program Evaluation Design</h3>
+          <p>We design evaluations that answer the questions agency leadership and OMB actually care about — whether the program works, for whom, under what conditions, and at what cost. Our evaluation designs range from rapid-cycle process evaluations to multi-year outcome and impact studies.</p>
+          <ul>
+            <li>Evaluation questions development with stakeholders</li>
+            <li>Methodology selection (experimental, quasi-experimental, qualitative)</li>
+            <li>Evaluation design documentation and OMB clearance support</li>
+            <li>Data collection instrument design and testing</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Impact Assessment</h3>
+          <p>PPRP designs and conducts impact assessments that isolate program effects from other influences, providing defensible evidence for budget justifications, congressional testimony, and evidence-based policy decisions.</p>
+          <ul>
+            <li>Comparison group identification and design</li>
+            <li>Difference-in-differences and regression discontinuity analyses</li>
+            <li>Contribution analysis for programs where experiments are infeasible</li>
+            <li>Cost-effectiveness and return-on-investment estimation</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Performance Scorecard Development</h3>
+          <p>We build performance scorecards and dashboards that give program managers, executives, and oversight bodies a coherent picture of program health. Our scorecards integrate data from multiple systems and present results at the right level of aggregation for each audience.</p>
+          <ul>
+            <li>Scorecard architecture and indicator weighting</li>
+            <li>Dashboard design for executive and operational audiences</li>
+            <li>Automated data feed integration specifications</li>
+            <li>Quarterly and annual reporting templates</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Federal Reporting Compliance (GPRA, OMB A-11)</h3>
+          <p>Navigating GPRA Modernization Act requirements, OMB Circular A-11 performance sections, and performance.gov submissions demands specialized expertise. PPRP provides end-to-end support for agencies meeting these obligations accurately and on schedule.</p>
+          <ul>
+            <li>Annual Performance Plan and Report (APP/APR) preparation</li>
+            <li>Priority Goal and Agency Priority Goal (APG) documentation</li>
+            <li>Performance.gov content development and review</li>
+            <li>Cross-agency priority goal coordination support</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- EVALUATION APPROACH -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Our Evaluation Approach</h2>
+      <p>PPRP applies a participatory, mixed-methods evaluation philosophy rooted in federal evaluation standards and the American Evaluation Association's guiding principles. We believe evaluations are most useful when program staff, beneficiaries, and leadership are engaged throughout the process — not just at the end when a report lands on a desk.</p>
+      <p>We distinguish between developmental evaluation, which supports program learning during implementation; formative evaluation, which informs program improvement before full scale-up; and summative evaluation, which assesses effectiveness once a program has matured. Each type of evaluation requires different designs, timelines, and ways of engaging stakeholders, and we work with agencies to choose the approach most appropriate to their program's stage and evidence needs.</p>
+      <p>Our mixed-methods approach combines quantitative performance data with qualitative insight from interviews, focus groups, and document review. This pairing produces findings that are statistically grounded and contextually rich — the combination that makes evidence actionable. We adhere to OMB's Evidence Act requirements and ensure all data collections involving the public comply with the Paperwork Reduction Act and applicable privacy statutes.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Participatory Design</h3>
+          <p>Stakeholders co-develop evaluation questions, review data collection instruments, and validate preliminary findings — ensuring the evaluation serves real management needs rather than compliance checkboxes alone.</p>
+        </div>
+        <div class="card">
+          <h3>Mixed Methods</h3>
+          <p>We combine administrative data analysis, survey research, and in-depth qualitative inquiry. Each method compensates for the blind spots of the others, producing conclusions that hold up under scrutiny.</p>
+        </div>
+        <div class="card">
+          <h3>Developmental to Summative</h3>
+          <p>PPRP designs evaluation systems that grow with programs — building the data infrastructure during implementation so that summative impact questions can be answered rigorously when the time comes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEDERAL COMPLIANCE -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Federal Performance Requirements</h2>
+      <p>The GPRA Modernization Act of 2010 established the current framework for federal performance management, requiring agencies to maintain strategic plans, annual performance plans and reports, and a portfolio of agency priority goals. OMB Circular A-11 Part 6 translates these statutory requirements into detailed operational guidance that changes with each budget cycle. Performance.gov provides the public-facing accountability layer. Together, these requirements create a substantial annual compliance burden — and an opportunity, when managed well, to build management systems that genuinely improve programs.</p>
+      <p>PPRP has supported agencies in meeting each layer of this framework. We understand what OMB budget examiners look for in performance plans, how to structure priority goal action plans for maximum credibility, and how to present unfavorable results in ways that demonstrate honest management rather than problems to hide.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>GPRA Modernization Act</h3>
+          <p>We support all statutory deliverables: four-year strategic plans, annual performance plans, annual performance reports, and Priority Goal documentation. Our team stays current on OMB guidance updates and translates them into actionable steps for agency program offices.</p>
+        </div>
+        <div class="card">
+          <h3>Evidence Act Implementation</h3>
+          <p>The Foundations for Evidence-Based Policymaking Act requires agencies to appoint Evaluation Officers, develop annual evaluation plans, and build learning agendas. PPRP supports the full Evidence Act implementation lifecycle from capacity assessment through learning agenda execution.</p>
+        </div>
+        <div class="card">
+          <h3>OMB Performance Reviews</h3>
+          <p>We prepare agencies for quarterly performance reviews, Program Management Improvement Accountability Act reporting, and cross-agency priority goal coordination. Our preparation work ensures agencies enter OMB conversations with clean data, clear narratives, and credible improvement plans.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Demonstrated Impact</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Performance Plan Modernization</h3>
+          <p>Redesigned the performance measurement architecture for a civilian agency with 14 major program areas, reducing the number of reported indicators from 180 to 42 without sacrificing OMB coverage — while increasing the percentage of indicators backed by reliable, regularly updated data from 55% to 94%.</p>
+        </div>
+        <div class="card">
+          <h3>Rapid-Cycle Program Evaluation</h3>
+          <p>Conducted a six-month formative evaluation of a federal workforce development program serving over 3,000 participants annually, delivering actionable findings in time to inform a mid-year program redesign that improved completion rates by 18 percentage points in the following cohort.</p>
+        </div>
+        <div class="card">
+          <h3>Evidence Act Learning Agenda</h3>
+          <p>Developed a four-year evaluation and evidence-building plan for a law enforcement agency, including a full inventory of existing evidence, identification of critical evidence gaps, and a phased evaluation schedule aligned to the agency's budget and rulemaking calendar.</p>
+        </div>
+        <div class="card">
+          <h3>Cross-Agency Goal Coordination</h3>
+          <p>Provided coordination and reporting support for a cross-agency priority goal spanning five departments, designing shared performance indicators, a consolidated quarterly reporting process, and a data quality review protocol that reduced reporting errors by over 60%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="orange-band section-band">
+    <div class="container">
+      <h2>Ready to Strengthen Your Performance Management?</h2>
+      <p>PPRP Innovations brings the technical expertise and federal context to build measurement systems that work for your agency — not just for your compliance checklist. Contact our team to discuss your performance management and evaluation needs.</p>
+      <a href="#page-contact" class="btn-secondary">Talk to Our Team</a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE: Strategy & Strategic Planning
+     id="page-strategy"
+     ============================================================ -->
+<section class="page" id="page-strategy">
+
+  <!-- HERO -->
+  <div class="page-hero section-band gray-lt">
+    <div class="container">
+      <h1>Strategy &amp; Strategic Planning</h1>
+      <p class="lead">Effective strategy in the federal government is not a planning exercise — it is a commitment to directing resources, capabilities, and leadership attention toward outcomes that matter. PPRP Innovations facilitates rigorous, inclusive strategic planning processes for federal agencies, defense components, and government-funded organizations. We help leadership teams move from diffuse mission statements and competing priorities to clear strategic direction, executable goals, and performance frameworks that keep the organization accountable over multi-year planning cycles.</p>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Strategic Planning Services</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Strategic Plan Development</h3>
+          <p>We guide agency leadership and program offices through the full strategic plan development cycle — from environmental scanning and stakeholder input through final document production and OMB review. Our strategic plans are readable, actionable, and compliant with GPRA Modernization Act requirements.</p>
+          <ul>
+            <li>Four-year strategic plan development for GPRA compliance</li>
+            <li>Mission, vision, and values facilitation and documentation</li>
+            <li>Strategic goal and objective architecture</li>
+            <li>Performance indicator development aligned to strategic objectives</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Facilitation &amp; Workshop Design</h3>
+          <p>Strategic planning only works when the people doing the work believe in the direction. PPRP designs and facilitates structured workshops that surface genuine organizational insight, resolve competing perspectives, and build the shared ownership that makes implementation possible.</p>
+          <ul>
+            <li>Senior leadership strategic visioning sessions</li>
+            <li>Cross-functional goal-setting workshops</li>
+            <li>Environmental scanning and SWOT facilitation</li>
+            <li>Priority-setting and trade-off analysis sessions</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Enterprise Architecture &amp; Alignment</h3>
+          <p>Strategy is only as strong as the organizational structures, processes, and capabilities aligned behind it. We assess gaps between strategic intent and operational reality and design alignment frameworks that connect budget, workforce, technology, and performance management to strategic goals.</p>
+          <ul>
+            <li>Strategy-to-operations alignment mapping</li>
+            <li>Capability gap analysis relative to strategic objectives</li>
+            <li>Budget-to-strategy alignment assessment</li>
+            <li>Organizational design recommendations</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Organizational Assessment</h3>
+          <p>Before designing strategy, we help agencies understand where they stand. Our organizational assessments examine mission effectiveness, operational efficiency, workforce capabilities, stakeholder relationships, and the external environment — providing the factual foundation for informed strategic decisions.</p>
+          <ul>
+            <li>Mission and mandate analysis</li>
+            <li>Operational efficiency review</li>
+            <li>Workforce and capability inventory</li>
+            <li>Stakeholder perception surveys and interviews</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Mission &amp; Vision Alignment</h3>
+          <p>We help agencies articulate what they exist to accomplish and where they are headed — then we test whether the rest of the strategic plan is actually aligned to that direction. Many agencies discover that their stated priorities and their resource allocation tell different stories; we help close that gap.</p>
+          <ul>
+            <li>Mission statement review and refinement</li>
+            <li>Vision development and leadership alignment</li>
+            <li>Values clarification and behavioral definition</li>
+            <li>Alignment audit across programs, budget, and performance goals</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Stakeholder Engagement</h3>
+          <p>Federal strategy succeeds or fails based on the quality of relationships with Congress, OMB, the public, partner agencies, and the workforce. We design and implement structured stakeholder engagement processes that surface legitimate competing perspectives and build the political support strategic plans need to survive changes in leadership.</p>
+          <ul>
+            <li>Stakeholder mapping and engagement strategy</li>
+            <li>Congressional liaison outreach coordination</li>
+            <li>Public comment process design and analysis</li>
+            <li>Workforce engagement surveys and listening sessions</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- PLANNING PROCESS -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Our Planning Process</h2>
+      <p>PPRP's strategic planning methodology is structured around six sequential phases that move an agency from raw ambition to executable strategy. Each phase produces tangible deliverables and decision points, ensuring leadership remains actively engaged rather than receiving a completed document at the end of a months-long process.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Discover</h3>
+          <p>We begin by understanding the agency's statutory mandate, current performance, existing planning documents, stakeholder landscape, and operating environment. This phase prevents strategic plans built on assumptions that do not reflect organizational reality.</p>
+        </div>
+        <div class="card">
+          <h3>Analyze</h3>
+          <p>Environmental scanning, SWOT analysis, and stakeholder input are synthesized into a clear picture of where the agency stands, what external forces are shaping its future, and where the greatest strategic leverage points lie.</p>
+        </div>
+        <div class="card">
+          <h3>Design</h3>
+          <p>Working with agency leadership, we design the strategic architecture — the hierarchy of goals, objectives, and strategies that translates mission and vision into actionable direction. This is typically the most intensive facilitation phase of the engagement.</p>
+        </div>
+        <div class="card">
+          <h3>Align</h3>
+          <p>We test the draft strategic plan against budget reality, workforce capacity, existing program commitments, and stakeholder expectations — identifying misalignments and working with leadership to resolve them before the plan is finalized.</p>
+        </div>
+        <div class="card">
+          <h3>Implement</h3>
+          <p>PPRP develops the implementation architecture that connects strategic goals to operational work: priority goal action plans, initiative charters, resource allocation guidance, and governance structures that keep the strategy alive after publication.</p>
+        </div>
+        <div class="card">
+          <h3>Monitor</h3>
+          <p>Strategy without accountability is aspiration. We design the performance monitoring and reporting cadence — quarterly reviews, annual assessments, and mid-cycle adjustments — that keeps leadership informed and the organization on course.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEDERAL AGENCY EXPERIENCE -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Federal Agency Experience</h2>
+      <p>PPRP has supported strategic planning engagements across the federal government's diverse mission landscape. Our experience spans military departments and defense agencies navigating the complexities of National Defense Strategy alignment; civilian agencies managing large benefit programs, regulatory functions, and service delivery networks; law enforcement and national security components with heightened sensitivity requirements; and public health and human services agencies balancing population health mandates with resource constraints.</p>
+      <p>Federal strategic plans take several forms depending on statutory requirements, OMB guidance, and organizational context. We have developed four-year agency-wide strategic plans compliant with the GPRA Modernization Act; component-level strategic plans aligned to department-wide direction; program-specific strategic plans for major programs undergoing review or redesign; and functional strategic plans for mission-support areas such as human capital, information technology, and acquisition.</p>
+      <p>Across all of these contexts, our work is grounded in the same conviction: strategy is a leadership responsibility, and consultants who write plans without genuine leadership engagement produce documents that sit on shelves. PPRP's facilitative approach ensures that the strategy reflects what agency leadership actually believes and intends to pursue — which is the only kind of strategy that gets implemented.</p>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="orange-band section-band">
+    <div class="container">
+      <h2>Build a Strategy Your Agency Can Execute</h2>
+      <p>Strategic planning is an investment in organizational clarity and direction. PPRP Innovations brings the facilitation skills, federal experience, and analytical rigor to make that investment pay off. Reach out to begin a conversation about your agency's planning needs.</p>
+      <a href="#page-contact" class="btn-secondary">Start the Conversation</a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE: Discovery & User Research
+     id="page-discovery"
+     ============================================================ -->
+<section class="page" id="page-discovery">
+
+  <!-- HERO -->
+  <div class="page-hero section-band gray-lt">
+    <div class="container">
+      <h1>Discovery &amp; User Research</h1>
+      <p class="lead">Government services exist to serve people — but too often, those services are designed around agency processes rather than the actual needs and behaviors of the people using them. PPRP Innovations applies human-centered design principles and rigorous user research methods to federal service delivery, helping agencies understand who they serve, how those people interact with government systems, where friction and failure occur, and how programs and services can be redesigned to deliver better outcomes. Our discovery and research work produces the evidence base that makes service transformation possible.</p>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <div class="section-band">
+    <div class="container">
+      <h2>Research &amp; Discovery Services</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>User Interviews &amp; Contextual Inquiry</h3>
+          <p>Surveys tell you what people say they do. Interviews and contextual inquiry reveal what people actually do, think, and feel when they interact with government services. PPRP conducts structured and semi-structured interviews with program participants, frontline staff, and other stakeholders to surface the lived experience of government service delivery.</p>
+          <ul>
+            <li>Interview protocol development and pilot testing</li>
+            <li>Participant recruitment within federal privacy requirements</li>
+            <li>Contextual inquiry sessions with think-aloud protocols</li>
+            <li>Transcript analysis and theme synthesis</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Stakeholder Workshop Facilitation</h3>
+          <p>Many of the most important insights about government services live in the minds of frontline staff, program managers, and partner organizations who work with the system every day. PPRP designs and facilitates workshops that extract and organize this institutional knowledge into actionable research findings.</p>
+          <ul>
+            <li>Co-design workshops with program staff and beneficiaries</li>
+            <li>Assumption-mapping and constraint-identification sessions</li>
+            <li>Affinity diagramming and priority-setting facilitation</li>
+            <li>Remote and hybrid facilitation for distributed teams</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Journey Mapping</h3>
+          <p>Journey maps translate complex, multi-touchpoint government service experiences into visual narratives that make service failures visible and prioritize where to intervene. PPRP develops journey maps grounded in research data rather than internal assumptions about how services work.</p>
+          <ul>
+            <li>Current-state journey mapping with research validation</li>
+            <li>Multi-channel journey documentation (online, phone, in-person)</li>
+            <li>Emotion and pain-point mapping at each service stage</li>
+            <li>Future-state journey vision development</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Needs Assessment &amp; Gap Analysis</h3>
+          <p>Before redesigning a service, agencies need to understand the gap between what currently exists and what the population being served actually needs. PPRP conducts needs assessments that combine quantitative analysis of program data with qualitative research to produce a comprehensive picture of unmet need.</p>
+          <ul>
+            <li>Population needs analysis using administrative data</li>
+            <li>Service gap mapping against identified needs</li>
+            <li>Access and equity assessment by population segment</li>
+            <li>Prioritization framework for addressing identified gaps</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Usability Testing &amp; Evaluation</h3>
+          <p>Federal digital services must meet the Web Content Accessibility Guidelines and the 21st Century Integrated Digital Experience Act standards — but meeting technical compliance is different from being genuinely usable. PPRP conducts usability testing that evaluates whether real users can successfully accomplish tasks with agency digital tools and services.</p>
+          <ul>
+            <li>Usability test protocol design and participant recruitment</li>
+            <li>Moderated and unmoderated usability sessions</li>
+            <li>Accessibility evaluation with assistive technology users</li>
+            <li>Findings synthesis with severity-rated recommendations</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Service Design &amp; Blueprinting</h3>
+          <p>Service blueprints extend the journey map into the operational backstage — capturing the staff actions, systems, processes, and policies that enable (or obstruct) each moment of the user experience. PPRP service blueprints connect front-stage service improvements to the back-stage operational changes required to sustain them.</p>
+          <ul>
+            <li>Current-state service blueprint development</li>
+            <li>System and process integration mapping</li>
+            <li>Policy and regulatory constraint identification</li>
+            <li>Future-state service blueprint with implementation requirements</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- RESEARCH METHODS -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Research Methods</h2>
+      <p>PPRP employs both qualitative and quantitative research methods, selecting and combining approaches based on the specific questions an engagement needs to answer. Qualitative methods — interviews, observation, focus groups, and document analysis — are suited to understanding the how and why of human behavior: what people believe about a service, how they navigate it, and what makes it confusing, frustrating, or effective. Quantitative methods — surveys, administrative data analysis, and usage analytics — are suited to understanding the how many and how much: how often certain experiences occur, which populations are most affected, and whether changes in service design produce measurable improvements.</p>
+      <p>Federal user research introduces considerations that are absent from most commercial research contexts. Research involving federal employees or the public may require Institutional Review Board review and informed consent processes. Any research that collects personally identifiable information must be designed in compliance with the Privacy Act of 1974 and applicable agency privacy policies. Surveys of ten or more members of the public require Paperwork Reduction Act clearance from OMB — a process that PPRP has navigated successfully across multiple agencies and can support from initial design through final approval. All digital research must meet Section 508 accessibility requirements to ensure that people with disabilities can participate fully.</p>
+      <p>These federal-specific requirements are not obstacles to good research — they are constraints that disciplined researchers incorporate into their designs from the beginning. PPRP's familiarity with these requirements means that our research plans are executable in the federal context from the moment they are approved, without the delays that result from discovering compliance requirements late in the process.</p>
+    </div>
+  </div>
+
+  <!-- DELIVERABLES -->
+  <div class="section-band">
+    <div class="container">
+      <h2>What You Receive</h2>
+      <p>Discovery and user research engagements produce a portfolio of research artifacts that document findings and translate them into actionable direction for program and technology teams. PPRP calibrates the specific deliverable set to each engagement's scope and audience, but our research projects typically produce some combination of the following:</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Research Reports</h3>
+          <p>Comprehensive documentation of research objectives, methodology, participant demographics, key findings, and recommendations — written for agency leadership, program managers, and technology teams. Research reports include supporting evidence for each finding and severity or priority ratings for recommendations.</p>
+        </div>
+        <div class="card">
+          <h3>Journey Maps &amp; Personas</h3>
+          <p>Visual representations of the user experience and the distinct types of people who interact with a service. These artifacts are designed for display and reference throughout a design or redesign project, keeping teams focused on actual users rather than abstract requirements.</p>
+        </div>
+        <div class="card">
+          <h3>Service Blueprints</h3>
+          <p>Detailed operational maps linking the user experience to the staff actions, systems, policies, and processes that enable it. Service blueprints are the primary tool for planning operational changes alongside service redesigns and for identifying systemic root causes of service failures.</p>
+        </div>
+        <div class="card">
+          <h3>Findings Presentations</h3>
+          <p>Facilitated readout sessions and slide decks that bring research findings to life for agency leadership, oversight bodies, and cross-functional teams. PPRP presentations are designed to generate conversation and decision-making, not just transfer information.</p>
+        </div>
+        <div class="card">
+          <h3>Recommendations Roadmaps</h3>
+          <p>Prioritized, sequenced action plans that translate research findings into concrete next steps — organized by feasibility, impact, and dependency. Recommendations roadmaps connect discovery work to design and implementation phases and are structured for use in budget and planning processes.</p>
+        </div>
+        <div class="card">
+          <h3>Research Repositories</h3>
+          <p>For agencies conducting ongoing user research, PPRP designs and populates research repositories that make findings accessible and reusable across projects and teams — preventing the institutional knowledge loss that occurs when research lives only in individual consultants' files.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="orange-band section-band">
+    <div class="container">
+      <h2>Put Your Users at the Center</h2>
+      <p>The agencies delivering the best government services share one trait: they have invested in understanding the people they serve. PPRP Innovations can help you build that understanding and translate it into programs and services that work better for everyone. Contact us to discuss your discovery and research needs.</p>
+      <a href="#page-contact" class="btn-secondary">Contact PPRP Innovations</a>
+    </div>
+  </div>
+
+</section>
+
+    <!-- ============================================================
+     PAGE: Books & Publications  id="page-books"
+     ============================================================ -->
+<section id="page-books" class="page">
+
+  <!-- Hero -->
+  <div class="page-hero" style="background:var(--gray-lt);">
+    <div class="container">
+      <h1>Books &amp; Publications</h1>
+      <p class="lead">PPRP Innovations is committed to advancing knowledge and practice in federal program management, data analytics, and public-sector innovation. Our published works, white papers, and research contributions reflect the same evidence-based thinking we bring to every client engagement — practical guidance grounded in real-world federal experience.</p>
+    </div>
+  </div>
+
+  <!-- Published Works -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <h2>Published Works</h2>
+
+      <!-- Book 1 -->
+      <div class="card" style="margin-bottom:32px;">
+        <div style="display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start;">
+          <div style="background:var(--gray-lt);height:280px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);">
+            <span style="font-family:Merriweather,serif;font-size:13px;color:var(--gray);text-align:center;padding:16px;">Book Cover</span>
+          </div>
+          <div>
+            <h3 style="margin-top:0;">Data-Driven Decision Making for Federal Organizations</h3>
+            <p style="color:var(--gray);font-size:15px;margin-bottom:16px;">Raheem Sanders, MPH</p>
+            <p>Federal agencies generate enormous volumes of data, yet many organizations struggle to translate raw information into decisions that improve mission outcomes. This book provides a practical, end-to-end framework for building a data-driven culture inside government organizations — from establishing governance structures and data quality standards to deploying analytics that inform budget allocations, program design, and performance reporting. Drawing on case studies from agency transformations across defense, health, and civilian sectors, the authors walk readers through the organizational, technical, and cultural dimensions of data maturity. Each chapter includes implementation checklists, common failure modes, and leadership guidance tailored to the constraints unique to federal environments. The book addresses OMB and GAO data policy requirements, agency reporting mandates, and the practical realities of working within legacy IT infrastructure. Whether you are a program manager, a Chief Data Officer, or an agency executive, this book equips you with the tools to move from instinct-based decisions to evidence-backed outcomes that withstand congressional and inspector general scrutiny.</p>
+            <p style="font-weight:600;margin-bottom:8px;">Key Topics</p>
+            <ul>
+              <li>Federal data governance frameworks and policy alignment</li>
+              <li>Analytics maturity models for government organizations</li>
+              <li>Building cross-agency data-sharing agreements</li>
+              <li>Performance measurement dashboards tied to mission outcomes</li>
+              <li>Data literacy training for the federal workforce</li>
+              <li>Case studies: agency-wide data transformation programs</li>
+            </ul>
+            <p style="margin-top:16px;padding:12px;background:var(--gray-lt);border-radius:4px;font-size:15px;">
+              <strong>Availability:</strong> Amazon &nbsp;|&nbsp; Government Bookstore &nbsp;|&nbsp; <a href="mailto:info@pprpinnovations.com">Contact for bulk orders</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book 2 -->
+      <div class="card" style="margin-bottom:32px;">
+        <div style="display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start;">
+          <div style="background:var(--gray-lt);height:280px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);">
+            <span style="font-family:Merriweather,serif;font-size:13px;color:var(--gray);text-align:center;padding:16px;">Book Cover</span>
+          </div>
+          <div>
+            <h3 style="margin-top:0;">Evidence-Based Program Evaluation: A Practitioner's Guide for Government</h3>
+            <p style="color:var(--gray);font-size:15px;margin-bottom:16px;">Raheem Sanders, MPH</p>
+            <p>Program evaluation in the federal context demands rigor, independence, and an understanding of the political and institutional dynamics that shape how findings are received. This practitioner's guide walks program managers and evaluation officers through the full evaluation lifecycle — from defining evaluation questions and constructing logic models to selecting appropriate methods, managing mixed-method designs, and communicating findings to executive and Congressional audiences. The book addresses the statutory requirements of the Evidence Act of 2018, OMB's Evidence Agenda, and agency Learning Agenda processes, giving practitioners clear guidance on integrating evaluation into annual budget and planning cycles. Case studies drawn from workforce development, veterans services, and infrastructure grant programs illustrate both the challenges and the high-impact potential of well-designed evaluations. Special attention is given to rapid evaluation methods suited to the compressed timelines of federal policy windows, and to building internal evaluation capacity that persists beyond any single contract engagement.</p>
+            <p style="font-weight:600;margin-bottom:8px;">Key Topics</p>
+            <ul>
+              <li>Evaluation design: formative, summative, and developmental approaches</li>
+              <li>Constructing logic models aligned to agency strategic goals</li>
+              <li>Mixed-methods integration: surveys, interviews, and administrative data</li>
+              <li>Evidence Act compliance and Learning Agenda development</li>
+              <li>Communicating findings to non-technical stakeholders</li>
+              <li>Building durable evaluation capacity within federal agencies</li>
+            </ul>
+            <p style="margin-top:16px;padding:12px;background:var(--gray-lt);border-radius:4px;font-size:15px;">
+              <strong>Availability:</strong> Amazon &nbsp;|&nbsp; Government Bookstore &nbsp;|&nbsp; <a href="mailto:info@pprpinnovations.com">Contact for bulk orders</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Book 3 -->
+      <div class="card" style="margin-bottom:0;">
+        <div style="display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start;">
+          <div style="background:var(--gray-lt);height:280px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);">
+            <span style="font-family:Merriweather,serif;font-size:13px;color:var(--gray);text-align:center;padding:16px;">Book Cover</span>
+          </div>
+          <div>
+            <h3 style="margin-top:0;">Strategic Innovation in Public Sector Organizations</h3>
+            <p style="color:var(--gray);font-size:15px;margin-bottom:16px;">Raheem Sanders, MPH</p>
+            <p>Innovation in government is not an accident — it is the product of deliberate organizational choices, leadership commitment, and structures that allow experimentation without sacrificing accountability. This book maps the innovation landscape for federal agencies, examining how leading departments have built internal capacity for continuous improvement, technology adoption, and human-centered service delivery. Chapters cover design thinking and agile delivery in federal environments, the governance structures that enable innovation labs to survive beyond their initial mandates, and change management strategies tailored to unionized and highly regulated workforces. The authors analyze the federal innovation ecosystem — including the role of Presidential Innovation Fellows, 18F, the Lab at OPM, and agency-specific innovation centers — drawing out lessons applicable to any organization navigating the tension between process discipline and adaptive capacity. Technology chapters address AI governance, cloud migration decision frameworks, and the challenge of procuring emerging technologies through traditional acquisition channels. The book concludes with a roadmap for leaders who want to build innovation into their agency's operating model rather than treating it as a special initiative.</p>
+            <p style="font-weight:600;margin-bottom:8px;">Key Topics</p>
+            <ul>
+              <li>Innovation frameworks adapted for the federal regulatory environment</li>
+              <li>Change management strategies for government workforces</li>
+              <li>Technology adoption: AI, cloud, and digital service delivery</li>
+              <li>Federal innovation labs: governance, funding, and sustainability</li>
+              <li>Human-centered design in service delivery transformation</li>
+              <li>Case studies: agency innovation programs and their measured outcomes</li>
+            </ul>
+            <p style="margin-top:16px;padding:12px;background:var(--gray-lt);border-radius:4px;font-size:15px;">
+              <strong>Availability:</strong> Amazon &nbsp;|&nbsp; Government Bookstore &nbsp;|&nbsp; <a href="mailto:info@pprpinnovations.com">Contact for bulk orders</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- White Papers & Research -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>White Papers &amp; Research</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Measuring What Matters: KPI Frameworks for Federal Programs</h3>
+          <p>Federal programs are measured by dozens of metrics, yet few consistently capture what Congress and agency leadership actually care about. This paper presents a tiered KPI architecture — from mission-level outcomes to operational leading indicators — with guidance on selecting measures that survive political transitions, satisfy OMB and GAO reporting standards, and drive genuine management decisions rather than compliance theater.</p>
+          <a href="#" class="btn-primary" style="display:inline-block;margin-top:8px;">Download PDF</a>
+        </div>
+
+        <div class="card">
+          <h3>Data Governance in the Public Sector: Lessons from the Field</h3>
+          <p>Effective data governance requires more than a policy document. Drawing on engagements across civilian and defense agencies, this paper examines the structural, cultural, and technical factors that determine whether a data governance program takes root or stalls. It documents the five most common failure patterns and the interventions that have proven most effective in turning governance from a compliance exercise into a source of competitive advantage.</p>
+          <a href="#" class="btn-primary" style="display:inline-block;margin-top:8px;">Download PDF</a>
+        </div>
+
+        <div class="card">
+          <h3>Innovation Ecosystems in Government: Building Capacity for Change</h3>
+          <p>Sustainable innovation in government requires more than a one-time initiative — it demands an ecosystem of practices, relationships, and institutional structures that reinforce one another over time. This paper examines how federal agencies have built lasting innovation capacity, what distinguishes programs that survive leadership transitions from those that don't, and the specific investments in talent, process, and culture that yield the highest returns.</p>
+          <a href="#" class="btn-primary" style="display:inline-block;margin-top:8px;">Download PDF</a>
+        </div>
+
+        <div class="card">
+          <h3>Human-Centered Service Design for Federal Agencies</h3>
+          <p>Federal agencies serve millions of citizens whose needs span every demographic, digital literacy level, and life circumstance. This paper applies human-centered design principles to the federal service delivery context, examining how agencies can conduct meaningful user research within procurement and privacy constraints, translate findings into service improvements, and measure the impact of design changes on citizen experience and mission outcomes.</p>
+          <a href="#" class="btn-primary" style="display:inline-block;margin-top:8px;">Download PDF</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Research & Academic Work -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <h2>Research &amp; Academic Work</h2>
+      <p>Raheem Sanders, MPH brings an active research background in epidemiology and public health to PPRP Innovations' analytical practice. His academic work informs the evidence standards and research design methodologies the firm applies to federal program evaluation engagements.</p>
+      <div class="card-grid" style="margin-top:24px;">
+
+        <div class="card">
+          <h3>Breast Cancer in African Americans in Oregon</h3>
+          <p><strong>Program:</strong> CUNY City College — CEESP Summer Research Program, 2013<br>
+          <strong>Mentor:</strong> Dr. Watanabe-Galloway</p>
+          <p>This research project, completed through the CUNY CEESP competitive summer research program, examined breast cancer patterns among African American populations in Oregon, with a focus on disparities in incidence, stage at diagnosis, and access to care. The work applied epidemiological analysis methods to population health data as part of an ongoing research program in cancer disparities. A publication from this research was in progress at the time of the program's completion.</p>
+        </div>
+
+        <div class="card">
+          <h3>Minimally Invasive Colon Cancer Treatment in Rural vs. Urban Nebraska</h3>
+          <p>This research examined disparities in surgical treatment approaches for colon cancer between rural and urban patient populations in Nebraska, analyzing whether geographic access to minimally invasive surgical techniques affected treatment rates and clinical outcomes. The work reflects a sustained interest in rural health equity and the structural factors that shape disparate health outcomes across geographies.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Professional & Government Reports -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Professional &amp; Government Reports</h2>
+      <p>Prior to founding PPRP Innovations, Raheem Sanders served as Performance Measurement Manager at the Nebraska Department of Health and Human Services, Office of Community Health and Performance Management. In that role, he contributed to a range of government performance and public health reporting products that reflect the same analytical rigor PPRP brings to its federal consulting work.</p>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>State Health Assessment Products</h3>
+          <p>Contributed to the development and analysis underlying Nebraska state health assessment reports — comprehensive profiles of population health status, risk factors, health system access, and demographic health disparities used to inform statewide public health planning and resource allocation decisions.</p>
+        </div>
+
+        <div class="card">
+          <h3>Program Performance Dashboards</h3>
+          <p>Designed and maintained performance dashboards tracking key health program indicators across community health programs administered by Nebraska DHHS. These dashboards translated complex administrative and surveillance data into decision-ready performance intelligence for agency leadership and program managers.</p>
+        </div>
+
+        <div class="card">
+          <h3>Evaluation &amp; Performance Reports</h3>
+          <p>Produced evaluation and performance reporting products to support state public health programs in meeting federal grant reporting requirements, assessing program reach and effectiveness, and communicating results to federal program officers, state legislators, and community stakeholders.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Speaking & Thought Leadership -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <h2>Speaking &amp; Presentations</h2>
+      <p class="lead">PPRP Innovations actively contributes to the federal professional community through speaking engagements, panel participation, and workshop facilitation at leading industry events.</p>
+      <p>Our team has presented at AFCEA NOVA, ACT-IAC Imagine Nation, the Government Performance Management Summit, the Association for Public Policy Analysis and Management (APPAM) conference, and regional government technology forums throughout the Hampton Roads and National Capital Region. Our presentations cover data governance strategy, evidence-based program evaluation, federal innovation practices, and performance measurement — translating research and practitioner knowledge into actionable guidance for agency leaders and program staff.</p>
+      <p>We are available for keynote presentations, panel discussions, workshop facilitation, and training sessions. Topics can be tailored to your audience's specific challenges and experience level. We welcome invitations from federal agencies, professional associations, and industry groups working at the intersection of government performance and innovation.</p>
+      <p style="margin-top:24px;">
+        <strong>To invite a PPRP speaker to your event:</strong><br>
+        Contact us at <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a> or call <a href="tel:+17572097229">(757) 209-7229</a>. Please include your event date, expected audience, and preferred topic areas.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE: About  id="page-about"
+     ============================================================ -->
+<section id="page-about" class="page">
+
+  <!-- Hero -->
+  <div class="page-hero" style="background:var(--gray-lt);">
+    <div class="container">
+      <h1>About PPRP Innovations</h1>
+      <p class="lead">PPRP Innovations is a Woman-Owned Small Business (WOSB) delivering data analytics, program evaluation, and strategic management consulting to federal agencies. Based in Virginia Beach, Virginia, we combine deep technical expertise with practical federal experience to help agencies make better decisions, measure what matters, and achieve mission outcomes that endure.</p>
+    </div>
+  </div>
+
+  <!-- Mission & Vision -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <h2>Mission &amp; Vision</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px;">
+        <div class="card">
+          <h3 style="margin-top:0;">Our Mission</h3>
+          <p>To strengthen federal program performance through rigorous data analytics, evidence-based evaluation, and strategic innovation — delivered by a team that understands the operational realities and accountability demands of government service.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;">Our Vision</h3>
+          <p>A federal government where every program decision is informed by high-quality evidence, every dollar is traceable to measurable outcomes, and every agency has the analytical capacity to continuously improve how it serves the public.</p>
+        </div>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Integrity</h3>
+          <p>We tell clients what the data shows, not what they want to hear. Our findings are independent, our methods are transparent, and our recommendations are grounded in evidence rather than convenience. When results are uncomfortable, we present them clearly and constructively.</p>
+        </div>
+        <div class="card">
+          <h3>Excellence</h3>
+          <p>Federal work demands precision. We hold ourselves to the highest standards of analytical quality, documentation rigor, and deliverable reliability. Our work products are designed to withstand scrutiny from agency leadership, oversight bodies, and congressional stakeholders.</p>
+        </div>
+        <div class="card">
+          <h3>Impact</h3>
+          <p>Consulting has no value unless it produces real change. We measure our success by what improves inside the agencies we serve — decisions made with better information, programs redesigned around evidence, and organizations that sustain analytical capacity long after the contract ends.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Our Story -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Our Story</h2>
+      <p>PPRP Innovations was founded in Virginia Beach, Virginia with a straightforward conviction: federal agencies deserve better analytical support than the market was providing. Too many consulting engagements delivered reports that sat on shelves, frameworks that never made contact with operating decisions, and recommendations that dissolved the moment a contract ended. The founding team had spent years inside and alongside federal programs, and they understood exactly why this happened — and what a different model could look like.</p>
+      <p>We built PPRP Innovations around the Hampton Roads federal community because this region is home to some of the most demanding and consequential government operations in the United States. The concentration of defense, intelligence, and civilian agency work in the Hampton Roads area gave us access to practitioners facing complex, high-stakes management challenges. Working closely with these clients shaped our approach: practical enough to implement within real budget and timeline constraints, rigorous enough to produce findings that hold up under congressional and inspector general review.</p>
+      <p>As a Woman-Owned Small Business, we operate with an accountability structure that keeps us focused on client outcomes. We are not a large firm optimizing utilization rates — every project benefits from direct senior involvement, and our reputation depends on delivering measurable results rather than billable activity. That accountability has driven us to develop proprietary frameworks for data governance, performance measurement, and program evaluation that consistently outperform generic consulting methodologies.</p>
+      <p>Today, PPRP Innovations serves federal clients across defense, health, homeland security, and civilian agency portfolios. Our team combines backgrounds in federal program management, data science, organizational development, and policy analysis. We continue to invest in research and publication, contributing to the federal management knowledge base through books, white papers, and conference presentations. Virginia Beach remains our home and our anchor — a community whose commitment to service, discipline, and mission resonates deeply with the work we do every day.</p>
+    </div>
+  </div>
+
+  <!-- Leadership Team -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <h2>Leadership Team</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <div style="width:80px;height:80px;background:var(--gray-lt);border-radius:50%;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-size:28px;font-family:Merriweather,serif;color:var(--navy);">RS</div>
+          <h3 style="margin-top:0;">Raheem Sanders, MPH</h3>
+          <p style="color:var(--orange);font-weight:600;margin-bottom:12px;">Founder &amp; Chief Executive Officer</p>
+          <p>Raheem Sanders is the founder and CEO of PPRP Innovations. He holds a Master of Public Health in Epidemiology from the University of Nebraska Medical Center and a bachelor's degree from Virginia State University. His career spans public health data analysis, program performance measurement, and federal consulting. Prior to founding PPRP Innovations, he served as Performance Measurement Manager at the Nebraska Department of Health and Human Services, Office of Community Health and Performance Management, and as a Data Coordinator at Creighton University. His research interests include cancer epidemiology and rural-urban health disparities.</p>
+          <p style="font-weight:600;margin-bottom:4px;margin-top:12px;">Areas of Expertise</p>
+          <ul>
+            <li>Epidemiology &amp; public health data analysis</li>
+            <li>Program performance measurement</li>
+            <li>Federal data analytics</li>
+            <li>Public health research &amp; evidence-based evaluation</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div style="width:80px;height:80px;background:var(--gray-lt);border-radius:50%;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-size:28px;font-family:Merriweather,serif;color:var(--navy);">MT</div>
+          <h3 style="margin-top:0;">Marcus Thompson</h3>
+          <p style="color:var(--orange);font-weight:600;margin-bottom:12px;">Vice President, Analytics &amp; Technology</p>
+          <p>Marcus Thompson leads PPRP's technical practice, overseeing the design and delivery of data analytics, visualization, and technology modernization engagements. With a background in applied mathematics and federal systems integration, Marcus has built analytics infrastructure for agencies managing complex, multi-source data environments. His team develops the proprietary performance dashboards, data models, and automated reporting systems that give agency leaders real-time visibility into program performance — translating raw data into decision-ready intelligence.</p>
+          <p style="font-weight:600;margin-bottom:4px;margin-top:12px;">Areas of Expertise</p>
+          <ul>
+            <li>Federal data architecture &amp; integration</li>
+            <li>Business intelligence &amp; visualization platforms</li>
+            <li>Predictive analytics for program management</li>
+            <li>Cloud migration &amp; data modernization</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div style="width:80px;height:80px;background:var(--gray-lt);border-radius:50%;margin-bottom:16px;display:flex;align-items:center;justify-content:center;font-size:28px;font-family:Merriweather,serif;color:var(--navy);">AV</div>
+          <h3 style="margin-top:0;">Dr. Alicia Vance</h3>
+          <p style="color:var(--orange);font-weight:600;margin-bottom:12px;">Director, Strategy &amp; Performance</p>
+          <p>Dr. Alicia Vance brings a doctorate in public policy and over a decade of experience designing and leading program evaluations for federal health, education, and social services agencies. At PPRP Innovations, she leads strategic planning and performance evaluation engagements, helping agencies build Learning Agendas that satisfy the Evidence Act while generating insights that actually inform program redesign. Her research has been published in peer-reviewed journals and cited in GAO reports on federal evaluation capacity.</p>
+          <p style="font-weight:600;margin-bottom:4px;margin-top:12px;">Areas of Expertise</p>
+          <ul>
+            <li>Program evaluation design &amp; Evidence Act compliance</li>
+            <li>Strategic planning facilitation</li>
+            <li>Logic model development &amp; theory of change</li>
+            <li>Mixed-methods research &amp; qualitative analysis</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Certifications & Capabilities -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Certifications &amp; Capabilities</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Woman-Owned Small Business (WOSB)</h3>
+          <p>PPRP Innovations holds active SBA certification as a Woman-Owned Small Business, qualifying us for WOSB set-aside and sole-source contracts across eligible NAICS codes. Our certification is verified through the SBA's certification system and current in SAM.gov.</p>
+        </div>
+
+        <div class="card">
+          <h3>SAM.gov Registration</h3>
+          <p>PPRP Innovations maintains a current, active registration in the System for Award Management (SAM.gov), with all required representations and certifications up to date. We are eligible to receive federal contract awards and task orders across civilian and defense agencies.</p>
+        </div>
+
+        <div class="card">
+          <h3>Primary NAICS Codes</h3>
+          <ul>
+            <li><strong>541611</strong> — Administrative Management &amp; General Management Consulting</li>
+            <li><strong>541512</strong> — Computer Systems Design Services</li>
+            <li><strong>541611</strong> — Management Consulting</li>
+            <li><strong>541720</strong> — Research &amp; Development in Social Sciences</li>
+            <li><strong>611430</strong> — Professional &amp; Management Development Training</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Contract Vehicles</h3>
+          <p>PPRP actively pursues multiple-award contract vehicles to maximize accessibility for federal clients. We pursue teaming arrangements on major IDIQs and are eligible to compete on vehicles across civilian and defense agency portfolios. Contact us to discuss current vehicle availability and teaming opportunities.</p>
+        </div>
+
+        <div class="card">
+          <h3>Security</h3>
+          <p>PPRP Innovations has the capability to support work requiring facility and personnel security clearances. Our team includes cleared personnel at the Secret level, with the ability to bring additional cleared staff on board for sensitive program management and analytics work.</p>
+        </div>
+
+        <div class="card">
+          <h3>Small Business Set-Aside Eligibility</h3>
+          <p>Beyond WOSB, PPRP qualifies for small business set-asides under applicable SBA size standards for our primary NAICS codes. We are prepared to compete on 8(a) teaming arrangements and to serve as a qualifying subcontractor for prime contractors seeking small business participation credit.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Geographic Presence -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <h2>Where We Work</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Hampton Roads — Headquarters</h3>
+          <p>Virginia Beach, Virginia is our home base, placing us at the center of one of the nation's most significant concentrations of federal activity. We serve DoD components, Navy commands, defense agencies, and federal civilian offices throughout the Hampton Roads region, with deep familiarity with the operational context, contracting landscape, and community relationships that characterize this unique federal market.</p>
+        </div>
+
+        <div class="card">
+          <h3>National Capital Region</h3>
+          <p>PPRP maintains an active presence in the Washington, D.C. metro area, supporting civilian agency clients at headquarters locations across Arlington, Bethesda, and the District. Our NCR relationships span HHS, DHS, DOJ, and DOL portfolios, and we participate regularly in the federal professional community through AFCEA, ACT-IAC, and agency-specific industry days.</p>
+        </div>
+
+        <div class="card">
+          <h3>National Remote Delivery</h3>
+          <p>Many federal programs require support wherever the work happens — regional offices, field sites, and distributed program teams. PPRP delivers analytics, evaluation, and consulting support to clients nationwide through structured remote delivery models that maintain quality, communication cadence, and deliverable rigor regardless of geography. We have supported programs in every region of the country.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE: Contact  id="page-contact"
+     ============================================================ -->
+<section id="page-contact" class="page">
+
+  <!-- Hero -->
+  <div class="page-hero" style="background:var(--gray-lt);">
+    <div class="container">
+      <h1>Contact PPRP Innovations</h1>
+      <p class="lead">Whether you have a program challenge you need help solving, a teaming opportunity to explore, or a speaking invitation to extend, we welcome the conversation. PPRP Innovations responds promptly and treats every inquiry with the same care we bring to our client work.</p>
+    </div>
+  </div>
+
+  <!-- Contact Info + Form -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:start;">
+
+        <!-- Left: Contact Information -->
+        <div>
+          <h2 style="margin-top:0;">Contact Information</h2>
+
+          <div style="margin-bottom:24px;">
+            <p style="font-weight:600;margin-bottom:4px;">Address</p>
+            <p style="margin:0;">PPRP Innovations<br>Virginia Beach, VA 23452</p>
+          </div>
+
+          <div style="margin-bottom:24px;">
+            <p style="font-weight:600;margin-bottom:4px;">Phone</p>
+            <p style="margin:0;"><a href="tel:+17572097229">(757) 209-7229</a></p>
+          </div>
+
+          <div style="margin-bottom:24px;">
+            <p style="font-weight:600;margin-bottom:4px;">Email</p>
+            <p style="margin:0;"><a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a></p>
+          </div>
+
+          <div style="margin-bottom:32px;">
+            <p style="font-weight:600;margin-bottom:4px;">Office Hours</p>
+            <p style="margin:0;">Monday – Friday<br>8:00 AM – 5:00 PM EST</p>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder" style="background:var(--gray-lt);height:300px;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);border-radius:4px;">
+            <span style="color:var(--gray);font-size:15px;">Map — Virginia Beach, VA</span>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div>
+          <h2 style="margin-top:0;">Send a Message</h2>
+          <form action="#" method="post" novalidate>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
+              <div>
+                <label for="contact-name" style="display:block;font-weight:600;margin-bottom:6px;">Full Name <span style="color:var(--orange);">*</span></label>
+                <input type="text" id="contact-name" name="full_name" required placeholder="Jane Smith" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:4px;font-family:inherit;font-size:16px;box-sizing:border-box;">
+              </div>
+              <div>
+                <label for="contact-org" style="display:block;font-weight:600;margin-bottom:6px;">Organization</label>
+                <input type="text" id="contact-org" name="organization" placeholder="Department of Defense" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:4px;font-family:inherit;font-size:16px;box-sizing:border-box;">
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;">
+              <div>
+                <label for="contact-email" style="display:block;font-weight:600;margin-bottom:6px;">Email Address <span style="color:var(--orange);">*</span></label>
+                <input type="email" id="contact-email" name="email" required placeholder="jane.smith@agency.gov" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:4px;font-family:inherit;font-size:16px;box-sizing:border-box;">
+              </div>
+              <div>
+                <label for="contact-phone" style="display:block;font-weight:600;margin-bottom:6px;">Phone Number</label>
+                <input type="tel" id="contact-phone" name="phone" placeholder="(555) 000-0000" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:4px;font-family:inherit;font-size:16px;box-sizing:border-box;">
+              </div>
+            </div>
+
+            <div style="margin-bottom:16px;">
+              <label for="contact-subject" style="display:block;font-weight:600;margin-bottom:6px;">Subject <span style="color:var(--orange);">*</span></label>
+              <select id="contact-subject" name="subject" required style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:4px;font-family:inherit;font-size:16px;background:#fff;appearance:none;-webkit-appearance:none;">
+                <option value="" disabled selected>Select a subject…</option>
+                <option value="general">General Inquiry</option>
+                <option value="teaming">Teaming Opportunity</option>
+                <option value="contract-vehicle">Contract Vehicle Inquiry</option>
+                <option value="proposal">Proposal Request</option>
+                <option value="speaking">Speaking Request</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div style="margin-bottom:24px;">
+              <label for="contact-message" style="display:block;font-weight:600;margin-bottom:6px;">Message <span style="color:var(--orange);">*</span></label>
+              <textarea id="contact-message" name="message" rows="6" required placeholder="Tell us about your program challenge, upcoming procurement, or how we can help…" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:4px;font-family:inherit;font-size:16px;resize:vertical;box-sizing:border-box;"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width:100%;padding:14px;font-size:17px;">Send Message</button>
+
+            <p style="margin-top:16px;font-size:14px;color:var(--gray);text-align:center;">We respond within 1 business day.</p>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Teaming & Partnership -->
+  <div class="section-band gray-lt">
+    <div class="container">
+      <h2>Teaming &amp; Partnership</h2>
+      <p class="lead">PPRP Innovations actively pursues teaming arrangements as both prime contractor and subcontractor across federal program management, analytics, and evaluation opportunities.</p>
+      <p>As a WOSB-certified firm, we bring measurable value to teaming partnerships seeking to satisfy small business participation requirements without compromising technical depth. Our data analytics, program evaluation, and performance management capabilities complement the offerings of larger primes pursuing management consulting and technology contracts with federal civilian and defense agencies.</p>
+      <p>We are particularly interested in teams pursuing opportunities in the Hampton Roads area and the National Capital Region, as well as national multiple-award contracts (MACs) and government-wide acquisition vehicles (GWACs) in the management consulting and professional services space. We come to teaming conversations with well-defined capability packages, relevant past performance, and an understanding of how to structure task division that benefits both partners and meets agency expectations.</p>
+      <div style="margin-top:28px;padding:24px;background:#fff;border:1px solid var(--border);border-top:3px solid var(--orange);border-radius:4px;">
+        <p style="font-weight:600;margin-bottom:12px;">What PPRP brings to a team</p>
+        <ul>
+          <li>Active WOSB certification for set-aside and participation credit</li>
+          <li>Proven performance in federal data analytics and program evaluation</li>
+          <li>Hampton Roads market relationships and geographic presence</li>
+          <li>Senior-level staff available for proposal development and execution</li>
+          <li>Publications and thought leadership that strengthen technical proposals</li>
+        </ul>
+        <p style="margin-top:16px;margin-bottom:0;">
+          <a href="mailto:info@pprpinnovations.com" class="btn-primary" style="display:inline-block;">Explore Teaming</a>
+          <span style="margin-left:16px;color:var(--gray);font-size:15px;">or call (757) 209-7229</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contract Vehicles -->
+  <div class="section-band" style="background:#fff;">
+    <div class="container">
+      <h2>Contract Vehicles</h2>
+      <p>Accessing PPRP Innovations through established contract vehicles simplifies procurement and reduces acquisition lead time. We pursue and maintain eligibility on the vehicles most commonly used by federal agencies for management consulting, analytics, and professional services work.</p>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>GSA Multiple Award Schedules</h3>
+          <p>PPRP Innovations is positioned to compete on GSA Schedule vehicles covering management consulting, professional services, and IT services. The Schedule program gives agency contracting officers a streamlined acquisition path for the types of analytical and strategic support PPRP delivers. Contact us to discuss current Schedule status and ordering procedures.</p>
+        </div>
+
+        <div class="card">
+          <h3>Agency-Specific IDIQs</h3>
+          <p>Many of the agencies PPRP serves use agency-specific indefinite-delivery, indefinite-quantity (IDIQ) contracts as the primary vehicle for management and advisory services. We actively pursue these vehicles both as primes and as subcontractors to primes, and we are experienced in responding to task order requests under established IDIQs with the turnaround speed agencies require.</p>
+        </div>
+
+        <div class="card">
+          <h3>SEWP &amp; Governmentwide Vehicles</h3>
+          <p>For engagements that combine professional services with technology components, PPRP is positioned to participate through government-wide acquisition contracts (GWACs) including NASA SEWP and similar vehicles. We pursue these vehicles in partnership with established primes and welcome conversations with firms building teams for GWAC responses that require WOSB participation.</p>
+        </div>
+
+        <div class="card">
+          <h3>Small Business Set-Asides</h3>
+          <p>PPRP qualifies for WOSB set-aside and sole-source awards under applicable NAICS codes, allowing agency contracting officers to award directly to us in qualified small business procurement windows. Our current SAM.gov registration and SBA certification documentation are available upon request for contracting officers evaluating set-aside eligibility.</p>
+        </div>
+
+        <div class="card">
+          <h3>Blanket Purchase Agreements</h3>
+          <p>For agencies with recurring management consulting, evaluation, or analytics needs, we are available to establish Blanket Purchase Agreements (BPAs) that streamline the ordering process for follow-on work. BPAs reduce transaction costs for both parties and allow us to maintain the institutional knowledge continuity that drives better outcomes over time.</p>
+        </div>
+
+        <div class="card">
+          <h3>Contract Vehicle Inquiry</h3>
+          <p>If you are a contracting officer or program manager evaluating acquisition options for a specific requirement, we welcome the conversation. We can provide information on our current contract vehicle status, teaming options, and the fastest path to award for your specific procurement scenario.</p>
+          <p style="margin-top:16px;margin-bottom:0;">
+            <a href="mailto:info@pprpinnovations.com" class="btn-secondary" style="display:inline-block;">Contact Contracts Team</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+
+        <!-- Col 1: Brand -->
+        <div class="footer-col">
+          <span class="footer-col__logo">PPRP Innovations</span>
+          <p>Data-Driven Solutions for Mission-Critical Programs. Serving federal agencies and government contractors from Virginia Beach, VA.</p>
+          <span class="cert-badge">Woman-Owned Small Business (WOSB)</span>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('page-home'); return false;">Home</a></li>
+            <li><a href="#" onclick="showPage('page-services'); return false;">Services Overview</a></li>
+            <li><a href="#" onclick="showPage('page-data'); return false;">Data Management</a></li>
+            <li><a href="#" onclick="showPage('page-innovation'); return false;">Innovation Development</a></li>
+            <li><a href="#" onclick="showPage('page-new-product'); return false;">New Product Dev</a></li>
+            <li><a href="#" onclick="showPage('page-performance'); return false;">Performance Measurement</a></li>
+            <li><a href="#" onclick="showPage('page-strategy'); return false;">Strategy</a></li>
+            <li><a href="#" onclick="showPage('page-discovery'); return false;">Discovery &amp; User Research</a></li>
+            <li><a href="#" onclick="showPage('page-books'); return false;">Books &amp; Publications</a></li>
+            <li><a href="#" onclick="showPage('page-about'); return false;">About PPRP</a></li>
+            <li><a href="#" onclick="showPage('page-contact'); return false;">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Contact -->
+        <div class="footer-col">
+          <h4>Contact Information</h4>
+          <p class="footer-contact-item">Virginia Beach, VA 23462<br>Hampton Roads Region</p>
+          <p class="footer-contact-item"><a href="tel:7572097229">(757) 209-7229</a></p>
+          <p class="footer-contact-item"><a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a></p>
+          <p class="footer-contact-item" style="margin-top: 1rem; font-size: 0.875rem; color: rgba(255,255,255,0.5);">NAICS: 541611, 541618, 541720<br>Certified WOSB</p>
+        </div>
+
+      </div>
+    </div>
+    <div class="site-footer__bar">
+      <div class="container">
+        <p>&copy; 2024 PPRP Innovations. All rights reserved. Virginia Beach, VA. &nbsp;|&nbsp; <a href="#" style="color: rgba(255,255,255,0.5);" onclick="showPage('page-contact'); return false;">Privacy &amp; Contact</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+       ============================================================ -->
+  <script>
+    // Page switcher
+    function showPage(pageId) {
+      // Hide all pages
+      document.querySelectorAll('.page').forEach(function(page) {
+        page.classList.remove('active');
+      });
+
+      // Show target page
+      var target = document.getElementById(pageId);
+      if (target) {
+        target.classList.add('active');
+      }
+
+      // Update nav active state
+      document.querySelectorAll('.site-nav__link').forEach(function(link) {
+        link.classList.remove('active');
+        if (link.getAttribute('data-page') === pageId) {
+          link.classList.add('active');
+        }
+      });
+
+      // Close mobile nav
+      var nav = document.getElementById('siteNav');
+      var toggle = document.getElementById('navToggle');
+      if (nav) nav.classList.remove('open');
+      if (toggle) {
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+
+      // Scroll to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Mobile hamburger toggle
+    document.getElementById('navToggle').addEventListener('click', function() {
+      var nav = document.getElementById('siteNav');
+      var isOpen = nav.classList.toggle('open');
+      this.classList.toggle('open', isOpen);
+      this.setAttribute('aria-expanded', isOpen.toString());
+    });
+
+    // Initialize: show home page
+    showPage('page-home');
+  </script>
+
+</body>
+</html>
+

@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PPRP Innovations — Data Driven Solutions for Evidence Based Results</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   DESIGN SYSTEM TOKENS
+   ============================================================ */
+:root {
+  --orange:    #BF6221;
+  --orange-dk: #9B4D18;
+  --orange-lt: #F7EFE7;
+  --navy:      #1B2744;
+  --dark:      #1A1A1A;
+  --gray:      #555555;
+  --gray-lt:   #F4F4F2;
+  --border:    #D8D8D0;
+  --white:     #FFFFFF;
+  --serif:     'Merriweather', Georgia, serif;
+  --sans:      'Source Sans 3', Arial, system-ui, sans-serif;
+}
+
+/* ============================================================
+   RESET & BASE
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--dark);
+  background: var(--white);
+}
+
+a { color: var(--orange); text-decoration: none; }
+a:hover { color: var(--orange-dk); text-decoration: underline; }
+
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: 0.25rem; }
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* ============================================================
+   IDENTITY BANNER
+   ============================================================ */
+.identity-banner {
+  background: var(--navy);
+  color: rgba(255,255,255,0.85);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0 1rem;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+/* ============================================================
+   SITE HEADER
+   ============================================================ */
+.site-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+/* Logo */
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  color: var(--dark);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.site-logo:hover { text-decoration: none; color: var(--dark); }
+
+.logo-text {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--dark);
+  line-height: 1;
+}
+
+.logo-pie {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 1px;
+  flex-shrink: 0;
+}
+
+/* Navigation */
+.site-nav { display: flex; align-items: center; gap: 0; }
+
+.site-nav__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.site-nav__link {
+  display: block;
+  padding: 0.5rem 0.85rem;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--dark);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  border-bottom: 3px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+.site-nav__link:hover { color: var(--orange); text-decoration: none; }
+.site-nav__link.active {
+  color: var(--orange);
+  border-bottom-color: var(--orange);
+}
+
+/* Mobile hamburger */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  flex-direction: column;
+  gap: 5px;
+}
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--dark);
+  transition: transform 0.2s;
+}
+
+/* ============================================================
+   PAGE SYSTEM
+   ============================================================ */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ============================================================
+   SECTION HEADER (federal-style)
+   ============================================================ */
+.section-header {
+  border-top: 3px solid var(--orange);
+  padding-top: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.2;
+}
+
+.section-header p {
+  margin-top: 0.5rem;
+  color: var(--gray);
+  font-size: 1rem;
+}
+
+/* ============================================================
+   HERO BAND
+   ============================================================ */
+.hero {
+  background: var(--navy);
+  border-top: 4px solid var(--orange);
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.hero__inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.hero__tag {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--orange);
+  border: 1px solid var(--orange);
+  padding: 0.3rem 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.01em;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.65;
+  margin-bottom: 2rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.75rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+  border: 2px solid transparent;
+}
+.btn-primary {
+  background: var(--orange);
+  color: var(--white);
+  border-color: var(--orange);
+}
+.btn-primary:hover {
+  background: var(--orange-dk);
+  border-color: var(--orange-dk);
+  color: var(--white);
+  text-decoration: none;
+}
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255,255,255,0.6);
+}
+.btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--white);
+  color: var(--white);
+  text-decoration: none;
+}
+
+/* ============================================================
+   CONTENT SECTIONS
+   ============================================================ */
+.content-section {
+  padding: 3.5rem 1.5rem;
+}
+.content-section--alt {
+  background: var(--gray-lt);
+}
+.content-section--orange-lt {
+  background: var(--orange-lt);
+}
+
+.content-section__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   SERVICE CARDS (6-up grid)
+   ============================================================ */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--orange);
+  padding: 1.5rem;
+}
+
+.service-card__number {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.5rem;
+}
+
+.service-card h3 {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.service-card__link {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--orange);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.service-card__link:hover { color: var(--orange-dk); }
+
+/* ============================================================
+   STAT BAND
+   ============================================================ */
+.stat-band {
+  background: var(--navy);
+  padding: 2.5rem 1.5rem;
+}
+.stat-band__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  text-align: center;
+}
+.stat-item__number {
+  font-family: var(--serif);
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--orange);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+.stat-item__label {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   METHODOLOGY SECTION
+   ============================================================ */
+.methodology-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.methodology-list li {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: var(--white);
+  border-left: 3px solid var(--orange);
+  font-size: 0.95rem;
+  color: var(--dark);
+  line-height: 1.5;
+}
+
+.methodology-list li::before {
+  content: "→";
+  color: var(--orange);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+/* ============================================================
+   GEOGRAPHY SECTION
+   ============================================================ */
+.geo-states {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.geo-tag {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--navy);
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.75rem;
+}
+
+/* ============================================================
+   TWO-COLUMN LAYOUT
+   ============================================================ */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.two-col--wide-left {
+  grid-template-columns: 3fr 2fr;
+}
+
+/* ============================================================
+   INFO BOX
+   ============================================================ */
+.info-box {
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--orange);
+  padding: 1.5rem;
+  background: var(--white);
+}
+
+.info-box h3 {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 0.75rem;
+}
+
+.info-box p, .info-box li {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   CALL TO ACTION BAND
+   ============================================================ */
+.cta-band {
+  background: var(--orange-lt);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.cta-band h2 {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 0.75rem;
+}
+
+.cta-band p {
+  color: var(--gray);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-dark {
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+}
+.btn-dark:hover {
+  background: #131c33;
+  border-color: #131c33;
+  color: var(--white);
+  text-decoration: none;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer {
+  background: var(--dark);
+  color: rgba(255,255,255,0.75);
+  padding: 3rem 1.5rem 2rem;
+  border-top: 3px solid var(--orange);
+}
+
+.site-footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.footer-brand .site-logo {
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+.footer-brand .logo-text { color: var(--white); }
+
+.footer-brand p {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 0.5rem;
+}
+
+.footer-col h4 {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 0.5rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li { margin-bottom: 0.5rem; }
+
+.footer-col ul li a {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+.footer-col ul li a:hover { color: var(--orange); text-decoration: none; }
+
+.footer-col address {
+  font-style: normal;
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.8;
+}
+.footer-col address a {
+  color: rgba(255,255,255,0.65);
+}
+.footer-col address a:hover { color: var(--orange); }
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.footer-bottom p {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.45);
+}
+
+.footer-bottom__identifiers {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.04em;
+}
+
+/* ============================================================
+   PAGE-LEVEL HEADER (inner pages)
+   ============================================================ */
+.page-hero {
+  background: var(--navy);
+  border-top: 4px solid var(--orange);
+  padding: 3rem 1.5rem;
+}
+
+.page-hero__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-hero__breadcrumb {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.page-hero__breadcrumb a { color: rgba(255,255,255,0.5); }
+.page-hero__breadcrumb a:hover { color: var(--orange); }
+
+.page-hero h1 {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.page-hero p {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.75);
+  max-width: 680px;
+  line-height: 1.65;
+}
+
+/* ============================================================
+   CONTENT BODY TYPOGRAPHY
+   ============================================================ */
+.prose h2 {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin: 2rem 0 0.75rem;
+  border-top: 3px solid var(--orange);
+  padding-top: 0.75rem;
+}
+
+.prose h3 {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin: 1.5rem 0 0.5rem;
+}
+
+.prose p { margin-bottom: 1rem; }
+
+.prose ul, .prose ol {
+  margin-bottom: 1rem;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1024px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .site-footer__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stat-band__inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero h1 { font-size: 1.75rem; }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .methodology-list {
+    grid-template-columns: 1fr;
+  }
+
+  .two-col, .two-col--wide-left {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-band__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .site-footer__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Mobile nav */
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 2px solid var(--border);
+    border-top: 1px solid var(--border);
+    z-index: 200;
+  }
+  .site-nav.open { display: block; }
+  .site-nav__list { flex-direction: column; gap: 0; }
+  .site-nav__link {
+    padding: 0.9rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    border-left: none;
+  }
+  .site-nav__link.active {
+    border-left: 3px solid var(--orange);
+    border-bottom-color: transparent;
+    padding-left: calc(1.5rem - 3px);
+  }
+  .nav-toggle { display: flex; }
+
+  .identity-banner {
+    font-size: 0.65rem;
+    letter-spacing: 0.04em;
+    height: auto;
+    padding: 0.5rem 1rem;
+    text-align: center;
+  }
+
+  .page-hero h1 { font-size: 1.5rem; }
+}
+
+@media (max-width: 480px) {
+  .stat-band__inner {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 { font-size: 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     IDENTITY BANNER
+     ============================================================ -->
+<div class="identity-banner">
+  MINORITY-OWNED FEDERAL CONTRACTOR &nbsp;·&nbsp; UEI: HUD6EFHKM7N7 &nbsp;·&nbsp; CAGE: 9DRJ3
+</div>
+
+<!-- ============================================================
+     SITE HEADER
+     ============================================================ -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="#" onclick="showPage('page-home');return false;" class="site-logo">
+      <span class="logo-text">PPRP INN</span>
+      <svg class="logo-pie" viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="#BF6221" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 4 A14 14 0 1 0 29.12 10.5" />
+        <line x1="18" y1="18" x2="18" y2="4" />
+        <line x1="18" y1="18" x2="29.12" y2="10.5" />
+      </svg>
+      <span class="logo-text">VATIONS</span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" data-page="page-home"        href="#" onclick="showPage('page-home');return false;">Home</a></li>
+        <li><a class="site-nav__link" data-page="page-data"        href="#" onclick="showPage('page-data');return false;">Data &amp; Analytics</a></li>
+        <li><a class="site-nav__link" data-page="page-performance" href="#" onclick="showPage('page-performance');return false;">Performance</a></li>
+        <li><a class="site-nav__link" data-page="page-strategy"    href="#" onclick="showPage('page-strategy');return false;">Strategy</a></li>
+        <li><a class="site-nav__link" data-page="page-discovery"   href="#" onclick="showPage('page-discovery');return false;">Discovery</a></li>
+        <li><a class="site-nav__link" data-page="page-new-product" href="#" onclick="showPage('page-new-product');return false;">New Products</a></li>
+        <li><a class="site-nav__link" data-page="page-innovation"  href="#" onclick="showPage('page-innovation');return false;">Innovation</a></li>
+        <li><a class="site-nav__link" data-page="page-about"       href="#" onclick="showPage('page-about');return false;">About</a></li>
+        <li><a class="site-nav__link" data-page="page-books"       href="#" onclick="showPage('page-books');return false;">Books</a></li>
+        <li><a class="site-nav__link" data-page="page-contact"     href="#" onclick="showPage('page-contact');return false;">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================
+     HOME PAGE
+     ============================================================ -->
+<section id="page-home" class="page">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero__inner">
+      <div class="hero__tag">Established 2016 &nbsp;·&nbsp; Omaha, Nebraska</div>
+      <h1>DATA DRIVEN SOLUTIONS FOR EVIDENCE BASED RESULTS!</h1>
+      <p>PPRP Innovations delivers comprehensive data solutions that drive measurable business outcomes. Since 2016, we have partnered with government agencies, nonprofits, and private sector organizations to build the analytical frameworks and strategic systems that sustain lasting impact.</p>
+      <div class="hero__actions">
+        <a href="#" onclick="showPage('page-data');return false;" class="btn btn-primary">Explore Our Services</a>
+        <a href="#" onclick="showPage('page-contact');return false;" class="btn btn-outline">Request a Consultation</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stat Band -->
+  <div class="stat-band">
+    <div class="stat-band__inner">
+      <div class="stat-item">
+        <div class="stat-item__number">2016</div>
+        <div class="stat-item__label">Year Founded</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item__number">12</div>
+        <div class="stat-item__label">U.S. States Served</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item__number">5</div>
+        <div class="stat-item__label">Canadian Provinces</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item__number">6</div>
+        <div class="stat-item__label">Core Service Areas</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Overview -->
+  <div class="content-section">
+    <div class="content-section__inner">
+      <div class="section-header">
+        <h2>Our Core Services</h2>
+        <p>Comprehensive data, strategy, and innovation solutions tailored for government and mission-driven organizations.</p>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-card__number">Service 01</div>
+          <h3>Data Management &amp; Analytics</h3>
+          <p>Transform raw data into actionable intelligence. We design and implement robust data management systems, advanced analytics frameworks, and performance dashboards that support decision-making at every level.</p>
+          <a href="#" onclick="showPage('page-data');return false;" class="service-card__link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__number">Service 02</div>
+          <h3>Performance Measurement &amp; Evaluation</h3>
+          <p>Rigorous evaluation frameworks that measure what matters. We develop logic models, performance indicators, and outcome assessments aligned with your mission and stakeholder requirements.</p>
+          <a href="#" onclick="showPage('page-performance');return false;" class="service-card__link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__number">Service 03</div>
+          <h3>Strategy &amp; Strategic Planning</h3>
+          <p>Evidence-based strategic planning that connects mission to measurable results. We facilitate planning processes, assess organizational capacity, and produce actionable strategic frameworks.</p>
+          <a href="#" onclick="showPage('page-strategy');return false;" class="service-card__link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__number">Service 04</div>
+          <h3>Discovery &amp; User Research</h3>
+          <p>Deep stakeholder insight through human-centered discovery methods. We conduct qualitative and quantitative research to surface unmet needs, inform design, and validate assumptions before investment.</p>
+          <a href="#" onclick="showPage('page-discovery');return false;" class="service-card__link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__number">Service 05</div>
+          <h3>New Product &amp; Business Development</h3>
+          <p>Structured approaches to building new products and service lines. We guide organizations from concept validation through go-to-market planning, applying market analysis and feasibility assessment.</p>
+          <a href="#" onclick="showPage('page-new-product');return false;" class="service-card__link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__number">Service 06</div>
+          <h3>Innovation Development</h3>
+          <p>Building the systems and culture for sustained innovation. We help organizations establish innovation pipelines, design thinking practices, and iterative development processes that produce replicable results.</p>
+          <a href="#" onclick="showPage('page-innovation');return false;" class="service-card__link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Methodology -->
+  <div class="content-section content-section--alt">
+    <div class="content-section__inner">
+      <div class="section-header">
+        <h2>Government-Proven Methodologies for Validated Business Results</h2>
+        <p>PPRP Innovations applies evidence-based frameworks developed and refined across federal, state, and local government engagements to deliver validated, defensible results.</p>
+      </div>
+      <ul class="methodology-list">
+        <li>Logic model development and program theory articulation aligned with federal accountability standards</li>
+        <li>Mixed-methods research design integrating quantitative and qualitative data for comprehensive analysis</li>
+        <li>Participatory evaluation approaches that build internal capacity and stakeholder buy-in</li>
+        <li>Performance measurement systems designed to meet Office of Management and Budget requirements</li>
+        <li>Strategic planning facilitation grounded in environmental scanning, SWOT analysis, and gap assessment</li>
+        <li>Data governance frameworks that ensure data quality, security, and regulatory compliance</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Geography -->
+  <div class="content-section">
+    <div class="content-section__inner">
+      <div class="two-col--wide-left two-col">
+        <div>
+          <div class="section-header">
+            <h2>Geographic Reach</h2>
+            <p>Serving organizations across twelve U.S. states and five Canadian provinces since 2016, with headquarters in Omaha, Nebraska.</p>
+          </div>
+          <div class="geo-states">
+            <span class="geo-tag">Nebraska</span>
+            <span class="geo-tag">Virginia</span>
+            <span class="geo-tag">Maryland</span>
+            <span class="geo-tag">District of Columbia</span>
+            <span class="geo-tag">Texas</span>
+            <span class="geo-tag">Illinois</span>
+            <span class="geo-tag">Missouri</span>
+            <span class="geo-tag">Iowa</span>
+            <span class="geo-tag">Kansas</span>
+            <span class="geo-tag">Colorado</span>
+            <span class="geo-tag">Georgia</span>
+            <span class="geo-tag">Florida</span>
+            <span class="geo-tag">Ontario</span>
+            <span class="geo-tag">British Columbia</span>
+            <span class="geo-tag">Alberta</span>
+            <span class="geo-tag">Quebec</span>
+            <span class="geo-tag">Manitoba</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="info-box">
+            <h3>Contractor Information</h3>
+            <ul>
+              <li><strong>UEI:</strong> HUD6EFHKM7N7</li>
+              <li><strong>CAGE:</strong> 9DRJ3</li>
+              <li><strong>Entity Type:</strong> Minority-Owned Small Business</li>
+              <li><strong>Headquartered:</strong> Omaha, Nebraska 68114</li>
+              <li><strong>Registered:</strong> SAM.gov Federal Contractor</li>
+              <li><strong>Year Established:</strong> 2016</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-band">
+    <h2>Ready to Build a Data-Driven Organization?</h2>
+    <p>Partner with PPRP Innovations to design systems, strategies, and solutions that deliver measurable, sustainable results for your mission.</p>
+    <a href="#" onclick="showPage('page-contact');return false;" class="btn btn-dark">Schedule a Consultation</a>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     PLACEHOLDER SECTIONS (filled by merge from parts 2–5)
+     ============================================================ -->
+  <!-- PART2_SECTIONS -->
+  <!-- PART3_SECTIONS -->
+  <!-- PART4_SECTIONS -->
+  <!-- PART5_SECTIONS -->
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="footer-brand">
+      <a href="#" onclick="showPage('page-home');return false;" class="site-logo" style="margin-bottom:1rem;">
+        <span class="logo-text">PPRP INN</span>
+        <svg class="logo-pie" viewBox="0 0 36 36" width="22" height="22" fill="none" stroke="#BF6221" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 4 A14 14 0 1 0 29.12 10.5" />
+          <line x1="18" y1="18" x2="18" y2="4" />
+          <line x1="18" y1="18" x2="29.12" y2="10.5" />
+        </svg>
+        <span class="logo-text">VATIONS</span>
+      </a>
+      <p>Data driven solutions for evidence based results. Serving government agencies, nonprofits, and mission-driven organizations since 2016.</p>
+      <p>Minority-Owned Federal Contractor &nbsp;·&nbsp; Omaha, Nebraska</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('page-data');return false;">Data Management &amp; Analytics</a></li>
+        <li><a href="#" onclick="showPage('page-performance');return false;">Performance Measurement</a></li>
+        <li><a href="#" onclick="showPage('page-strategy');return false;">Strategy &amp; Planning</a></li>
+        <li><a href="#" onclick="showPage('page-discovery');return false;">Discovery &amp; Research</a></li>
+        <li><a href="#" onclick="showPage('page-new-product');return false;">New Product Development</a></li>
+        <li><a href="#" onclick="showPage('page-innovation');return false;">Innovation Development</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Organization</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('page-about');return false;">About PPRP</a></li>
+        <li><a href="#" onclick="showPage('page-books');return false;">Books &amp; Publications</a></li>
+        <li><a href="#" onclick="showPage('page-contact');return false;">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <address>
+        PPRP Innovations<br>
+        Omaha, Nebraska 68114<br><br>
+        <a href="tel:+17572097229">(757) 209-7229</a><br>
+        <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a>
+      </address>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2024 PPRP Innovations. All rights reserved.</p>
+    <p class="footer-bottom__identifiers">UEI: HUD6EFHKM7N7 &nbsp;·&nbsp; CAGE: 9DRJ3</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(function(p) {
+    p.style.display = 'none';
+    p.classList.remove('active');
+  });
+  var el = document.getElementById(id);
+  if (el) {
+    el.style.display = 'block';
+    el.classList.add('active');
+  }
+  document.querySelectorAll('.site-nav__link').forEach(function(a) {
+    a.classList.remove('active');
+  });
+  var lnk = document.querySelector('[data-page="' + id + '"]');
+  if (lnk) lnk.classList.add('active');
+  window.scrollTo(0, 0);
+  // Close mobile nav
+  var nav = document.getElementById('site-nav');
+  if (nav) nav.classList.remove('open');
+}
+
+function toggleNav() {
+  var nav = document.getElementById('site-nav');
+  if (nav) nav.classList.toggle('open');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  showPage('page-home');
+});
+</script>
+
+</body>
+</html>

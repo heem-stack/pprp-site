@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PPRP Innovations — SEO Architecture Strategy</title>
+<meta name="claude:search" content="SEO architecture strategy for PPRP Innovations consulting firm. Covers sitemap, URL structure, keyword matrix by service, geographic targeting at state/county/city level across 12 US states and 5 Canadian provinces, schema markup, and on-page SEO recommendations for federal contractor consulting services.">
+<style>
+  :root {
+    --navy: #162E51;
+    --blue: #005EA2;
+    --orange: #BF6221;
+    --light-blue: #E8F0F9;
+    --light-orange: #FDF3EC;
+    --success: #2E7D32;
+    --warning: #E65100;
+    --text: #1A1A1A;
+    --muted: #5A5A5A;
+    --border: #DCDCDC;
+    --bg: #F7F8FA;
+    --white: #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); font-size: 15px; line-height: 1.6; }
+
+  /* NAV */
+  nav { background: var(--navy); padding: 0 2rem; position: sticky; top: 0; z-index: 100; }
+  .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 0; overflow-x: auto; }
+  .nav-brand { color: white; font-weight: 700; font-size: 14px; white-space: nowrap; padding: 14px 20px 14px 0; border-right: 1px solid rgba(255,255,255,0.2); margin-right: 12px; }
+  .nav-brand span { color: var(--orange); }
+  .tab-btn { background: none; border: none; color: rgba(255,255,255,0.75); padding: 14px 14px; cursor: pointer; font-size: 13px; white-space: nowrap; border-bottom: 3px solid transparent; transition: all 0.2s; }
+  .tab-btn:hover { color: white; }
+  .tab-btn.active { color: white; border-bottom-color: var(--orange); }
+
+  /* LAYOUT */
+  main { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* TYPOGRAPHY */
+  h1 { font-size: 2rem; color: var(--navy); font-weight: 800; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.4rem; color: var(--navy); font-weight: 700; margin: 2rem 0 1rem; }
+  h3 { font-size: 1.1rem; color: var(--blue); font-weight: 700; margin: 1.5rem 0 0.75rem; }
+  h4 { font-size: 0.95rem; color: var(--navy); font-weight: 700; margin: 1rem 0 0.5rem; }
+  p { margin-bottom: 0.75rem; color: var(--muted); }
+  strong { color: var(--text); }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, var(--navy) 0%, #1e3f6e 100%); color: white; border-radius: 12px; padding: 2.5rem; margin-bottom: 2rem; }
+  .hero h1 { color: white; font-size: 1.8rem; }
+  .hero p { color: rgba(255,255,255,0.8); margin-bottom: 0; }
+  .hero-meta { display: flex; gap: 2rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .hero-stat { text-align: center; }
+  .hero-stat .num { font-size: 2rem; font-weight: 800; color: var(--orange); }
+  .hero-stat .label { font-size: 0.75rem; color: rgba(255,255,255,0.7); text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* CARDS */
+  .card { background: var(--white); border-radius: 10px; padding: 1.5rem; border: 1px solid var(--border); margin-bottom: 1rem; }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+  .card.highlight { border-left: 4px solid var(--orange); }
+  .card.info { border-left: 4px solid var(--blue); }
+  .card.success { border-left: 4px solid var(--success); }
+
+  /* PRIORITY BADGES */
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+  .badge-critical { background: #FFEBEE; color: #C62828; }
+  .badge-high { background: #FFF3E0; color: #E65100; }
+  .badge-medium { background: #E8F5E9; color: #2E7D32; }
+  .badge-low { background: #EDE7F6; color: #4527A0; }
+
+  /* TABLES */
+  .table-wrap { overflow-x: auto; margin: 1rem 0; border-radius: 8px; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead { background: var(--navy); color: white; }
+  th { padding: 10px 12px; text-align: left; font-weight: 600; white-space: nowrap; }
+  td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) { background: var(--bg); }
+
+  /* URL BLOCKS */
+  .url-block { background: #1E2D3D; color: #98E4D6; border-radius: 8px; padding: 1rem 1.25rem; font-family: 'Courier New', monospace; font-size: 13px; margin: 0.5rem 0; overflow-x: auto; }
+  .url-block .comment { color: #7C909C; }
+  .url-block .domain { color: #FFD580; }
+  .url-block .path { color: #98E4D6; }
+  .url-block .keyword { color: #C5A5FF; }
+
+  /* TAG CLOUD */
+  .tag-cloud { display: flex; flex-wrap: wrap; gap: 6px; margin: 0.5rem 0; }
+  .tag { background: var(--light-blue); color: var(--blue); border: 1px solid #BDD5EF; border-radius: 20px; padding: 3px 10px; font-size: 12px; font-weight: 500; }
+  .tag.orange { background: var(--light-orange); color: var(--orange); border-color: #F0C99A; }
+  .tag.navy { background: #EDF0F5; color: var(--navy); border-color: #C8D3E0; }
+
+  /* GEO GRID */
+  .geo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem; }
+  .geo-card { background: white; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+  .geo-card h4 { margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--navy); }
+  .geo-card .cities { font-size: 12px; color: var(--muted); }
+
+  /* PRIORITY ROW */
+  .priority-row { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: start; padding: 0.75rem; border-bottom: 1px solid var(--border); }
+  .priority-row:last-child { border-bottom: none; }
+  .priority-num { width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: white; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+  /* PROGRESS */
+  .progress-label { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 3px; }
+  .progress-bar { height: 6px; background: #E0E0E0; border-radius: 3px; }
+  .progress-fill { height: 100%; border-radius: 3px; }
+
+  /* SCHEMA BLOCKS */
+  .schema-block { background: #0D1117; color: #E6EDF3; border-radius: 8px; padding: 1.25rem; font-family: 'Courier New', monospace; font-size: 12px; overflow-x: auto; line-height: 1.8; margin: 0.75rem 0; }
+  .schema-block .key { color: #79C0FF; }
+  .schema-block .val { color: #A5D6FF; }
+  .schema-block .str { color: #A8D1A8; }
+  .schema-block .num { color: #FFD700; }
+  .schema-block .comment { color: #8B949E; font-style: italic; }
+
+  /* MOBILE */
+  @media (max-width: 640px) {
+    h1 { font-size: 1.4rem; }
+    .hero { padding: 1.5rem; }
+    .hero-meta { gap: 1rem; }
+    .tab-btn { font-size: 12px; padding: 12px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-brand">PPRP <span>SEO</span></div>
+    <button class="tab-btn active" onclick="showTab('overview')">Overview</button>
+    <button class="tab-btn" onclick="showTab('sitemap')">Sitemap & URLs</button>
+    <button class="tab-btn" onclick="showTab('keywords')">Keyword Matrix</button>
+    <button class="tab-btn" onclick="showTab('geo')">Geo Targeting</button>
+    <button class="tab-btn" onclick="showTab('onpage')">On-Page SEO</button>
+    <button class="tab-btn" onclick="showTab('schema')">Schema Markup</button>
+    <button class="tab-btn" onclick="showTab('roadmap')">Roadmap</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ===== OVERVIEW TAB ===== -->
+<div id="tab-overview" class="tab-panel active">
+  <div class="hero">
+    <h1>PPRP Innovations — SEO Architecture Strategy</h1>
+    <p>Comprehensive blueprint for dominating search results across all services, keywords, and geographic markets</p>
+    <div class="hero-meta">
+      <div class="hero-stat"><div class="num">9</div><div class="label">Service Categories</div></div>
+      <div class="hero-stat"><div class="num">12</div><div class="label">US States</div></div>
+      <div class="hero-stat"><div class="num">5</div><div class="label">Canadian Provinces</div></div>
+      <div class="hero-stat"><div class="num">200+</div><div class="label">Target Keywords</div></div>
+      <div class="hero-stat"><div class="num">150+</div><div class="label">Geo-Service URLs</div></div>
+    </div>
+  </div>
+
+  <h2>Executive Summary</h2>
+  <p>This strategy transforms pprpinnovations.com from a single-page application into a comprehensive digital presence that captures search intent across every service, location, and keyword combination PPRP serves. The goal: appear at the top of Google for any search pairing PPRP's consulting services with any city, county, or state in the 17 territories it serves.</p>
+
+  <div class="card-grid">
+    <div class="card highlight">
+      <h3 style="margin-top:0">Core Problem</h3>
+      <p>The current SPA is invisible to Google for location-specific searches. Someone searching <em>"data analytics consulting Omaha Nebraska"</em> or <em>"performance measurement federal contractor"</em> will not find pprpinnovations.com in their top 100 results.</p>
+    </div>
+    <div class="card info">
+      <h3 style="margin-top:0">Core Solution</h3>
+      <p>Add technical SEO metadata to the SPA immediately (quick wins), then build a content architecture of service-location landing pages that capture the full keyword matrix across all geographies served.</p>
+    </div>
+    <div class="card success">
+      <h3 style="margin-top:0">Expected Outcome</h3>
+      <p>Within 6–12 months: Page 1 rankings for all branded terms, top-3 for Omaha/Nebraska service terms, and Page 1 presence across all 17 service territories for primary service keywords.</p>
+    </div>
+  </div>
+
+  <h2>Three-Tier Strategy</h2>
+  <div class="card-grid">
+    <div class="card">
+      <span class="badge badge-critical">Tier 1 — Immediate</span>
+      <h4>Technical SEO Foundation (SPA fixes)</h4>
+      <p>Add meta tags, title tags, canonical URLs, Open Graph, structured data, and XML sitemap to the existing SPA. These are zero-cost changes with immediate impact on how Google indexes the site.</p>
+    </div>
+    <div class="card">
+      <span class="badge badge-high">Tier 2 — 60–90 Days</span>
+      <h4>Service Landing Pages</h4>
+      <p>Create individual pages for each of the 9 service areas with deep keyword optimization. These become the authority pages Google ranks for service-specific searches nationwide.</p>
+    </div>
+    <div class="card">
+      <span class="badge badge-medium">Tier 3 — 3–12 Months</span>
+      <h4>Geographic Content Pages</h4>
+      <p>Build service × location pages (e.g., "Data Analytics Consulting in Denver, Colorado") to capture location-specific search intent across all 150+ geo-service combinations.</p>
+    </div>
+  </div>
+
+  <h2>Current SEO State Assessment</h2>
+  <div class="card">
+    <div style="display:grid;gap:0.75rem;">
+      <div>
+        <div class="progress-label"><span>Title Tag Optimization</span><span style="color:var(--warning)">20%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:20%;background:var(--warning)"></div></div>
+      </div>
+      <div>
+        <div class="progress-label"><span>Meta Description Coverage</span><span style="color:var(--warning)">10%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:10%;background:var(--warning)"></div></div>
+      </div>
+      <div>
+        <div class="progress-label"><span>Structured Data / Schema</span><span style="color:#C62828">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:0%;background:#C62828"></div></div>
+      </div>
+      <div>
+        <div class="progress-label"><span>XML Sitemap</span><span style="color:#C62828">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:0%;background:#C62828"></div></div>
+      </div>
+      <div>
+        <div class="progress-label"><span>Mobile Optimization</span><span style="color:var(--success)">85%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:85%;background:var(--success)"></div></div>
+      </div>
+      <div>
+        <div class="progress-label"><span>Page Speed</span><span style="color:var(--blue)">70%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:70%;background:var(--blue)"></div></div>
+      </div>
+      <div>
+        <div class="progress-label"><span>Geographic Landing Pages</span><span style="color:#C62828">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:0%;background:#C62828"></div></div>
+      </div>
+      <div>
+        <div class="progress-label"><span>Local Business Profile (GMB)</span><span style="color:#C62828">0%</span></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:0%;background:#C62828"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SITEMAP TAB ===== -->
+<div id="tab-sitemap" class="tab-panel">
+  <h1>Sitemap & URL Architecture</h1>
+  <p>A flat, keyword-rich URL structure designed to capture service and geographic search intent at every level.</p>
+
+  <h2>Primary URL Structure</h2>
+
+  <h3>Service Pages (Priority 1)</h3>
+  <div class="url-block">
+    <div><span class="comment"># Root</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/</span></div>
+    <br>
+    <div><span class="comment"># Core Service Pages</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/data-management-analytics/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/performance-measurement-evaluation/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/strategy-strategic-planning/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/discovery-user-research/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/new-product-business-development/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/innovation-development/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/federal-contractor-consulting/</span></div>
+    <br>
+    <div><span class="comment"># Sub-Service Pages (New Product & Innovation)</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/new-product-business-development/</span><span class="keyword">market-research/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/new-product-business-development/</span><span class="keyword">business-plan-development/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/new-product-business-development/</span><span class="keyword">marketing-plan-development/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/strategy-strategic-planning/</span><span class="keyword">business-plan-development/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/services/strategy-strategic-planning/</span><span class="keyword">marketing-plan-development/</span></div>
+  </div>
+
+  <h3>Geographic Pages (Priority 2 — State)</h3>
+  <div class="url-block">
+    <div><span class="comment"># State Hub Pages</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/nebraska/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/iowa/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/illinois/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/kansas/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/missouri/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/colorado/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/texas/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/ohio/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/virginia/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/maryland/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/district-of-columbia/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/georgia/</span></div>
+    <div><span class="comment"># Canadian Provinces</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/ontario/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/british-columbia/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/alberta/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/quebec/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/locations/nova-scotia/</span></div>
+  </div>
+
+  <h3>Service × Location Pages (Priority 3 — The Core Volume)</h3>
+  <div class="url-block">
+    <div><span class="comment"># Pattern: /[service]/[state-or-city]/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/data-analytics-consulting/</span><span class="keyword">omaha-nebraska/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/data-analytics-consulting/</span><span class="keyword">lincoln-nebraska/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/data-analytics-consulting/</span><span class="keyword">des-moines-iowa/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/data-analytics-consulting/</span><span class="keyword">chicago-illinois/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/data-analytics-consulting/</span><span class="keyword">washington-dc/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/performance-measurement/</span><span class="keyword">federal-government/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/performance-measurement/</span><span class="keyword">omaha-nebraska/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/strategic-planning-consulting/</span><span class="keyword">omaha-nebraska/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/strategic-planning-consulting/</span><span class="keyword">washington-dc/</span></div>
+    <div><span class="comment"># Repeat pattern for all 9 services × all cities = ~150+ pages</span></div>
+  </div>
+
+  <h3>Content / Resources Pages (Priority 4)</h3>
+  <div class="url-block">
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/resources/practical-guidance-vol-1/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/resources/practical-guidance-vol-2/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/resources/federal-contractor-guides/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/blog/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/case-studies/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/about/</span></div>
+    <div><span class="domain">pprpinnovations.com</span><span class="path">/contact/</span></div>
+  </div>
+
+  <h2>XML Sitemap Template</h2>
+  <p>Add a <code>sitemap.xml</code> to the root of the Cloudflare Pages deployment. Register it in Google Search Console.</p>
+  <div class="schema-block">
+<span class="comment">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+<span class="key">&lt;urlset</span> xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+
+  <span class="comment">&lt;!-- Priority 1: Home &amp; Core Pages --&gt;</span>
+  <span class="key">&lt;url&gt;</span>
+    <span class="key">&lt;loc&gt;</span><span class="str">https://pprpinnovations.com/</span><span class="key">&lt;/loc&gt;</span>
+    <span class="key">&lt;changefreq&gt;</span><span class="str">monthly</span><span class="key">&lt;/changefreq&gt;</span>
+    <span class="key">&lt;priority&gt;</span><span class="num">1.0</span><span class="key">&lt;/priority&gt;</span>
+  <span class="key">&lt;/url&gt;</span>
+
+  <span class="comment">&lt;!-- Priority 0.9: Service Pages --&gt;</span>
+  <span class="key">&lt;url&gt;</span>
+    <span class="key">&lt;loc&gt;</span><span class="str">https://pprpinnovations.com/services/data-management-analytics/</span><span class="key">&lt;/loc&gt;</span>
+    <span class="key">&lt;priority&gt;</span><span class="num">0.9</span><span class="key">&lt;/priority&gt;</span>
+  <span class="key">&lt;/url&gt;</span>
+  <span class="comment">&lt;!-- ... repeat for all service pages ... --&gt;</span>
+
+  <span class="comment">&lt;!-- Priority 0.8: Geographic Hub Pages --&gt;</span>
+  <span class="key">&lt;url&gt;</span>
+    <span class="key">&lt;loc&gt;</span><span class="str">https://pprpinnovations.com/locations/nebraska/</span><span class="key">&lt;/loc&gt;</span>
+    <span class="key">&lt;priority&gt;</span><span class="num">0.8</span><span class="key">&lt;/priority&gt;</span>
+  <span class="key">&lt;/url&gt;</span>
+
+  <span class="comment">&lt;!-- Priority 0.7: Service-Location Pages --&gt;</span>
+  <span class="key">&lt;url&gt;</span>
+    <span class="key">&lt;loc&gt;</span><span class="str">https://pprpinnovations.com/data-analytics-consulting/omaha-nebraska/</span><span class="key">&lt;/loc&gt;</span>
+    <span class="key">&lt;priority&gt;</span><span class="num">0.7</span><span class="key">&lt;/priority&gt;</span>
+  <span class="key">&lt;/url&gt;</span>
+
+<span class="key">&lt;/urlset&gt;</span>
+  </div>
+</div>
+
+<!-- ===== KEYWORDS TAB ===== -->
+<div id="tab-keywords" class="tab-panel">
+  <h1>Keyword Matrix by Service</h1>
+  <p>Target keywords organized by search intent (Informational, Commercial, Transactional) and by service area. Focus on commercial and transactional keywords for pages designed to generate leads.</p>
+
+  <h3>Data Management & Analytics</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Primary Keyword</th><th>Secondary / Long-tail</th><th>Intent</th><th>Volume Est.</th><th>Competition</th></tr></thead>
+      <tbody>
+        <tr><td>data analytics consulting</td><td>data analytics consulting services, business data analytics consultant</td><td><span class="badge badge-high">Commercial</span></td><td>High</td><td>High</td></tr>
+        <tr><td>data management services</td><td>federal data management, data governance consulting</td><td><span class="badge badge-high">Commercial</span></td><td>High</td><td>High</td></tr>
+        <tr><td>Tableau consulting</td><td>Tableau implementation services, Tableau dashboard development</td><td><span class="badge badge-critical">Transactional</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>Power BI consulting</td><td>Power BI dashboard consulting, Microsoft Power BI services</td><td><span class="badge badge-critical">Transactional</span></td><td>High</td><td>High</td></tr>
+        <tr><td>data visualization services</td><td>D3.js visualization, Python data analytics</td><td><span class="badge badge-high">Commercial</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>data cleansing services</td><td>data cleaning services, data quality management</td><td><span class="badge badge-high">Commercial</span></td><td>Medium</td><td>Low</td></tr>
+        <tr><td>federal data management contractor</td><td>government data management services, federal analytics consulting</td><td><span class="badge badge-critical">Transactional</span></td><td>Low</td><td>Low</td></tr>
+        <tr><td>data discovery consulting</td><td>business intelligence discovery, data exploration services</td><td><span class="badge badge-high">Commercial</span></td><td>Low</td><td>Low</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Performance Measurement & Evaluation</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Primary Keyword</th><th>Secondary / Long-tail</th><th>Intent</th><th>Volume Est.</th><th>Competition</th></tr></thead>
+      <tbody>
+        <tr><td>performance measurement consulting</td><td>performance measurement framework, organizational performance consulting</td><td><span class="badge badge-high">Commercial</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>program evaluation consulting</td><td>federal program evaluation, government program assessment</td><td><span class="badge badge-critical">Transactional</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>Lean Six Sigma consulting</td><td>Six Sigma implementation, process improvement consulting</td><td><span class="badge badge-critical">Transactional</span></td><td>High</td><td>High</td></tr>
+        <tr><td>PDSA cycle consulting</td><td>Plan Do Study Act, quality improvement consulting</td><td><span class="badge badge-medium">Informational</span></td><td>Low</td><td>Low</td></tr>
+        <tr><td>statistical process control</td><td>SPC consulting, process control charts, quality control consulting</td><td><span class="badge badge-high">Commercial</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>KPI development services</td><td>key performance indicator consulting, metrics framework</td><td><span class="badge badge-high">Commercial</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>federal performance management</td><td>GPRA consulting, government performance framework</td><td><span class="badge badge-critical">Transactional</span></td><td>Low</td><td>Low</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Strategy & Strategic Planning</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Primary Keyword</th><th>Secondary / Long-tail</th><th>Intent</th><th>Volume Est.</th><th>Competition</th></tr></thead>
+      <tbody>
+        <tr><td>strategic planning consulting</td><td>strategic planning services, organizational strategy consultant</td><td><span class="badge badge-high">Commercial</span></td><td>High</td><td>High</td></tr>
+        <tr><td>business plan development</td><td>business plan writing services, business plan consultant</td><td><span class="badge badge-critical">Transactional</span></td><td>High</td><td>High</td></tr>
+        <tr><td>marketing plan development</td><td>marketing strategy consulting, marketing plan services</td><td><span class="badge badge-critical">Transactional</span></td><td>High</td><td>High</td></tr>
+        <tr><td>SWOT analysis consulting</td><td>organizational SWOT, strategic assessment services</td><td><span class="badge badge-high">Commercial</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>federal strategic planning</td><td>government strategic planning, agency strategy consulting</td><td><span class="badge badge-critical">Transactional</span></td><td>Low</td><td>Low</td></tr>
+        <tr><td>nonprofit strategic planning</td><td>nonprofit strategy consulting, community organization planning</td><td><span class="badge badge-high">Commercial</span></td><td>Medium</td><td>Medium</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Innovation Development</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Primary Keyword</th><th>Secondary / Long-tail</th><th>Intent</th><th>Volume Est.</th><th>Competition</th></tr></thead>
+      <tbody>
+        <tr><td>innovation consulting</td><td>innovation management consulting, organizational innovation services</td><td><span class="badge badge-high">Commercial</span></td><td>High</td><td>High</td></tr>
+        <tr><td>Blue Ocean Strategy consulting</td><td>Blue Ocean implementation, blue ocean strategy services</td><td><span class="badge badge-high">Commercial</span></td><td>Low</td><td>Low</td></tr>
+        <tr><td>SCAMPER innovation</td><td>SCAMPER technique consulting, creative problem solving</td><td><span class="badge badge-medium">Informational</span></td><td>Low</td><td>Low</td></tr>
+        <tr><td>design thinking consulting</td><td>human-centered design, design thinking workshops</td><td><span class="badge badge-critical">Transactional</span></td><td>Medium</td><td>Medium</td></tr>
+        <tr><td>innovation culture consulting</td><td>employee innovation culture, organizational culture change</td><td><span class="badge badge-high">Commercial</span></td><td>Low</td><td>Low</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Federal Contractor Core Keywords</h3>
+  <div class="card">
+    <p>These cross-service keywords apply to ALL pages and should appear naturally throughout all content.</p>
+    <div class="tag-cloud">
+      <span class="tag navy">federal contractor consulting</span>
+      <span class="tag navy">government consulting services</span>
+      <span class="tag navy">federal agency consulting</span>
+      <span class="tag navy">small business federal consulting</span>
+      <span class="tag navy">8(a) business development</span>
+      <span class="tag navy">federal program management</span>
+      <span class="tag navy">government consulting firm</span>
+      <span class="tag navy">public sector consulting</span>
+      <span class="tag navy">healthcare consulting federal</span>
+      <span class="tag navy">education consulting federal</span>
+      <span class="tag navy">nonprofit consulting services</span>
+      <span class="tag navy">NAICS consulting services</span>
+      <span class="tag navy">SBA consulting</span>
+      <span class="tag navy">minority-owned consulting firm</span>
+    </div>
+  </div>
+
+  <h3>Book Keywords (Amazon SEO + Site)</h3>
+  <div class="card info">
+    <div class="tag-cloud">
+      <span class="tag">Practical Guidance Vol 1</span>
+      <span class="tag">Practical Guidance Vol 2</span>
+      <span class="tag">federal consulting books</span>
+      <span class="tag">performance measurement book</span>
+      <span class="tag">government consulting guide</span>
+      <span class="tag">data analytics book federal</span>
+      <span class="tag">PPRP Innovations books</span>
+      <span class="tag">consulting practitioner guide</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== GEO TAB ===== -->
+<div id="tab-geo" class="tab-panel">
+  <h1>Geographic Targeting Strategy</h1>
+  <p>PPRP serves clients across 12 US states + Washington DC, and 5 Canadian provinces. Each geography requires dedicated SEO content at state, county, and city levels.</p>
+
+  <h2>US Geographic Coverage</h2>
+
+  <h3>Tier 1 — Headquarters Market (Highest Priority)</h3>
+  <div class="card highlight">
+    <h4>Nebraska — Omaha HQ</h4>
+    <p>Primary market. All 9 services should have dedicated Omaha and Nebraska pages. This is where Google Business Profile should be anchored.</p>
+    <div class="geo-grid" style="margin-top:0.75rem">
+      <div class="geo-card">
+        <h4>Douglas County</h4>
+        <div class="cities">Omaha (HQ), Elkhorn, Millard, Ralston, Valley</div>
+      </div>
+      <div class="geo-card">
+        <h4>Lancaster County</h4>
+        <div class="cities">Lincoln, Waverly, Malcolm, Denton</div>
+      </div>
+      <div class="geo-card">
+        <h4>Sarpy County</h4>
+        <div class="cities">Bellevue, Papillion, La Vista, Gretna, Springfield</div>
+      </div>
+      <div class="geo-card">
+        <h4>Statewide Keywords</h4>
+        <div class="cities">Nebraska consulting, Omaha consulting, Lincoln consulting, NE federal contractor</div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Tier 2 — Federal Hub Markets</h3>
+  <div class="geo-grid">
+    <div class="geo-card">
+      <span class="badge badge-critical" style="margin-bottom:6px;display:inline-block">Highest Value</span>
+      <h4>Washington DC / Maryland / Virginia</h4>
+      <div class="cities">Washington DC, Arlington VA, Alexandria VA, Bethesda MD, Silver Spring MD, Rockville MD, Tysons Corner VA, McLean VA, Reston VA, Baltimore MD, Annapolis MD</div>
+    </div>
+    <div class="geo-card">
+      <h4>Virginia</h4>
+      <div class="cities">Arlington, Alexandria, Richmond, Virginia Beach, Norfolk, Charlottesville, Fairfax, Reston</div>
+    </div>
+    <div class="geo-card">
+      <h4>Maryland</h4>
+      <div class="cities">Baltimore, Rockville, Silver Spring, Bethesda, Frederick, Annapolis, College Park, Greenbelt</div>
+    </div>
+  </div>
+
+  <h3>Tier 3 — Midwest Markets</h3>
+  <div class="geo-grid">
+    <div class="geo-card">
+      <h4>Iowa</h4>
+      <div class="cities">Des Moines, Cedar Rapids, Iowa City, Davenport, Sioux City, Dubuque, Ankeny, Urbandale</div>
+    </div>
+    <div class="geo-card">
+      <h4>Illinois</h4>
+      <div class="cities">Chicago, Springfield, Rockford, Aurora, Naperville, Peoria, Champaign, Bloomington</div>
+    </div>
+    <div class="geo-card">
+      <h4>Kansas</h4>
+      <div class="cities">Wichita, Kansas City, Topeka, Overland Park, Olathe, Lawrence, Salina, Manhattan</div>
+    </div>
+    <div class="geo-card">
+      <h4>Missouri</h4>
+      <div class="cities">Kansas City, St. Louis, Springfield, Columbia, Jefferson City, St. Joseph, Independence</div>
+    </div>
+    <div class="geo-card">
+      <h4>Colorado</h4>
+      <div class="cities">Denver, Colorado Springs, Aurora, Fort Collins, Lakewood, Thornton, Arvada, Westminster, Boulder</div>
+    </div>
+    <div class="geo-card">
+      <h4>Ohio</h4>
+      <div class="cities">Columbus, Cleveland, Cincinnati, Toledo, Akron, Dayton, Youngstown, Parma</div>
+    </div>
+  </div>
+
+  <h3>Tier 4 — South Markets</h3>
+  <div class="geo-grid">
+    <div class="geo-card">
+      <h4>Texas</h4>
+      <div class="cities">Houston, Austin, Dallas, San Antonio, Fort Worth, El Paso, Arlington, Plano, Lubbock</div>
+    </div>
+    <div class="geo-card">
+      <h4>Georgia</h4>
+      <div class="cities">Atlanta, Augusta, Columbus, Macon, Savannah, Athens, Sandy Springs, Roswell</div>
+    </div>
+  </div>
+
+  <h2>Canadian Geographic Coverage</h2>
+  <div class="geo-grid">
+    <div class="geo-card">
+      <span class="badge badge-high" style="margin-bottom:6px;display:inline-block">Priority</span>
+      <h4>Ontario</h4>
+      <div class="cities">Toronto, Ottawa, Mississauga, Brampton, Hamilton, London, Markham, Vaughan, Kitchener</div>
+    </div>
+    <div class="geo-card">
+      <h4>British Columbia</h4>
+      <div class="cities">Vancouver, Surrey, Burnaby, Richmond, Kelowna, Abbotsford, Coquitlam, Victoria</div>
+    </div>
+    <div class="geo-card">
+      <h4>Alberta</h4>
+      <div class="cities">Calgary, Edmonton, Red Deer, Lethbridge, Fort McMurray, Medicine Hat, St. Albert</div>
+    </div>
+    <div class="geo-card">
+      <h4>Quebec</h4>
+      <div class="cities">Montreal, Quebec City, Laval, Gatineau, Longueuil, Sherbrooke, Saguenay, Lévis</div>
+    </div>
+    <div class="geo-card">
+      <h4>Nova Scotia</h4>
+      <div class="cities">Halifax, Dartmouth, Sydney, Truro, New Glasgow, Glace Bay, Kentville</div>
+    </div>
+  </div>
+
+  <h2>Service × Geography Priority Matrix</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Omaha/NE</th>
+          <th>DC/MD/VA</th>
+          <th>Midwest</th>
+          <th>South</th>
+          <th>Canada</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Data Analytics</td><td>🔴 P1</td><td>🔴 P1</td><td>🟠 P2</td><td>🟡 P3</td><td>🟡 P3</td></tr>
+        <tr><td>Performance Measurement</td><td>🔴 P1</td><td>🔴 P1</td><td>🟠 P2</td><td>🟠 P2</td><td>🟡 P3</td></tr>
+        <tr><td>Strategic Planning</td><td>🔴 P1</td><td>🔴 P1</td><td>🟠 P2</td><td>🟡 P3</td><td>🟡 P3</td></tr>
+        <tr><td>Innovation Development</td><td>🔴 P1</td><td>🟠 P2</td><td>🟠 P2</td><td>🟡 P3</td><td>🟡 P3</td></tr>
+        <tr><td>New Product Dev</td><td>🔴 P1</td><td>🟠 P2</td><td>🟠 P2</td><td>🟡 P3</td><td>🟡 P3</td></tr>
+        <tr><td>Discovery & Research</td><td>🔴 P1</td><td>🔴 P1</td><td>🟠 P2</td><td>🟡 P3</td><td>🟡 P3</td></tr>
+        <tr><td>Federal Contracting</td><td>🔴 P1</td><td>🔴 P1</td><td>🟡 P3</td><td>🟡 P3</td><td>🟢 P4</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:12px;color:var(--muted)">🔴 P1 = Build first | 🟠 P2 = Build within 60 days | 🟡 P3 = Build within 90 days | 🟢 P4 = Build within 6 months</p>
+
+  <h2>Local SEO — Google Business Profile</h2>
+  <div class="card info">
+    <h4>Action Required: Create Google Business Profile for pprpinnovations.com</h4>
+    <p><strong>Business Name:</strong> PPRP Innovations</p>
+    <p><strong>Category:</strong> Management Consulting Firm (primary) + Business Consultant + Government Relations Consultant</p>
+    <p><strong>Service Area:</strong> All 12 US states + DC + 5 Canadian provinces</p>
+    <p><strong>Primary Address:</strong> Omaha, Nebraska (headquarters)</p>
+    <p><strong>Keywords in Description:</strong> federal contractor, data analytics, performance measurement, strategic planning, innovation consulting, Omaha Nebraska</p>
+    <p><strong>Products:</strong> Add both Practical Guidance books with Amazon links</p>
+  </div>
+</div>
+
+<!-- ===== ON-PAGE SEO TAB ===== -->
+<div id="tab-onpage" class="tab-panel">
+  <h1>On-Page SEO Recommendations</h1>
+
+  <h2>Title Tag Templates</h2>
+  <p>Title tags are the single most important on-page SEO element. Each page needs a unique, keyword-rich title under 60 characters.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Page</th><th>Title Tag (≤60 chars)</th><th>Meta Description (≤160 chars)</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Homepage</td>
+          <td><code>PPRP Innovations | Federal Consulting & Analytics</code></td>
+          <td>Federal consulting firm specializing in data analytics, performance measurement, and strategic planning. Serving government agencies, nonprofits, and businesses across 17 states.</td>
+        </tr>
+        <tr>
+          <td>Data Analytics</td>
+          <td><code>Data Analytics Consulting | PPRP Innovations</code></td>
+          <td>Expert data management and analytics consulting using Tableau, Power BI, and Python. Transform your data into actionable insights. Federal contractors and businesses.</td>
+        </tr>
+        <tr>
+          <td>Performance Measurement</td>
+          <td><code>Performance Measurement Consulting | PPRP</code></td>
+          <td>Performance measurement and evaluation consulting for federal agencies and organizations. Lean Six Sigma, PDSA, and statistical process control expertise.</td>
+        </tr>
+        <tr>
+          <td>Strategic Planning</td>
+          <td><code>Strategic Planning Consulting | PPRP Innovations</code></td>
+          <td>Strategic planning and business plan development for federal contractors, nonprofits, and businesses. Serving Washington DC, Omaha NE, and nationwide.</td>
+        </tr>
+        <tr>
+          <td>Innovation Development</td>
+          <td><code>Innovation Consulting Services | PPRP Innovations</code></td>
+          <td>Innovation development consulting with Blue Ocean Strategy and SCAMPER frameworks. Build an innovation culture in your federal agency or organization.</td>
+        </tr>
+        <tr>
+          <td>New Product Dev</td>
+          <td><code>New Product Development | PPRP Innovations</code></td>
+          <td>New product and business development consulting. Market research, business plan writing, and go-to-market strategy for startups, federal contractors, and enterprises.</td>
+        </tr>
+        <tr>
+          <td>Omaha Data Analytics</td>
+          <td><code>Data Analytics Consulting Omaha NE | PPRP</code></td>
+          <td>Top-rated data analytics consulting in Omaha, Nebraska. Tableau, Power BI, and Python expertise for local businesses and federal contractors in the Omaha metro area.</td>
+        </tr>
+        <tr>
+          <td>DC Performance Measure</td>
+          <td><code>Performance Consulting Washington DC | PPRP</code></td>
+          <td>Federal performance measurement and program evaluation consulting in Washington DC, Maryland, and Virginia. Trusted by federal agencies across the DC metro area.</td>
+        </tr>
+        <tr>
+          <td>About</td>
+          <td><code>About PPRP Innovations | Federal Consulting Firm</code></td>
+          <td>PPRP Innovations is a federal consulting firm founded in 2016, specializing in data analytics, strategic planning, and performance measurement for government agencies and organizations.</td>
+        </tr>
+        <tr>
+          <td>Contact</td>
+          <td><code>Contact PPRP Innovations | Omaha NE Consulting</code></td>
+          <td>Contact PPRP Innovations for federal consulting, data analytics, and strategic planning services. Headquartered in Omaha, Nebraska. Serving 17 states and Canada.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Immediate SPA Fixes — Head Section Code</h2>
+  <p>Add these meta tags to the <code>&lt;head&gt;</code> of <code>index.html</code> immediately. These are the highest-impact quick wins.</p>
+  <div class="schema-block">
+<span class="comment">&lt;!-- Primary Meta Tags --&gt;</span>
+<span class="key">&lt;title&gt;</span><span class="str">PPRP Innovations | Federal Consulting, Data Analytics & Strategic Planning</span><span class="key">&lt;/title&gt;</span>
+<span class="key">&lt;meta</span> name="description" content="<span class="str">Federal consulting firm specializing in data analytics, performance measurement, strategic planning, and innovation. Serving government agencies, nonprofits, and businesses in 17 states since 2016.</span>" /&gt;
+<span class="key">&lt;meta</span> name="keywords" content="<span class="str">federal consulting, data analytics consulting, performance measurement, strategic planning, Omaha Nebraska consulting, government consulting</span>" /&gt;
+<span class="key">&lt;meta</span> name="author" content="<span class="str">PPRP Innovations</span>" /&gt;
+<span class="key">&lt;link</span> rel="canonical" href="<span class="str">https://pprpinnovations.com/</span>" /&gt;
+
+<span class="comment">&lt;!-- Open Graph (Facebook/LinkedIn) --&gt;</span>
+<span class="key">&lt;meta</span> property="og:type" content="<span class="str">website</span>" /&gt;
+<span class="key">&lt;meta</span> property="og:url" content="<span class="str">https://pprpinnovations.com/</span>" /&gt;
+<span class="key">&lt;meta</span> property="og:title" content="<span class="str">PPRP Innovations | Federal Consulting & Analytics</span>" /&gt;
+<span class="key">&lt;meta</span> property="og:description" content="<span class="str">Federal consulting specializing in data analytics, performance measurement, and strategic planning for government agencies.</span>" /&gt;
+<span class="key">&lt;meta</span> property="og:site_name" content="<span class="str">PPRP Innovations</span>" /&gt;
+
+<span class="comment">&lt;!-- Twitter Card --&gt;</span>
+<span class="key">&lt;meta</span> name="twitter:card" content="<span class="str">summary_large_image</span>" /&gt;
+<span class="key">&lt;meta</span> name="twitter:title" content="<span class="str">PPRP Innovations | Federal Consulting & Analytics</span>" /&gt;
+<span class="key">&lt;meta</span> name="twitter:description" content="<span class="str">Federal consulting for data analytics, performance measurement, and strategic planning.</span>" /&gt;
+
+<span class="comment">&lt;!-- Geographic Meta --&gt;</span>
+<span class="key">&lt;meta</span> name="geo.region" content="<span class="str">US-NE</span>" /&gt;
+<span class="key">&lt;meta</span> name="geo.placename" content="<span class="str">Omaha, Nebraska</span>" /&gt;
+<span class="key">&lt;meta</span> name="geo.position" content="<span class="str">41.2524;-95.9980</span>" /&gt;
+<span class="key">&lt;meta</span> name="ICBM" content="<span class="str">41.2524, -95.9980</span>" /&gt;
+
+<span class="comment">&lt;!-- robots.txt --&gt;</span>
+<span class="key">&lt;meta</span> name="robots" content="<span class="str">index, follow, max-snippet:-1, max-image-preview:large</span>" /&gt;
+  </div>
+
+  <h2>Heading Hierarchy Recommendations</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Page</th><th>H1 (One Per Page)</th><th>H2 Examples</th><th>H3 Examples</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Homepage</td>
+          <td>Federal Consulting & Analytics Services Nationwide</td>
+          <td>Our Services | Why PPRP | Clients We Serve</td>
+          <td>Data Analytics | Performance Measurement | Strategic Planning</td>
+        </tr>
+        <tr>
+          <td>Data Analytics</td>
+          <td>Data Management & Analytics Consulting Services</td>
+          <td>Our Analytics Services | Tools We Use | Industries</td>
+          <td>Tableau Consulting | Power BI Services | Python Analytics</td>
+        </tr>
+        <tr>
+          <td>Geo: Omaha</td>
+          <td>Federal Consulting Services in Omaha, Nebraska</td>
+          <td>Omaha Consulting Expertise | Local Clients | Services</td>
+          <td>Data Analytics in Omaha | Performance Consulting Omaha</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Internal Linking Strategy</h2>
+  <div class="card-grid">
+    <div class="card info">
+      <h4>Hub & Spoke Model</h4>
+      <p>Each service page (hub) links to its geographic variations (spokes). Each geographic page links back to the service hub and to related services. The homepage links to all hubs.</p>
+    </div>
+    <div class="card">
+      <h4>Anchor Text Rules</h4>
+      <p>Use keyword-rich anchor text: <em>"data analytics consulting Omaha"</em> not <em>"click here"</em> or <em>"learn more"</em>. Vary anchors naturally — 40% exact match, 40% partial match, 20% branded.</p>
+    </div>
+    <div class="card">
+      <h4>Cross-Service Links</h4>
+      <p>Strategy pages link to Performance Measurement. Data Analytics links to Discovery & Research. Innovation links to New Product Development. Create a natural web of related services.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SCHEMA TAB ===== -->
+<div id="tab-schema" class="tab-panel">
+  <h1>Schema Markup Strategy</h1>
+  <p>Schema.org structured data tells Google exactly what your business is, what it offers, and where it operates. This directly impacts how your listings appear in search results (rich snippets).</p>
+
+  <h2>Organization Schema (Homepage)</h2>
+  <p>Add this JSON-LD to the <code>&lt;head&gt;</code> of <code>index.html</code>. This establishes PPRP as a known entity in Google's Knowledge Graph.</p>
+  <div class="schema-block">
+&lt;script type="application/ld+json"&gt;
+{
+  <span class="key">"@context"</span>: <span class="str">"https://schema.org"</span>,
+  <span class="key">"@type"</span>: <span class="str">"ProfessionalService"</span>,
+  <span class="key">"name"</span>: <span class="str">"PPRP Innovations"</span>,
+  <span class="key">"description"</span>: <span class="str">"Federal consulting firm specializing in data analytics, performance measurement, and strategic planning for government agencies, nonprofits, and businesses."</span>,
+  <span class="key">"url"</span>: <span class="str">"https://pprpinnovations.com"</span>,
+  <span class="key">"logo"</span>: <span class="str">"https://pprpinnovations.com/logo.png"</span>,
+  <span class="key">"foundingDate"</span>: <span class="str">"2016"</span>,
+  <span class="key">"address"</span>: {
+    <span class="key">"@type"</span>: <span class="str">"PostalAddress"</span>,
+    <span class="key">"addressLocality"</span>: <span class="str">"Omaha"</span>,
+    <span class="key">"addressRegion"</span>: <span class="str">"NE"</span>,
+    <span class="key">"addressCountry"</span>: <span class="str">"US"</span>
+  },
+  <span class="key">"areaServed"</span>: [
+    <span class="str">"Nebraska"</span>, <span class="str">"Iowa"</span>, <span class="str">"Illinois"</span>, <span class="str">"Kansas"</span>,
+    <span class="str">"Missouri"</span>, <span class="str">"Colorado"</span>, <span class="str">"Texas"</span>, <span class="str">"Ohio"</span>,
+    <span class="str">"Virginia"</span>, <span class="str">"Maryland"</span>, <span class="str">"District of Columbia"</span>, <span class="str">"Georgia"</span>,
+    <span class="str">"Ontario"</span>, <span class="str">"British Columbia"</span>, <span class="str">"Alberta"</span>, <span class="str">"Quebec"</span>, <span class="str">"Nova Scotia"</span>
+  ],
+  <span class="key">"serviceType"</span>: [
+    <span class="str">"Data Management and Analytics"</span>,
+    <span class="str">"Performance Measurement and Evaluation"</span>,
+    <span class="str">"Strategy and Strategic Planning"</span>,
+    <span class="str">"Discovery and User Research"</span>,
+    <span class="str">"New Product Development"</span>,
+    <span class="str">"Innovation Development"</span>
+  ],
+  <span class="key">"sameAs"</span>: [
+    <span class="str">"https://www.linkedin.com/company/pprp-innovations"</span>
+  ],
+  <span class="key">"hasOfferCatalog"</span>: {
+    <span class="key">"@type"</span>: <span class="str">"OfferCatalog"</span>,
+    <span class="key">"name"</span>: <span class="str">"Consulting Services"</span>
+  }
+}
+&lt;/script&gt;
+  </div>
+
+  <h2>Service Schema (Each Service Page)</h2>
+  <div class="schema-block">
+&lt;script type="application/ld+json"&gt;
+{
+  <span class="key">"@context"</span>: <span class="str">"https://schema.org"</span>,
+  <span class="key">"@type"</span>: <span class="str">"Service"</span>,
+  <span class="key">"name"</span>: <span class="str">"Data Management and Analytics Consulting"</span>,
+  <span class="key">"description"</span>: <span class="str">"Expert data management and analytics consulting using Tableau, Power BI, D3.js, and Python for federal agencies, nonprofits, and businesses."</span>,
+  <span class="key">"provider"</span>: {
+    <span class="key">"@type"</span>: <span class="str">"Organization"</span>,
+    <span class="key">"name"</span>: <span class="str">"PPRP Innovations"</span>,
+    <span class="key">"url"</span>: <span class="str">"https://pprpinnovations.com"</span>
+  },
+  <span class="key">"areaServed"</span>: <span class="str">"United States"</span>,
+  <span class="key">"serviceType"</span>: <span class="str">"Business Consulting"</span>,
+  <span class="key">"url"</span>: <span class="str">"https://pprpinnovations.com/services/data-management-analytics/"</span>
+}
+&lt;/script&gt;
+  </div>
+
+  <h2>Book Schema (Resources Pages)</h2>
+  <div class="schema-block">
+&lt;script type="application/ld+json"&gt;
+{
+  <span class="key">"@context"</span>: <span class="str">"https://schema.org"</span>,
+  <span class="key">"@type"</span>: <span class="str">"Book"</span>,
+  <span class="key">"name"</span>: <span class="str">"Practical Guidance Vol. 1"</span>,
+  <span class="key">"description"</span>: <span class="str">"Practical guidance for federal consulting professionals covering data analytics, performance measurement, and strategic planning."</span>,
+  <span class="key">"author"</span>: {
+    <span class="key">"@type"</span>: <span class="str">"Organization"</span>,
+    <span class="key">"name"</span>: <span class="str">"PPRP Innovations"</span>
+  },
+  <span class="key">"url"</span>: <span class="str">"https://www.amazon.com/dp/B0BBSNWYK3"</span>,
+  <span class="key">"offers"</span>: {
+    <span class="key">"@type"</span>: <span class="str">"Offer"</span>,
+    <span class="key">"availability"</span>: <span class="str">"https://schema.org/InStock"</span>,
+    <span class="key">"seller"</span>: {
+      <span class="key">"@type"</span>: <span class="str">"Organization"</span>,
+      <span class="key">"name"</span>: <span class="str">"Amazon"</span>
+    }
+  }
+}
+&lt;/script&gt;
+  </div>
+
+  <h2>FAQ Schema (Homepage)</h2>
+  <p>FAQ schema creates rich snippets in search results, dramatically increasing visibility and click-through rate.</p>
+  <div class="schema-block">
+&lt;script type="application/ld+json"&gt;
+{
+  <span class="key">"@context"</span>: <span class="str">"https://schema.org"</span>,
+  <span class="key">"@type"</span>: <span class="str">"FAQPage"</span>,
+  <span class="key">"mainEntity"</span>: [
+    {
+      <span class="key">"@type"</span>: <span class="str">"Question"</span>,
+      <span class="key">"name"</span>: <span class="str">"What consulting services does PPRP Innovations offer?"</span>,
+      <span class="key">"acceptedAnswer"</span>: {
+        <span class="key">"@type"</span>: <span class="str">"Answer"</span>,
+        <span class="key">"text"</span>: <span class="str">"PPRP Innovations offers data management and analytics, performance measurement and evaluation, strategy and strategic planning, discovery and user research, new product development, and innovation development consulting."</span>
+      }
+    },
+    {
+      <span class="key">"@type"</span>: <span class="str">"Question"</span>,
+      <span class="key">"name"</span>: <span class="str">"Does PPRP Innovations work with federal agencies?"</span>,
+      <span class="key">"acceptedAnswer"</span>: {
+        <span class="key">"@type"</span>: <span class="str">"Answer"</span>,
+        <span class="key">"text"</span>: <span class="str">"Yes. PPRP Innovations is a federal consulting firm that works with government agencies, nonprofits, healthcare organizations, and education institutions across 12 US states and 5 Canadian provinces."</span>
+      }
+    },
+    {
+      <span class="key">"@type"</span>: <span class="str">"Question"</span>,
+      <span class="key">"name"</span>: <span class="str">"Where is PPRP Innovations headquartered?"</span>,
+      <span class="key">"acceptedAnswer"</span>: {
+        <span class="key">"@type"</span>: <span class="str">"Answer"</span>,
+        <span class="key">"text"</span>: <span class="str">"PPRP Innovations is headquartered in Omaha, Nebraska, and serves clients nationwide including Washington DC, Maryland, Virginia, Illinois, Texas, and beyond."</span>
+      }
+    }
+  ]
+}
+&lt;/script&gt;
+  </div>
+
+  <h2>BreadcrumbList Schema (All Pages)</h2>
+  <div class="schema-block">
+&lt;script type="application/ld+json"&gt;
+{
+  <span class="key">"@context"</span>: <span class="str">"https://schema.org"</span>,
+  <span class="key">"@type"</span>: <span class="str">"BreadcrumbList"</span>,
+  <span class="key">"itemListElement"</span>: [
+    {
+      <span class="key">"@type"</span>: <span class="str">"ListItem"</span>,
+      <span class="key">"position"</span>: <span class="num">1</span>,
+      <span class="key">"name"</span>: <span class="str">"Home"</span>,
+      <span class="key">"item"</span>: <span class="str">"https://pprpinnovations.com/"</span>
+    },
+    {
+      <span class="key">"@type"</span>: <span class="str">"ListItem"</span>,
+      <span class="key">"position"</span>: <span class="num">2</span>,
+      <span class="key">"name"</span>: <span class="str">"Services"</span>,
+      <span class="key">"item"</span>: <span class="str">"https://pprpinnovations.com/services/"</span>
+    },
+    {
+      <span class="key">"@type"</span>: <span class="str">"ListItem"</span>,
+      <span class="key">"position"</span>: <span class="num">3</span>,
+      <span class="key">"name"</span>: <span class="str">"Data Management &amp; Analytics"</span>,
+      <span class="key">"item"</span>: <span class="str">"https://pprpinnovations.com/services/data-management-analytics/"</span>
+    }
+  ]
+}
+&lt;/script&gt;
+  </div>
+</div>
+
+<!-- ===== ROADMAP TAB ===== -->
+<div id="tab-roadmap" class="tab-panel">
+  <h1>Implementation Roadmap</h1>
+
+  <h2>Phase 1 — Immediate Wins (Week 1–2)</h2>
+  <div class="card highlight">
+    <div>
+      <div class="priority-row">
+        <div class="priority-num">1</div>
+        <div>
+          <strong>Add meta tags to index.html</strong>
+          <p>Title tag, meta description, Open Graph, Twitter Card, and geographic meta tags. This is a 30-minute fix with immediate Google indexing impact.</p>
+        </div>
+        <span class="badge badge-critical">Critical</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">2</div>
+        <div>
+          <strong>Add Organization + FAQ Schema (JSON-LD)</strong>
+          <p>Add structured data to index.html. Enables rich snippets in Google results. 1-hour implementation.</p>
+        </div>
+        <span class="badge badge-critical">Critical</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">3</div>
+        <div>
+          <strong>Create sitemap.xml and robots.txt</strong>
+          <p>Add sitemap.xml to the Cloudflare Pages deployment root. Submit to Google Search Console. Add robots.txt allowing all crawlers.</p>
+        </div>
+        <span class="badge badge-critical">Critical</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">4</div>
+        <div>
+          <strong>Set up Google Search Console</strong>
+          <p>Verify pprpinnovations.com in Google Search Console. Submit sitemap. This gives you indexing visibility and performance data.</p>
+        </div>
+        <span class="badge badge-critical">Critical</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">5</div>
+        <div>
+          <strong>Create Google Business Profile</strong>
+          <p>Claim PPRP Innovations on Google Business Profile with Omaha NE address. This immediately impacts local search and Google Maps visibility.</p>
+        </div>
+        <span class="badge badge-critical">Critical</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Phase 2 — Service Pages (Weeks 3–6)</h2>
+  <div class="card info">
+    <div>
+      <div class="priority-row">
+        <div class="priority-num">6</div>
+        <div>
+          <strong>Build 7 dedicated service landing pages</strong>
+          <p>Each with unique title tags, H1s, 500+ words of keyword-rich content, and Service schema markup. Start with Data Analytics and Performance Measurement as highest-value pages.</p>
+        </div>
+        <span class="badge badge-high">High</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">7</div>
+        <div>
+          <strong>Add Book resource pages</strong>
+          <p>Dedicated pages for Practical Guidance Vol. 1 and Vol. 2 with Book schema markup. These create inbound authority and Amazon cross-traffic.</p>
+        </div>
+        <span class="badge badge-high">High</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">8</div>
+        <div>
+          <strong>Update SPA navigation to support URL routing</strong>
+          <p>The current SPA uses JavaScript showPage() — make it also reflect in the URL hash (#data-analytics, #performance-measurement) so browsers and bots can link to specific pages.</p>
+        </div>
+        <span class="badge badge-high">High</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Phase 3 — Geographic Pages (Months 2–4)</h2>
+  <div class="card success">
+    <div>
+      <div class="priority-row">
+        <div class="priority-num">9</div>
+        <div>
+          <strong>Build Tier 1 geo pages: Omaha/Nebraska</strong>
+          <p>9 service × Omaha pages + Nebraska state hub page. These are the highest-value pages for local search dominance in PPRP's home market.</p>
+        </div>
+        <span class="badge badge-high">High</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">10</div>
+        <div>
+          <strong>Build Tier 2 geo pages: DC / MD / VA</strong>
+          <p>Federal hub market. 9 service × Washington DC/Maryland/Virginia = ~27 pages. Critical for federal agency business development.</p>
+        </div>
+        <span class="badge badge-high">High</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">11</div>
+        <div>
+          <strong>Build Tier 3 geo pages: Midwest states</strong>
+          <p>Iowa, Illinois, Kansas, Missouri, Colorado, Ohio. Approximately 54 service-location pages for the Midwest region.</p>
+        </div>
+        <span class="badge badge-medium">Medium</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">12</div>
+        <div>
+          <strong>Build Tier 4 geo pages: South & Texas</strong>
+          <p>Texas and Georgia service-location pages. Approximately 18 pages for the southern markets.</p>
+        </div>
+        <span class="badge badge-medium">Medium</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Phase 4 — Authority Building (Months 4–12)</h2>
+  <div class="card">
+    <div>
+      <div class="priority-row">
+        <div class="priority-num">13</div>
+        <div>
+          <strong>Launch blog / resources section</strong>
+          <p>Publish 2 articles per month on federal consulting topics, Lean Six Sigma, data analytics, and strategic planning. Each article targets a long-tail keyword cluster.</p>
+        </div>
+        <span class="badge badge-medium">Medium</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">14</div>
+        <div>
+          <strong>Canadian province pages</strong>
+          <p>Ontario, BC, Alberta, Quebec, Nova Scotia service-location pages for Canadian federal and provincial government work.</p>
+        </div>
+        <span class="badge badge-medium">Medium</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">15</div>
+        <div>
+          <strong>Link building & citation building</strong>
+          <p>Get listed in federal contractor directories (SAM.gov profile, NAICS databases), business directories, and Omaha business associations for local citation authority.</p>
+        </div>
+        <span class="badge badge-low">Low / Ongoing</span>
+      </div>
+      <div class="priority-row">
+        <div class="priority-num">16</div>
+        <div>
+          <strong>Google Search Console monitoring</strong>
+          <p>Monthly review of search performance. Identify new keyword opportunities, fix indexing issues, and track position improvements across all target keywords.</p>
+        </div>
+        <span class="badge badge-low">Ongoing</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Quick Reference — Technical SEO Checklist</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Item</th><th>Status</th><th>Owner</th><th>Deadline</th></tr></thead>
+      <tbody>
+        <tr><td>Title tags on all pages</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>Meta descriptions on all pages</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>Organization schema JSON-LD</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>FAQ schema JSON-LD</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>XML sitemap created</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>robots.txt created</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>Google Search Console verified</td><td>⬜ TODO</td><td>Owner</td><td>Week 1</td></tr>
+        <tr><td>Sitemap submitted to Google</td><td>⬜ TODO</td><td>Owner</td><td>Week 1</td></tr>
+        <tr><td>Google Business Profile created</td><td>⬜ TODO</td><td>Owner</td><td>Week 1</td></tr>
+        <tr><td>Open Graph tags added</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>Canonical URLs on all pages</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>Geographic meta tags added</td><td>⬜ TODO</td><td>Dev</td><td>Week 1</td></tr>
+        <tr><td>Service landing pages built</td><td>⬜ TODO</td><td>Dev</td><td>Week 3–6</td></tr>
+        <tr><td>Omaha/NE geo pages built</td><td>⬜ TODO</td><td>Dev</td><td>Month 2</td></tr>
+        <tr><td>DC/MD/VA geo pages built</td><td>⬜ TODO</td><td>Dev</td><td>Month 2</td></tr>
+        <tr><td>Midwest geo pages built</td><td>⬜ TODO</td><td>Dev</td><td>Month 3–4</td></tr>
+        <tr><td>Blog section launched</td><td>⬜ TODO</td><td>Content</td><td>Month 4</td></tr>
+        <tr><td>Canadian geo pages built</td><td>⬜ TODO</td><td>Dev</td><td>Month 6</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</main>
+
+<script>
+function showTab(id) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  event.currentTarget.classList.add('active');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+</script>
+
+</body>
+</html>
