@@ -201,14 +201,16 @@ a { color: var(--blue); }
   font-weight: 700;
   color: rgba(255,255,255,0.75);
   text-decoration: none;
-  padding: 8px 10px;
+  padding: 14px 10px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
   letter-spacing: 0.07em;
   text-transform: uppercase;
   border-bottom: 3px solid transparent;
   transition: color 0.1s, border-color 0.1s;
   cursor: pointer;
   white-space: nowrap;
-  display: block;
 }
 .site-nav a:hover {
   color: var(--white);
@@ -351,11 +353,14 @@ a { color: var(--blue); }
 
 /* -- Buttons -- */
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-family: 'Calibri', 'Candara', Arial, sans-serif;
   font-weight: 700;
   font-size: 15px;
-  padding: 12px 24px;
+  padding: 13px 24px;
+  min-height: 44px;
   text-decoration: none;
   cursor: pointer;
   letter-spacing: 0.03em;
@@ -2095,7 +2100,7 @@ button.service-index-item:hover .si-title { color: var(--blue); }
     </svg>
     <span class="gov-banner-text">
       <strong>Registered Federal Contractor</strong> &mdash;
-      UEI: HUD6EFHKM7N7 &bull; CAGE: 9DRJ3 &bull; SAM.gov Registered &bull; Minority-Owned Small Business
+      UEI: HUD6EFHKM7N7 &bull; CAGE: 9DRJ3 &bull; SAM.gov Registered &bull; SBA 8(a) Certified &bull; MBE
     </span>
   </div>
 </div>
@@ -2149,9 +2154,9 @@ button.service-index-item:hover .si-title { color: var(--blue); }
           <div class="cred-badge">Established 2016</div>
           <div class="cred-badge">Registered in SAM.gov</div>
           <div class="cred-badge">Minority-Owned Business Enterprise</div>
-          <div class="cred-badge">Small Business Administration</div>
+          <div class="cred-badge">SBA 8(a) Certified</div>
           <div class="cred-badge">Headquarters: Omaha, Nebraska</div>
-          <div class="cred-badge">12+ U.S. States &amp; 5+ Canadian Provinces</div>
+          <div class="cred-badge">16+ U.S. States &amp; 5+ Canadian Provinces</div>
         </div>
       </div>
     </div>
@@ -2163,10 +2168,10 @@ button.service-index-item:hover .si-title { color: var(--blue); }
       <p class="lead">From data infrastructure to innovation strategy, PPRP Innovations provides the full spectrum of evidence-based consulting services for federal agencies, state and local government, and nonprofit organizations.</p>
       <div class="stats-strip">
         <div class="stat-cell">
-          <div class="stat-number" style="font-size:24px;">Since 2016</div>
-          <div class="stat-label">Government-Proven</div>
+          <div class="stat-number">9+</div>
+          <div class="stat-label">Years Experience</div>
         </div>
-        <div class="stat-cell"><div class="stat-number">12+</div><div class="stat-label">States Served</div></div>
+        <div class="stat-cell"><div class="stat-number">16+</div><div class="stat-label">States Served</div></div>
         <div class="stat-cell"><div class="stat-number">5+</div><div class="stat-label">Canadian Provinces</div></div>
         <div class="stat-cell"><div class="stat-number">6</div><div class="stat-label">Service Areas</div></div>
       </div>
@@ -2241,7 +2246,7 @@ button.service-index-item:hover .si-title { color: var(--blue); }
           <h2>Geographic Reach</h2>
           <p style="font-size:15px;color:var(--text-muted);margin-bottom:16px;line-height:1.65;">PPRP Innovations serves clients across the United States and Canada, delivering both on-site and remote consulting services.</p>
           <div class="stats-strip" style="margin-top:0;">
-            <div class="stat-cell"><div class="stat-number">12+</div><div class="stat-label">U.S. States Served</div></div>
+            <div class="stat-cell"><div class="stat-number">16+</div><div class="stat-label">U.S. States Served</div></div>
             <div class="stat-cell"><div class="stat-number">5+</div><div class="stat-label">Canadian Provinces</div></div>
           </div>
         </div>
