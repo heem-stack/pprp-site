@@ -713,11 +713,20 @@ a { color: var(--blue); }
 }
 
 /* -- Book entry -- */
+.book-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+@media (max-width: 700px) {
+  .book-grid { grid-template-columns: 1fr; }
+}
 .book-entry {
   display: grid;
   grid-template-columns: 4px 1fr;
   gap: 0;
-  margin-bottom: 24px;
+  margin-bottom: 0;
   border: 1px solid var(--border-lt);
 }
 .book-entry-bar { background: var(--navy); }
@@ -1822,34 +1831,36 @@ a { color: var(--blue); }
     <div class="section-inner">
       <h2>Practical Guidance Series</h2>
       <p class="lead">Starting a business but unsure how to begin? Our comprehensive Practical Guidance resources are specifically designed to support entrepreneurs from diverse and underrepresented communities, fostering inclusive business growth across all industries. Each volume provides actionable frameworks, data-driven strategies, and practical tools for sustainable business success.</p>
-      <div class="book-entry">
-        <div class="book-entry-bar"></div>
-        <div class="book-entry-body">
-          <h3>Practical Guidance Vol. 1</h3>
-          <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
-          <ul style="margin:12px 0 16px;padding-left:18px;">
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Business idea validation and market research</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Legal formation and structure optimization</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Financial planning and funding strategies</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Proof of concept development and testing</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Foundation building for scalable growth</li>
-          </ul>
-          <a href="https://www.amazon.com/dp/B0BBSNWYK3" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Purchase Practical Guidance Vol. 1 on Amazon</a>
+      <div class="book-grid">
+        <div class="book-entry">
+          <div class="book-entry-bar"></div>
+          <div class="book-entry-body">
+            <h3>Practical Guidance Vol. 1</h3>
+            <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
+            <ul style="margin:12px 0 16px;padding-left:18px;">
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Business idea validation and market research</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Legal formation and structure optimization</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Financial planning and funding strategies</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Proof of concept development and testing</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Foundation building for scalable growth</li>
+            </ul>
+            <a href="https://www.amazon.com/dp/B0BBSNWYK3" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Get on Amazon &rarr;</a>
+          </div>
         </div>
-      </div>
-      <div class="book-entry">
-        <div class="book-entry-bar"></div>
-        <div class="book-entry-body">
-          <h3>Practical Guidance Vol. 2</h3>
-          <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
-          <ul style="margin:12px 0 16px;padding-left:18px;">
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Market research and hypothesis validation methodologies</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Customer acquisition and retention systems</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Brand identity development and positioning</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Target audience analysis and engagement</li>
-            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Data-driven marketing strategy implementation</li>
-          </ul>
-          <a href="https://www.amazon.com/dp/B0BBSPBDZ3" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Purchase Practical Guidance Vol. 2 on Amazon</a>
+        <div class="book-entry">
+          <div class="book-entry-bar"></div>
+          <div class="book-entry-body">
+            <h3>Practical Guidance Vol. 2</h3>
+            <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
+            <ul style="margin:12px 0 16px;padding-left:18px;">
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Market research and hypothesis validation methodologies</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Customer acquisition and retention systems</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Brand identity development and positioning</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Target audience analysis and engagement</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Data-driven marketing strategy implementation</li>
+            </ul>
+            <a href="https://www.amazon.com/dp/B0BBSPBDZ3" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Get on Amazon &rarr;</a>
+          </div>
         </div>
       </div>
     </div>
