@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <!--
   THESIS: Federal contractor site built on institutional authority — structured like an agency
   information resource, credentialing and mission clarity over decoration.
@@ -15,13 +15,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PPRP Innovations — Data Driven Solutions for Evidence Based Results</title>
+<title>PPRP Innovations | Data Driven Solutions for Evidence Based Results</title>
 <meta name="description" content="PPRP Innovations is a minority-owned federal contractor (UEI: HUD6EFHKM7N7) based in Omaha, Nebraska, delivering data management, performance measurement, strategic planning, and evidence-based consulting for government agencies and nonprofits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
 <style>
-/* ── Tokens ── */
+/* -- Tokens -- */
 :root {
   --navy:        #162E51;
   --navy-mid:    #1B3A6B;
@@ -40,7 +40,7 @@
   --container:   1140px;
 }
 
-/* ── Reset ── */
+/* -- Reset -- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
@@ -52,7 +52,7 @@ body {
 }
 a { color: var(--blue); }
 
-/* ── Skip link ── */
+/* -- Skip link -- */
 .skip-link {
   position: absolute;
   top: -100px;
@@ -67,7 +67,7 @@ a { color: var(--blue); }
 }
 .skip-link:focus { top: 0; }
 
-/* ── Official banner ── */
+/* -- Official banner -- */
 .gov-banner {
   background: var(--gray-bg);
   border-bottom: 1px solid var(--border-lt);
@@ -88,7 +88,7 @@ a { color: var(--blue); }
 }
 .gov-banner-text strong { color: var(--text); }
 
-/* ── Header ── */
+/* -- Header -- */
 .site-header {
   background: var(--navy);
   border-bottom: 4px solid var(--blue);
@@ -126,13 +126,6 @@ a { color: var(--blue); }
   position: relative;
   top: -1px;
 }
-.logo-img {
-  height: 36px;
-  width: auto;
-  display: block;
-  object-fit: contain;
-}
-.footer-brand .logo-img { height: 26px; }
 .logo-divider {
   width: 1px;
   height: 32px;
@@ -147,7 +140,15 @@ a { color: var(--blue); }
   line-height: 1.4;
 }
 
-/* ── Navigation ── */
+.logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+.footer-brand .logo-img { height: 26px; }
+
+/* -- Navigation -- */
 .site-nav {
   display: flex;
   align-items: center;
@@ -209,7 +210,7 @@ a { color: var(--blue); }
     top: 109px;
     left: 0; right: 0;
     background: var(--navy);
-    border-bottom: 4px solid var(--orange);
+    border-bottom: 4px solid var(--blue);
     flex-direction: column;
     align-items: flex-start;
     padding: 8px 0 12px;
@@ -229,11 +230,11 @@ a { color: var(--blue); }
   .logo-tagline, .logo-divider { display: none; }
 }
 
-/* ── Page sections (SPA) ── */
+/* -- Page sections (SPA) -- */
 .page { display: none; }
 .page.active { display: block; }
 
-/* ── Page header band ── */
+/* -- Page header band -- */
 .page-header {
   background: var(--navy);
   padding: 44px 24px 40px;
@@ -250,7 +251,7 @@ a { color: var(--blue); }
   display: flex;
   align-items: center;
   gap: 8px;
-  border-left: 3px solid var(--navy);
+  border-left: 3px solid var(--blue);
   padding-left: 10px;
 }
 .breadcrumb a {
@@ -276,7 +277,7 @@ a { color: var(--blue); }
   line-height: 1.65;
 }
 
-/* ── Sections ── */
+/* -- Sections -- */
 .section { padding: 48px 24px; }
 .section-gray { background: var(--gray-bg); }
 .section-navy { background: var(--navy); }
@@ -306,7 +307,7 @@ a { color: var(--blue); }
   margin: 48px 0;
 }
 
-/* ── Buttons ── */
+/* -- Buttons -- */
 .btn {
   display: inline-block;
   font-family: 'Calibri', 'Candara', Arial, sans-serif;
@@ -358,7 +359,7 @@ a { color: var(--blue); }
   border-color: var(--gray-bg);
 }
 
-/* ── Hero (home page) ── */
+/* -- Hero (home page) -- */
 .hero {
   background: var(--navy);
   padding: 64px 24px 56px;
@@ -450,7 +451,7 @@ a { color: var(--blue); }
   flex-shrink: 0;
 }
 
-/* ── Service list (home) ── */
+/* -- Service list (home) -- */
 .service-index {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -488,7 +489,7 @@ a { color: var(--blue); }
   line-height: 1.6;
 }
 
-/* ── Standard card grid ── */
+/* -- Standard card grid -- */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -535,7 +536,7 @@ a { color: var(--blue); }
 }
 .card-link:hover { text-decoration: underline; }
 
-/* ── Phase list ── */
+/* -- Phase list -- */
 .phase-list { list-style: none; padding: 0; margin: 0; }
 .phase-item {
   display: flex;
@@ -566,7 +567,7 @@ a { color: var(--blue); }
 }
 .phase-content p { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
 
-/* ── Two-column layout ── */
+/* -- Two-column layout -- */
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -575,7 +576,7 @@ a { color: var(--blue); }
 }
 @media(max-width: 768px) { .two-col { grid-template-columns: 1fr; gap: 32px; } }
 
-/* ── Stats strip ── */
+/* -- Stats strip -- */
 .stats-strip {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
@@ -605,7 +606,7 @@ a { color: var(--blue); }
   line-height: 1.4;
 }
 
-/* ── FAQ ── */
+/* -- FAQ -- */
 .faq-list { list-style: none; }
 .faq-item {
   border-bottom: 1px solid var(--border-lt);
@@ -620,7 +621,7 @@ a { color: var(--blue); }
 }
 .faq-a { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
 
-/* ── Service list (detail) ── */
+/* -- Service list (detail) -- */
 .svc-list { list-style: none; padding: 0; }
 .svc-item {
   padding: 16px 0;
@@ -636,7 +637,7 @@ a { color: var(--blue); }
 }
 .svc-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
 
-/* ── Credentials table ── */
+/* -- Credentials table -- */
 .cred-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
 .cred-table th {
   background: var(--navy);
@@ -664,7 +665,7 @@ a { color: var(--blue); }
   color: var(--navy);
 }
 
-/* ── CTA band ── */
+/* -- CTA band -- */
 .cta-band {
   background: var(--navy);
   padding: 48px 24px;
@@ -692,7 +693,7 @@ a { color: var(--blue); }
   max-width: 540px;
 }
 
-/* ── Book entry ── */
+/* -- Book entry -- */
 .book-entry {
   display: grid;
   grid-template-columns: 4px 1fr;
@@ -720,7 +721,7 @@ a { color: var(--blue); }
 }
 .book-entry p { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
 
-/* ── Contact form ── */
+/* -- Contact form -- */
 .form-group { margin-bottom: 20px; }
 .form-label {
   display: block;
@@ -751,7 +752,7 @@ a { color: var(--blue); }
 }
 .form-textarea { min-height: 130px; resize: vertical; }
 
-/* ── Info block ── */
+/* -- Info block -- */
 .info-block {
   border: 1px solid var(--border-lt);
   background: var(--white);
@@ -791,13 +792,12 @@ a { color: var(--blue); }
 .info-row-value a { color: var(--blue); text-decoration: none; }
 .info-row-value a:hover { text-decoration: underline; }
 
-/* ── Geography tags ── */
+/* -- Geography tags -- */
 .geo-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 12px;
-}
+  margin-top: 12px;}
 .geo-tag {
   display: inline-block;
   font-size: 12px;
@@ -809,12 +809,12 @@ a { color: var(--blue); }
   letter-spacing: 0.03em;
 }
 
-/* ── Footer ── */
+/* -- Footer -- */
 .site-footer {
   background: var(--navy);
   color: rgba(255,255,255,0.65);
   padding: 48px 24px 32px;
-  border-top: 3px solid var(--orange);
+  border-top: 3px solid var(--blue);
 }
 .footer-inner {
   max-width: var(--container);
@@ -864,12 +864,12 @@ a { color: var(--blue); }
   color: rgba(255,255,255,0.4);
 }
 
-/* ── Utility ── */
+/* -- Utility -- */
 .mt-24 { margin-top: 24px; }
 .mt-32 { margin-top: 32px; }
 .mb-0 { margin-bottom: 0; }
 
-/* ── Screen-reader-only ── */
+/* -- Screen-reader-only -- */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -882,7 +882,7 @@ a { color: var(--blue); }
   border-width: 0;
 }
 
-/* ── Form validation states ── */
+/* -- Form validation states -- */
 .form-error {
   display: none;
   font-size: 13px;
@@ -934,13 +934,7 @@ a { color: var(--blue); }
 <header class="site-header" role="banner">
   <div class="header-inner">
     <a class="site-logo" onclick="showPage('page-home');return false;" href="#" aria-label="PPRP Innovations Home">
-      <span class="logo-text">PPRP INN</span>
-      <svg class="logo-pie" viewBox="0 0 36 36" width="24" height="24" fill="none" stroke="#BF6221" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M18 4 A14 14 0 1 0 29.12 10.5" />
-        <line x1="18" y1="18" x2="18" y2="4" />
-        <line x1="18" y1="18" x2="29.12" y2="10.5" />
-      </svg>
-      <span class="logo-text">VATIONS</span>
+      <img src="logo-wordmark.png" alt="PPRP Innovations" class="logo-img">
       <div class="logo-divider" aria-hidden="true"></div>
       <span class="logo-tagline">Data Driven Solutions<br>for Evidence Based Results</span>
     </a>
@@ -955,7 +949,6 @@ a { color: var(--blue); }
       <a onclick="showPage('page-discovery')">Discovery</a>
       <a onclick="showPage('page-newproduct')">New Product</a>
       <a onclick="showPage('page-innovation')">Innovation</a>
-      <a onclick="showPage('page-books')">Books</a>
       <a onclick="showPage('page-about')">About</a>
       <a onclick="showPage('page-contact')" class="nav-cta">Contact Us</a>
     </nav>
@@ -964,16 +957,14 @@ a { color: var(--blue); }
 
 <main id="main-content">
 
-<!-- ═══════════════════════════════════════
-     HOME
-════════════════════════════════════════ -->
+<!-- HOME -->
 <section id="page-home" class="page active" aria-label="Home">
 
   <div class="hero">
     <div class="hero-inner">
       <div class="hero-content">
         <h1>Data Driven Solutions for Evidence Based Results</h1>
-        <p>PPRP Innovations delivers rigorous consulting services — data management, performance measurement, and strategic planning — for government agencies and mission-driven organizations.</p>
+        <p>Founded in 2016, PPRP Innovations delivers government-proven, evidence-based consulting â€” data management, performance measurement, and strategic planning â€” for federal agencies, state and local government, nonprofits, and organizations across manufacturing, finance, retail, and professional services.</p>
         <div class="hero-actions">
           <a href="#" onclick="showPage('page-contact');return false;" class="btn btn-primary">Work With Us</a>
           <a href="#" onclick="showPage('page-about');return false;" class="btn btn-outline-white">About PPRP</a>
@@ -981,21 +972,13 @@ a { color: var(--blue); }
       </div>
       <div class="hero-panel">
         <h3>Federal Contractor Credentials</h3>
-        <div class="cred-grid">
-          <div class="cred-item">
-            <div class="cred-label">UEI Number</div>
-            <div class="cred-value">HUD6EFHKM7N7</div>
-          </div>
-          <div class="cred-item">
-            <div class="cred-label">CAGE Code</div>
-            <div class="cred-value">9DRJ3</div>
-          </div>
-        </div>
         <div class="cred-badges">
+          <div class="cred-badge">Established 2016</div>
           <div class="cred-badge">Registered in SAM.gov</div>
           <div class="cred-badge">Minority-Owned Business Enterprise</div>
           <div class="cred-badge">Small Business Administration</div>
           <div class="cred-badge">Headquarters: Omaha, Nebraska</div>
+          <div class="cred-badge">12+ U.S. States &amp; 5+ Canadian Provinces</div>
         </div>
       </div>
     </div>
@@ -1005,6 +988,15 @@ a { color: var(--blue); }
     <div class="section-inner">
       <h2>Consulting Services</h2>
       <p class="lead">From data infrastructure to innovation strategy, PPRP Innovations provides the full spectrum of evidence-based consulting services for federal agencies, state and local government, and nonprofit organizations.</p>
+      <div class="stats-strip">
+        <div class="stat-cell">
+          <div class="stat-number" style="font-size:24px;">Since 2016</div>
+          <div class="stat-label">Government-Proven</div>
+        </div>
+        <div class="stat-cell"><div class="stat-number">12+</div><div class="stat-label">States Served</div></div>
+        <div class="stat-cell"><div class="stat-number">5+</div><div class="stat-label">Canadian Provinces</div></div>
+        <div class="stat-cell"><div class="stat-number">6</div><div class="stat-label">Service Areas</div></div>
+      </div>
       <div class="service-index">
         <div class="service-index-item" onclick="showPage('page-data')">
           <div class="si-title"><a onclick="showPage('page-data');return false;" href="#">Data Management &amp; Analytics</a></div>
@@ -1031,6 +1023,17 @@ a { color: var(--blue); }
           <div class="si-desc">Build the organizational culture and processes needed to generate, develop, and scale innovative solutions to complex public-sector challenges.</div>
         </div>
       </div>
+
+      <h2 style="margin-top:40px;">Who We Serve</h2>
+      <p class="lead">PPRP Innovations delivers evidence-based consulting to public agencies, mission-driven nonprofits, and private-sector organizations across six client sectors.</p>
+      <div class="card-grid">
+        <div class="card"><h3>Federal Agencies</h3><p>Data management, performance measurement, and strategy consulting for civilian and defense agencies requiring government-compliant solutions.</p></div>
+        <div class="card"><h3>State &amp; Local Government</h3><p>Supporting state agencies, municipalities, and regional authorities with evidence-based consulting tailored to public-sector requirements.</p></div>
+        <div class="card"><h3>Nonprofits</h3><p>Building measurement capacity, strategic frameworks, and program evaluation capabilities for mission-driven organizations.</p></div>
+        <div class="card"><h3>Manufacturing</h3><p>Applying analytics, performance systems, and business development strategies to improve operational outcomes and competitive positioning.</p></div>
+        <div class="card"><h3>Finance &amp; Retail</h3><p>Data-driven strategy, performance measurement, and innovation consulting for financial services and retail organizations.</p></div>
+        <div class="card"><h3>Professional Services</h3><p>Strategic planning, business development, and innovation consulting for professional service firms seeking measurable growth.</p></div>
+      </div>
     </div>
   </div>
 
@@ -1039,35 +1042,23 @@ a { color: var(--blue); }
       <div class="two-col">
         <div>
           <h2>Methodology</h2>
-          <p class="lead">PPRP Innovations applies an evidence-based consulting methodology that integrates rigorous data practices with practical implementation expertise.</p>
+          <p class="lead">PPRP Innovations applies government-proven methodologies for validated business results â€” integrating rigorous data practices, program evaluation, and practical implementation expertise across every engagement.</p>
           <ul class="phase-list">
             <li class="phase-item">
               <div class="phase-num">1</div>
-              <div class="phase-content">
-                <h4>Discovery &amp; Assessment</h4>
-                <p>Deep-dive analysis of organizational context, stakeholder landscape, and target outcomes to establish an evidence foundation.</p>
-              </div>
+              <div class="phase-content"><h4>Discovery &amp; Assessment</h4><p>Deep-dive analysis of organizational context, stakeholder landscape, and target outcomes to establish an evidence foundation.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">2</div>
-              <div class="phase-content">
-                <h4>Strategy &amp; Planning</h4>
-                <p>Development of data-driven strategies and actionable roadmaps directly aligned to mission objectives and resource realities.</p>
-              </div>
+              <div class="phase-content"><h4>Strategy &amp; Planning</h4><p>Development of data-driven strategies and actionable roadmaps directly aligned to mission objectives and resource realities.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">3</div>
-              <div class="phase-content">
-                <h4>Implementation &amp; Execution</h4>
-                <p>Hands-on support through implementation with continuous progress monitoring and adaptive management.</p>
-              </div>
+              <div class="phase-content"><h4>Implementation &amp; Execution</h4><p>Hands-on support through implementation with continuous progress monitoring and adaptive management.</p></div>
             </li>
             <li class="phase-item">
               <div class="phase-num">4</div>
-              <div class="phase-content">
-                <h4>Measurement &amp; Evaluation</h4>
-                <p>Rigorous evaluation against defined metrics to demonstrate impact and inform continuous program improvement.</p>
-              </div>
+              <div class="phase-content"><h4>Measurement &amp; Evaluation</h4><p>Rigorous evaluation against defined metrics to demonstrate impact and inform continuous program improvement.</p></div>
             </li>
           </ul>
         </div>
@@ -1075,30 +1066,8 @@ a { color: var(--blue); }
           <h2>Geographic Reach</h2>
           <p style="font-size:15px;color:var(--text-muted);margin-bottom:16px;line-height:1.65;">PPRP Innovations serves clients across the United States and Canada, delivering both on-site and remote consulting services.</p>
           <div class="stats-strip" style="margin-top:0;">
-            <div class="stat-cell">
-              <div class="stat-number">12+</div>
-              <div class="stat-label">U.S. States Served</div>
-            </div>
-            <div class="stat-cell">
-              <div class="stat-number">5+</div>
-              <div class="stat-label">Canadian Provinces</div>
-            </div>
-          </div>
-          <div class="info-block" style="margin-bottom:0;">
-            <div class="info-block-title">Contractor Information</div>
-            <table class="cred-table">
-              <caption class="sr-only">Contractor Identification Numbers and Registration Status</caption>
-              <thead>
-                <tr><th scope="col">Identifier</th><th scope="col">Value</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>UEI Number</td><td class="mono">HUD6EFHKM7N7</td></tr>
-                <tr><td>CAGE Code</td><td class="mono">9DRJ3</td></tr>
-                <tr><td>Business Type</td><td>Minority-Owned Small Business</td></tr>
-                <tr><td>Registration</td><td>SAM.gov — Active</td></tr>
-                <tr><td>Headquarters</td><td>Omaha, Nebraska 68114</td></tr>
-              </tbody>
-            </table>
+            <div class="stat-cell"><div class="stat-number">12+</div><div class="stat-label">U.S. States Served</div></div>
+            <div class="stat-cell"><div class="stat-number">5+</div><div class="stat-label">Canadian Provinces</div></div>
           </div>
         </div>
       </div>
@@ -1116,10 +1085,9 @@ a { color: var(--blue); }
   </div>
 
 </section>
-
-<!-- ═══════════════════════════════════════
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      DATA MANAGEMENT & ANALYTICS
-════════════════════════════════════════ -->
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="page-data" class="page" aria-label="Data Management and Analytics">
 
   <div class="page-header">
@@ -1150,7 +1118,15 @@ a { color: var(--blue); }
             </li>
             <li class="faq-item">
               <div class="faq-q">Can PPRP help with data governance and compliance?</div>
-              <div class="faq-a">Yes. We develop data governance frameworks that address federal data standards, privacy requirements, security protocols, and reporting mandates — ensuring sustainable, compliant data practices.</div>
+              <div class="faq-a">Yes. We develop data governance frameworks that address federal data standards, privacy requirements, security protocols, and reporting mandates &mdash; ensuring sustainable, compliant data practices.</div>
+            </li>
+            <li class="faq-item">
+              <div class="faq-q">How does PPRP ensure data privacy and security compliance?</div>
+              <div class="faq-a">We design data systems and governance frameworks aligned with federal security and privacy standards including FISMA, FedRAMP, and NIST SP 800-53. All engagements incorporate security controls, access management policies, and documentation required for agency Authorizations to Operate (ATOs) and ongoing compliance monitoring &mdash; so agencies can trust that data solutions meet both program needs and security requirements.</div>
+            </li>
+            <li class="faq-item">
+              <div class="faq-q">How long does a data analytics engagement typically take?</div>
+              <div class="faq-a">Timelines vary by scope. A focused assessment or dashboard development effort typically runs 6&ndash;12 weeks. A full data strategy and infrastructure build &mdash; including governance frameworks, data quality protocols, and analytics systems &mdash; generally spans 3&ndash;9 months. PPRP structures every engagement in phases with clear milestones so agencies can see progress and adapt as requirements evolve.</div>
             </li>
           </ul>
         </div>
@@ -1196,6 +1172,34 @@ a { color: var(--blue); }
     </div>
   </div>
 
+  <div class="section">
+    <div class="section-inner">
+      <h2>Federal Data Standards We Work With</h2>
+      <p class="lead">PPRP Innovations applies authoritative federal data standards and frameworks across every engagement, ensuring compliance with government requirements and best practices.</p>
+      <div class="card-grid card-grid-3">
+        <div class="card"><h3>OMB Circular A-11</h3><p>The Office of Management and Budget's guidance for budget preparation, submission, and execution &mdash; including performance planning and reporting requirements that govern how agencies measure and communicate program results.</p></div>
+        <div class="card"><h3>FISMA</h3><p>The Federal Information Security Modernization Act requires federal agencies to develop, document, and implement agency-wide information security programs. PPRP supports data governance frameworks aligned to FISMA requirements and continuous monitoring protocols.</p></div>
+        <div class="card"><h3>NIST SP 800-53</h3><p>The National Institute of Standards and Technology's Security and Privacy Controls for Information Systems provides the security control catalog agencies use for FISMA compliance and system authorization.</p></div>
+        <div class="card"><h3>FedRAMP</h3><p>The Federal Risk and Authorization Management Program standardizes security assessment and authorization for cloud products and services. PPRP ensures data analytics and cloud-based solutions meet FedRAMP requirements before deployment.</p></div>
+        <div class="card"><h3>Section 508</h3><p>Section 508 of the Rehabilitation Act requires federal agencies to make electronic and information technology accessible to people with disabilities. All PPRP data products, dashboards, and reports are designed to meet Section 508 accessibility standards.</p></div>
+        <div class="card"><h3>Evidence Act of 2018</h3><p>The Foundations for Evidence-Based Policymaking Act requires agencies to build evidence plans, designate evaluation officers, and use data to improve programs. PPRP's analytics and evaluation work directly supports Evidence Act compliance and implementation.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-gray" style="padding-top:14px;padding-bottom:14px;">
+    <div class="section-inner">
+      <p style="font-size:13px;color:var(--text-muted);margin:0;line-height:1.9;">
+        <strong style="color:var(--navy);font-family:'Merriweather',serif;">PPRP Innovations</strong> is headquartered in <strong>Omaha, Nebraska</strong>, serving clients across 12+ U.S. states and 5+ Canadian provinces.
+        &nbsp;&bull;&nbsp; <a href="tel:7572097229" style="color:var(--blue);">(757) 209-7229</a>
+        &nbsp;&bull;&nbsp; <a href="mailto:info@pprpinnovations.com" style="color:var(--blue);">info@pprpinnovations.com</a>
+        &nbsp;&bull;&nbsp; Minority-Owned Federal Contractor
+        &nbsp;&bull;&nbsp; UEI: <span class="mono">HUD6EFHKM7N7</span>
+        &nbsp;&bull;&nbsp; CAGE: <span class="mono">9DRJ3</span>
+      </p>
+    </div>
+  </div>
+
   <div class="cta-band">
     <div class="cta-band-inner">
       <div><h2>Unlock the Power of Your Data</h2><p>Partner with PPRP Innovations to transform your organization's data into evidence-based insights.</p></div>
@@ -1205,9 +1209,9 @@ a { color: var(--blue); }
 
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      PERFORMANCE MEASUREMENT
-════════════════════════════════════════ -->
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="page-performance" class="page" aria-label="Performance Measurement and Evaluation">
 
   <div class="page-header">
@@ -1241,7 +1245,7 @@ a { color: var(--blue); }
         </li>
         <li class="phase-item">
           <div class="phase-num">5</div>
-          <div class="phase-content"><h4>Evaluation &amp; Learning</h4><p>Conduct formal program evaluations — process, outcome, and impact — and translate findings into actionable recommendations for continuous improvement.</p></div>
+          <div class="phase-content"><h4>Evaluation &amp; Learning</h4><p>Conduct formal program evaluations &mdash; process, outcome, and impact &mdash; and translate findings into actionable recommendations for continuous improvement.</p></div>
         </li>
       </ul>
     </div>
@@ -1269,7 +1273,67 @@ a { color: var(--blue); }
         <div class="card"><h3>Evaluation Design &amp; Implementation</h3><p>Design and conduct rigorous program evaluations using mixed-methods approaches to assess process, outcomes, and impact.</p></div>
         <div class="card"><h3>Performance Monitoring Systems</h3><p>Build sustainable monitoring systems that enable real-time tracking, early warning identification, and evidence-based program management.</p></div>
         <div class="card"><h3>Federal Reporting Support</h3><p>Expert support for GPRA, OMB, and agency-specific federal performance reporting requirements.</p></div>
+        <div class="card"><h3>KPI Development &amp; Performance Frameworks</h3><p>Design meaningful key performance indicator systems and performance management frameworks that drive accountability, learning, and mission achievement across all program areas.</p></div>
+        <div class="card"><h3>Grant Reporting &amp; Compliance Measurement</h3><p>Develop grant reporting systems that meet funder requirements, demonstrate impact, and position your organization for continued and expanded funding relationships.</p></div>
       </div>
+    </div>
+  </div>
+
+  <div class="section section-gray">
+    <div class="section-inner">
+      <h2>Evaluation Approaches</h2>
+      <p class="lead">PPRP Innovations conducts four types of evaluations, each designed to answer a different question about your program&rsquo;s performance and value.</p>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Process Evaluation</h3>
+          <p>Examines how a program is being implemented &mdash; whether activities are delivered as planned, to the intended population, and at the expected quality and scale. Identifies implementation gaps and informs real-time program improvement.</p>
+        </div>
+        <div class="card">
+          <h3>Outcome Evaluation</h3>
+          <p>Measures whether a program is achieving its intended targets &mdash; tracking changes in knowledge, attitudes, behaviors, or conditions among participants. Provides evidence of results for stakeholders and funders.</p>
+        </div>
+        <div class="card">
+          <h3>Impact Evaluation</h3>
+          <p>Assesses the difference a program is making &mdash; attributing observed changes to the intervention by comparing outcomes to what would have occurred without it. The gold standard for demonstrating program effectiveness.</p>
+        </div>
+        <div class="card">
+          <h3>Cost-Effectiveness Analysis</h3>
+          <p>Determines whether a program is achieving its goals efficiently relative to its costs &mdash; enabling organizations to maximize impact per dollar spent and make evidence-based resource allocation decisions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-inner">
+      <h2>Frequently Asked Questions</h2>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <div class="faq-q">What is the difference between monitoring and evaluation?</div>
+          <div class="faq-a">Monitoring is the ongoing, systematic collection of data to track program implementation and progress toward targets &mdash; it answers &ldquo;are we on track?&rdquo; Evaluation is a more intensive, periodic assessment that examines effectiveness and impact &mdash; it answers &ldquo;did we succeed and why?&rdquo; Effective performance systems integrate both: continuous monitoring for real-time management and formal evaluations for learning and accountability.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">How do you select the right performance indicators?</div>
+          <div class="faq-a">Effective indicators are SMART: Specific to the program&rsquo;s intended outcomes, Measurable with available data, Achievable within program capacity, Relevant to the program&rsquo;s theory of change, and Time-bound with a clear measurement period. PPRP works with clients to align indicators to their logic model, stakeholder reporting requirements, and existing data infrastructure &mdash; prioritizing a small set of meaningful measures over a large set of superficial ones.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">Can PPRP help with federal GPRA reporting?</div>
+          <div class="faq-a">Yes. PPRP Innovations has deep expertise in federal performance reporting under the Government Performance and Results Act (GPRA) and its modernization (GPRAMA). We help agencies design performance goals and measures that satisfy OMB requirements, build the data collection systems to support them, and produce the Annual Performance Reports and other deliverables required for congressional accountability and agency management.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section section-gray" style="padding-top:14px;padding-bottom:14px;">
+    <div class="section-inner">
+      <p style="font-size:13px;color:var(--text-muted);margin:0;line-height:1.9;">
+        <strong style="color:var(--navy);font-family:'Merriweather',serif;">PPRP Innovations</strong> is headquartered in <strong>Omaha, Nebraska</strong>, serving clients across 12+ U.S. states and 5+ Canadian provinces.
+        &nbsp;&bull;&nbsp; <a href="tel:7572097229" style="color:var(--blue);">(757) 209-7229</a>
+        &nbsp;&bull;&nbsp; <a href="mailto:info@pprpinnovations.com" style="color:var(--blue);">info@pprpinnovations.com</a>
+        &nbsp;&bull;&nbsp; Minority-Owned Federal Contractor
+        &nbsp;&bull;&nbsp; UEI: <span class="mono">HUD6EFHKM7N7</span>
+        &nbsp;&bull;&nbsp; CAGE: <span class="mono">9DRJ3</span>
+      </p>
     </div>
   </div>
 
@@ -1282,9 +1346,9 @@ a { color: var(--blue); }
 
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      STRATEGY
-════════════════════════════════════════ -->
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="page-strategy" class="page" aria-label="Strategy and Strategic Planning">
 
   <div class="page-header">
@@ -1300,7 +1364,7 @@ a { color: var(--blue); }
       <div class="two-col">
         <div>
           <h2>Why Strategic Planning Fails</h2>
-          <p style="font-size:15px;color:var(--text-muted);line-height:1.75;margin-bottom:20px;">Most organizations produce strategic plans that sit on shelves rather than driving action. Research shows that the majority of strategic plans fail not in design, but in execution. PPRP Innovations builds living strategic plans — dynamic documents connected to performance measurement systems that drive daily decision-making.</p>
+          <p style="font-size:15px;color:var(--text-muted);line-height:1.75;margin-bottom:20px;">Most organizations produce strategic plans that sit on shelves rather than driving action. Research shows that the majority of strategic plans fail not in design, but in execution. PPRP Innovations builds living strategic plans &mdash; dynamic documents connected to performance measurement systems that drive daily decision-making.</p>
           <div class="stats-strip" style="margin:0;">
             <div class="stat-cell"><div class="stat-number">67%</div><div class="stat-label">of strategies fail in execution</div></div>
             <div class="stat-cell"><div class="stat-number">85%</div><div class="stat-label">lack clear performance metrics</div></div>
@@ -1346,6 +1410,76 @@ a { color: var(--blue); }
     </div>
   </div>
 
+  <div class="section">
+    <div class="section-inner">
+      <h2>Strategic Planning Deliverables</h2>
+      <p class="lead">Every PPRP Innovations strategic planning engagement produces a complete, implementation-ready package your team can act on from day one.</p>
+      <ul class="svc-list">
+        <li class="svc-item">
+          <div class="svc-name">Mission / Vision / Values Statement</div>
+          <div class="svc-desc">A refined, consensus-built articulation of organizational purpose, aspirational direction, and the core values that guide decision-making and culture.</div>
+        </li>
+        <li class="svc-item">
+          <div class="svc-name">Environmental Scan Report (SWOT)</div>
+          <div class="svc-desc">A comprehensive analysis of internal strengths and weaknesses alongside external opportunities and threats, grounded in stakeholder input and secondary research.</div>
+        </li>
+        <li class="svc-item">
+          <div class="svc-name">Strategic Priority Framework</div>
+          <div class="svc-desc">A structured set of 3&ndash;5 strategic priority areas with supporting rationale, defining where the organization will concentrate resources and leadership attention over the plan period.</div>
+        </li>
+        <li class="svc-item">
+          <div class="svc-name">3&ndash;5 Year Goals &amp; Objectives</div>
+          <div class="svc-desc">SMART goals and measurable objectives aligned to each strategic priority, providing a clear framework for planning, accountability, and progress reporting.</div>
+        </li>
+        <li class="svc-item">
+          <div class="svc-name">Implementation Roadmap with Milestones</div>
+          <div class="svc-desc">A phased action plan assigning initiative ownership, sequencing activities, and establishing concrete milestones that convert strategic intent into operational reality.</div>
+        </li>
+        <li class="svc-item">
+          <div class="svc-name">Performance Measurement Plan</div>
+          <div class="svc-desc">A set of key performance indicators, data sources, and reporting cadence connected directly to strategic goals &mdash; ensuring the plan remains a living management tool.</div>
+        </li>
+        <li class="svc-item">
+          <div class="svc-name">Annual Review Process</div>
+          <div class="svc-desc">A documented cycle for annual plan review &mdash; including progress assessment, environmental scan refresh, and adaptive planning &mdash; so the strategy evolves as the organization and environment change.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section section-gray">
+    <div class="section-inner">
+      <h2>Frequently Asked Questions</h2>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <div class="faq-q">How long does a strategic planning engagement take?</div>
+          <div class="faq-a">Most engagements run 3&ndash;6 months, depending on organizational size, stakeholder complexity, and the depth of environmental scanning required. PPRP Innovations can accommodate accelerated timelines &mdash; typically 6&ndash;8 weeks &mdash; for organizations that need an expedited plan or are preparing for a grant cycle or board presentation. We scope each engagement individually after an initial discovery conversation.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">Who should be involved in the strategic planning process?</div>
+          <div class="faq-a">Effective strategic planning requires genuine participation from executive leadership, board members (for nonprofits and associations), senior program staff, and &mdash; critically &mdash; representative frontline staff and community or customer stakeholders. PPRP Innovations designs engagement structures that balance breadth of input with practical time constraints, using surveys, focus groups, and facilitated working sessions to gather diverse perspectives without creating engagement fatigue.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">How is the plan kept current after delivery?</div>
+          <div class="faq-a">The deliverable package includes an Annual Review Process template and a Performance Measurement Plan specifically designed to prevent the plan from becoming a shelf document. PPRP Innovations can provide ongoing advisory support &mdash; quarterly check-ins, annual refresh facilitation, or on-call strategic guidance &mdash; as an add-on to the core engagement. Many clients also integrate the strategic plan into their performance measurement systems, which we support through our Performance Measurement &amp; Evaluation practice.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section section-gray" style="padding-top:14px;padding-bottom:14px;">
+    <div class="section-inner">
+      <p style="font-size:13px;color:var(--text-muted);margin:0;line-height:1.9;">
+        <strong style="color:var(--navy);font-family:'Merriweather',serif;">PPRP Innovations</strong> is headquartered in <strong>Omaha, Nebraska</strong>, serving clients across 12+ U.S. states and 5+ Canadian provinces.
+        &nbsp;&bull;&nbsp; <a href="tel:7572097229" style="color:var(--blue);">(757) 209-7229</a>
+        &nbsp;&bull;&nbsp; <a href="mailto:info@pprpinnovations.com" style="color:var(--blue);">info@pprpinnovations.com</a>
+        &nbsp;&bull;&nbsp; Minority-Owned Federal Contractor
+        &nbsp;&bull;&nbsp; UEI: <span class="mono">HUD6EFHKM7N7</span>
+        &nbsp;&bull;&nbsp; CAGE: <span class="mono">9DRJ3</span>
+      </p>
+    </div>
+  </div>
+
   <div class="cta-band">
     <div class="cta-band-inner">
       <div><h2>Turn Strategy Into Action</h2><p>Develop a strategic plan that moves from concept to measurable outcomes.</p></div>
@@ -1355,9 +1489,9 @@ a { color: var(--blue); }
 
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      DISCOVERY
-════════════════════════════════════════ -->
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="page-discovery" class="page" aria-label="Discovery and User Research">
 
   <div class="page-header">
@@ -1382,11 +1516,12 @@ a { color: var(--blue); }
             <li>Assumption testing and hypothesis validation</li>
             <li>Market and competitive landscape analysis</li>
             <li>Opportunity identification and prioritization</li>
+            <li>Product-market fit validation</li>
           </ul>
         </div>
         <div class="card">
           <h3>UX Research &amp; Testing</h3>
-          <p>Apply rigorous user experience research methods to evaluate existing services, products, and processes — identifying friction points and opportunities for improvement that increase adoption, satisfaction, and impact.</p>
+          <p>Apply rigorous user experience research methods to evaluate existing services, products, and processes &mdash; identifying friction points and opportunities for improvement that increase adoption, satisfaction, and impact.</p>
           <ul>
             <li>User interviews and observational research</li>
             <li>Usability testing and accessibility review</li>
@@ -1410,6 +1545,61 @@ a { color: var(--blue); }
     </div>
   </div>
 
+  <div class="section">
+    <div class="section-inner">
+      <h2>Discovery Methods Toolkit</h2>
+      <p class="lead">PPRP Innovations applies a comprehensive suite of research methods to build a rigorous evidence base before every major program, product, or policy decision.</p>
+      <div class="card-grid card-grid-3">
+        <div class="card"><h3>Stakeholder Interviews</h3><p>Structured one-on-one interviews with program stakeholders, end users, and subject matter experts to surface needs, priorities, and lived experience that inform solution design.</p></div>
+        <div class="card"><h3>Survey Design &amp; Analysis</h3><p>Design, field, and analyze statistically valid surveys to quantify user needs, satisfaction, and priorities at scale across large and geographically dispersed populations.</p></div>
+        <div class="card"><h3>Journey Mapping</h3><p>Visualize end-to-end user and constituent journeys to identify friction points, service gaps, and opportunities for meaningful improvement across program touchpoints.</p></div>
+        <div class="card"><h3>Usability Testing</h3><p>Evaluate products, tools, and service interfaces with real users to identify barriers to adoption, comprehension failures, and workflow inefficiencies before full deployment.</p></div>
+        <div class="card"><h3>Focus Groups</h3><p>Facilitate structured focus group sessions to explore attitudes, perceptions, and unmet needs among defined constituent segments through guided group dialogue.</p></div>
+        <div class="card"><h3>Observational Research</h3><p>Conduct direct observation of users in their real-world contexts to capture actual behaviors, workarounds, and environmental factors that self-reported data cannot reveal.</p></div>
+        <div class="card"><h3>Competitive Analysis</h3><p>Systematically analyze comparable programs, products, and market offerings to establish benchmarks, identify best practices, and define differentiated positioning.</p></div>
+        <div class="card"><h3>Data Analytics Review</h3><p>Mine existing program and operational data to identify usage patterns, performance trends, and evidence gaps that shape research priorities and validate qualitative findings.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-gray">
+    <div class="section-inner">
+      <h2>When Discovery Matters</h2>
+      <p class="lead">Discovery is most valuable at critical decision points &mdash; before significant investments are made and while there is still time to act on what you learn.</p>
+      <ul class="phase-list">
+        <li class="phase-item">
+          <div class="phase-num">1</div>
+          <div class="phase-content"><h4>Before Launching a New Program</h4><p>Validate that your program design aligns with real constituent needs, existing service landscapes, and available evidence before committing resources to full implementation.</p></div>
+        </li>
+        <li class="phase-item">
+          <div class="phase-num">2</div>
+          <div class="phase-content"><h4>Before Major Technology Investments</h4><p>Understand how staff and users actually work before selecting or building systems &mdash; avoiding costly tools that fail adoption because they were built without user insight.</p></div>
+        </li>
+        <li class="phase-item">
+          <div class="phase-num">3</div>
+          <div class="phase-content"><h4>Before Policy Changes Affecting Constituents</h4><p>Surface how proposed policy changes will affect the people they serve, identify unintended consequences early, and build stakeholder credibility through inclusive engagement.</p></div>
+        </li>
+        <li class="phase-item">
+          <div class="phase-num">4</div>
+          <div class="phase-content"><h4>After Program Underperformance Is Identified</h4><p>Diagnose the root causes of performance gaps through structured discovery &mdash; distinguishing design failures, implementation breakdowns, and contextual factors before redesigning.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section section-gray" style="padding-top:14px;padding-bottom:14px;">
+    <div class="section-inner">
+      <p style="font-size:13px;color:var(--text-muted);margin:0;line-height:1.9;">
+        <strong style="color:var(--navy);font-family:'Merriweather',serif;">PPRP Innovations</strong> is headquartered in <strong>Omaha, Nebraska</strong>, serving clients across 12+ U.S. states and 5+ Canadian provinces.
+        &nbsp;&bull;&nbsp; <a href="tel:7572097229" style="color:var(--blue);">(757) 209-7229</a>
+        &nbsp;&bull;&nbsp; <a href="mailto:info@pprpinnovations.com" style="color:var(--blue);">info@pprpinnovations.com</a>
+        &nbsp;&bull;&nbsp; Minority-Owned Federal Contractor
+        &nbsp;&bull;&nbsp; UEI: <span class="mono">HUD6EFHKM7N7</span>
+        &nbsp;&bull;&nbsp; CAGE: <span class="mono">9DRJ3</span>
+      </p>
+    </div>
+  </div>
+
   <div class="cta-band">
     <div class="cta-band-inner">
       <div><h2>Know Your Users Before You Build</h2><p>Invest in discovery to reduce risk and ensure your solutions meet real user needs.</p></div>
@@ -1419,9 +1609,9 @@ a { color: var(--blue); }
 
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      NEW PRODUCT
-════════════════════════════════════════ -->
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="page-newproduct" class="page" aria-label="New Product and Business Development">
 
   <div class="page-header">
@@ -1435,21 +1625,35 @@ a { color: var(--blue); }
   <div class="section">
     <div class="section-inner">
       <h2>Practical Guidance Series</h2>
-      <p class="lead">PPRP Innovations has developed a series of practical field guides to support organizations building evidence-based programs and making data-driven decisions.</p>
+      <p class="lead">Starting a business but unsure how to begin? Our comprehensive Practical Guidance resources are specifically designed to support entrepreneurs from diverse and underrepresented communities, fostering inclusive business growth across all industries. Each volume provides actionable frameworks, data-driven strategies, and practical tools for sustainable business success.</p>
       <div class="book-entry">
         <div class="book-entry-bar"></div>
         <div class="book-entry-body">
-          <h3>Data-Driven Decision Making for Federal Organizations</h3>
-          <div class="book-author">Raheem Sanders, MPH — PPRP Innovations</div>
-          <p>An accessible, field-tested guide for practitioners working in government and nonprofit settings who need to build data infrastructure and transition to evidence-based program management. Covers foundational concepts, data collection design, and reporting frameworks specific to the federal operating environment.</p>
+          <h3>Practical Guidance Vol. 1</h3>
+          <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
+          <ul style="margin:12px 0 16px;padding-left:18px;">
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Business idea validation and market research</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Legal formation and structure optimization</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Financial planning and funding strategies</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Proof of concept development and testing</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Foundation building for scalable growth</li>
+          </ul>
+          <a href="#" onclick="return false;" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Purchase Practical Guidance Vol. 1</a>
         </div>
       </div>
       <div class="book-entry">
         <div class="book-entry-bar"></div>
         <div class="book-entry-body">
-          <h3>Evidence-Based Program Evaluation</h3>
-          <div class="book-author">Raheem Sanders, MPH — PPRP Innovations</div>
-          <p>A step-by-step methodology guide for designing and implementing program evaluations — from logic model development through data analysis and stakeholder reporting. Essential for program managers and evaluation practitioners in government and nonprofit settings.</p>
+          <h3>Practical Guidance Vol. 2</h3>
+          <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
+          <ul style="margin:12px 0 16px;padding-left:18px;">
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Market research and hypothesis validation methodologies</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Customer acquisition and retention systems</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Brand identity development and positioning</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Target audience analysis and engagement</li>
+            <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Data-driven marketing strategy implementation</li>
+          </ul>
+          <a href="#" onclick="return false;" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Purchase Practical Guidance Vol. 2</a>
         </div>
       </div>
     </div>
@@ -1457,25 +1661,79 @@ a { color: var(--blue); }
 
   <div class="section section-gray">
     <div class="section-inner">
+      <h2>Who Benefits</h2>
+      <p class="lead">The Practical Guidance series and PPRP Innovations' business development services are designed to serve entrepreneurs and organizations at every stage of growth.</p>
+      <div class="card-grid card-grid-3">
+        <div class="card">
+          <h3>Aspiring Entrepreneurs from Underrepresented Communities</h3>
+          <p>First-time founders from minority, women-owned, and disadvantaged business communities gain structured frameworks, practical tools, and expert guidance to launch with confidence and build sustainable enterprises.</p>
+        </div>
+        <div class="card">
+          <h3>Existing Small Businesses Seeking Growth</h3>
+          <p>Established small businesses ready to scale receive evidence-based strategies for market expansion, customer acquisition, operational systems development, and revenue diversification.</p>
+        </div>
+        <div class="card">
+          <h3>Federal Contractors Diversifying Revenue Streams</h3>
+          <p>Federal contractors seeking to expand beyond government work gain the market research, business development, and product strategy support needed to successfully enter commercial markets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-inner">
+      <h2>Frequently Asked Questions</h2>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <div class="faq-q">Who are the Practical Guidance books written for?</div>
+          <div class="faq-a">The Practical Guidance series was written for entrepreneurs from diverse and underrepresented communities building businesses across any industry. Volume 1 addresses early-stage startup fundamentals &mdash; from idea validation and legal formation to financial planning and proof-of-concept development. Volume 2 focuses on growth-stage strategies including market research, customer acquisition, brand development, and data-driven marketing. Both volumes provide immediately actionable frameworks that do not require a business school background.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">How does PPRP support minority-owned business development?</div>
+          <div class="faq-a">PPRP Innovations is itself a minority-owned federal contractor, and our commitment to inclusive entrepreneurship is both personal and programmatic. We provide business growth training, technical assistance, and startup consulting specifically designed for minority-owned, women-owned, and disadvantaged business enterprises &mdash; delivered by practitioners who understand the unique challenges and opportunities that underrepresented entrepreneurs face in both government contracting and commercial markets.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">What is the difference between new product development and business development?</div>
+          <div class="faq-a">New product development focuses on creating, validating, and launching a specific product or program &mdash; from concept and market research through proof-of-concept, iteration, and go-to-market execution. Business development is broader, encompassing the strategies, relationships, and systems an organization builds to grow its market presence, revenue base, and operational capacity over time. PPRP Innovations integrates both disciplines: we help clients develop and launch new offerings while simultaneously building the organizational capability needed to sustain long-term growth.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section section-gray">
+    <div class="section-inner">
       <div class="two-col">
         <div>
-          <h2>Product Development</h2>
+          <h2>Solutions for New Product Development</h2>
           <ul class="svc-list">
-            <li class="svc-item"><div class="svc-name">Product Strategy &amp; Roadmapping</div><div class="svc-desc">Define product vision, develop feature roadmaps, and build go-to-market strategies aligned to mission and market opportunity.</div></li>
-            <li class="svc-item"><div class="svc-name">Market Validation &amp; Feasibility Analysis</div><div class="svc-desc">Conduct rigorous market research and feasibility analysis to validate product concepts before significant investment commitments.</div></li>
-            <li class="svc-item"><div class="svc-name">Prototype Development &amp; Testing</div><div class="svc-desc">Develop minimum viable products and conduct iterative user testing to validate assumptions and refine solutions before full-scale launch.</div></li>
+            <li class="svc-item"><div class="svc-name">Product Scope, Strategy &amp; Planning</div><div class="svc-desc">Define product vision, scope requirements, develop feature roadmaps, and build go-to-market strategies aligned to mission and market opportunity.</div></li>
+            <li class="svc-item"><div class="svc-name">Proof-Of-Concept Design &amp; Development</div><div class="svc-desc">Develop proof-of-concept solutions and conduct iterative user testing to validate assumptions and refine solutions before full-scale launch.</div></li>
+            <li class="svc-item"><div class="svc-name">Innovation &amp; Market Research Consultation</div><div class="svc-desc">Conduct rigorous market research and innovation analysis to validate product concepts and identify high-impact opportunities.</div></li>
           </ul>
         </div>
         <div>
-          <h2>Business Development</h2>
+          <h2>Solutions for Business Development</h2>
           <ul class="svc-list">
-            <li class="svc-item"><div class="svc-name">Federal Contracting Strategy</div><div class="svc-desc">Comprehensive federal contracting strategies including capability statement development, teaming arrangement identification, and proposal support.</div></li>
-            <li class="svc-item"><div class="svc-name">Partnership Development</div><div class="svc-desc">Identify, cultivate, and structure strategic partnerships that expand organizational capacity, capability, and market reach.</div></li>
-            <li class="svc-item"><div class="svc-name">Revenue Diversification Strategy</div><div class="svc-desc">Analyze existing revenue streams and develop strategies to diversify funding sources and build long-term financial sustainability.</div></li>
-            <li class="svc-item"><div class="svc-name">Grant Writing &amp; Proposal Development</div><div class="svc-desc">Expert grant writing and proposal development for federal, state, and philanthropic funding opportunities.</div></li>
+            <li class="svc-item"><div class="svc-name">Business Growth Training &amp; Strategic Workshops</div><div class="svc-desc">Equip your team with the frameworks, skills, and strategic insights needed to accelerate business growth and market expansion.</div></li>
+            <li class="svc-item"><div class="svc-name">New Business Technical Assistance &amp; Startup Consulting</div><div class="svc-desc">Hands-on guidance for new ventures &mdash; from entity formation and business planning through early operations and market entry.</div></li>
+            <li class="svc-item"><div class="svc-name">Business Expansion &amp; Market Growth Support</div><div class="svc-desc">Identify, cultivate, and structure strategic partnerships and market entry strategies that expand organizational capacity and reach.</div></li>
+            <li class="svc-item"><div class="svc-name">Business Operations Systems Development</div><div class="svc-desc">Build the operational infrastructure &mdash; processes, systems, and workflows &mdash; needed to scale efficiently and sustainably.</div></li>
           </ul>
         </div>
       </div>
+    </div>
+  </div>
+
+  <div class="section section-gray" style="padding-top:14px;padding-bottom:14px;">
+    <div class="section-inner">
+      <p style="font-size:13px;color:var(--text-muted);margin:0;line-height:1.9;">
+        <strong style="color:var(--navy);font-family:'Merriweather',serif;">PPRP Innovations</strong> is headquartered in <strong>Omaha, Nebraska</strong>, serving clients across 12+ U.S. states and 5+ Canadian provinces.
+        &nbsp;&bull;&nbsp; <a href="tel:7572097229" style="color:var(--blue);">(757) 209-7229</a>
+        &nbsp;&bull;&nbsp; <a href="mailto:info@pprpinnovations.com" style="color:var(--blue);">info@pprpinnovations.com</a>
+        &nbsp;&bull;&nbsp; Minority-Owned Federal Contractor
+        &nbsp;&bull;&nbsp; UEI: <span class="mono">HUD6EFHKM7N7</span>
+        &nbsp;&bull;&nbsp; CAGE: <span class="mono">9DRJ3</span>
+      </p>
     </div>
   </div>
 
@@ -1488,9 +1746,9 @@ a { color: var(--blue); }
 
 </section>
 
-<!-- ═══════════════════════════════════════
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
      INNOVATION
-════════════════════════════════════════ -->
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 <section id="page-innovation" class="page" aria-label="Innovation Development">
 
   <div class="page-header">
@@ -1508,7 +1766,7 @@ a { color: var(--blue); }
       <ul class="phase-list">
         <li class="phase-item">
           <div class="phase-num">1</div>
-          <div class="phase-content"><h4>Innovation Culture Assessment &amp; Foundation</h4><p>Assess organizational readiness for innovation, identify cultural barriers and enablers, and build the foundational structures — governance, processes, incentives — that support systematic innovation.</p></div>
+          <div class="phase-content"><h4>Innovation Culture Assessment &amp; Foundation</h4><p>Assess organizational readiness for innovation, identify cultural barriers and enablers, and build the foundational structures &mdash; governance, processes, incentives &mdash; that support systematic innovation.</p></div>
         </li>
         <li class="phase-item">
           <div class="phase-num">2</div>
@@ -1528,9 +1786,129 @@ a { color: var(--blue); }
       <div class="card-grid card-grid-3">
         <div class="card"><h3>Innovation Strategy Development</h3><p>Develop comprehensive innovation strategies that align with organizational mission, available resources, and stakeholder expectations in public-sector contexts.</p></div>
         <div class="card"><h3>Design Thinking Facilitation</h3><p>Facilitate human-centered design thinking workshops and sprints that rapidly prototype solutions to complex organizational and community challenges.</p></div>
-        <div class="card"><h3>Innovation Culture Development</h3><p>Build the cultural conditions — leadership practices, team norms, psychological safety — that enable sustained organizational innovation.</p></div>
+        <div class="card"><h3>Innovation Culture Development</h3><p>Build the cultural conditions &mdash; leadership practices, team norms, psychological safety &mdash; that enable sustained organizational innovation.</p></div>
         <div class="card"><h3>Pilot Program Design &amp; Evaluation</h3><p>Design structured pilot programs with rigorous evaluation frameworks that generate learning and build the evidence base for scaling successful innovations.</p></div>
+        <div class="card"><h3>Technology Transfer &amp; Commercialization</h3><p>Navigate the process of moving research and innovation from concept to commercial application &mdash; connecting academic, government, and private-sector partners to create market-ready solutions.</p></div>
+        <div class="card"><h3>Intellectual Property Strategy Consulting</h3><p>Develop IP strategies that protect organizational innovations, maximize their value, and create competitive advantages in federal and commercial markets.</p></div>
       </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-inner">
+      <h2>Innovation in the Public Sector</h2>
+      <div class="two-col">
+        <div>
+          <h3 style="font-family:'Merriweather',serif;font-weight:700;font-size:18px;color:var(--navy);margin-bottom:14px;">The Unique Innovation Challenge</h3>
+          <p style="font-size:15px;color:var(--text-muted);line-height:1.75;margin-bottom:16px;">Government agencies and nonprofits face innovation challenges that have no private-sector parallel. Four structural realities shape what is possible:</p>
+          <ul style="list-style:none;padding:0;margin:0;">
+            <li style="display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--border-lt);">
+              <span style="display:block;width:6px;height:6px;background:var(--blue);flex-shrink:0;margin-top:6px;"></span>
+              <div><strong style="font-family:'Merriweather',serif;font-weight:700;font-size:14px;color:var(--navy);display:block;margin-bottom:4px;">Risk Aversion</strong><span style="font-size:14px;color:var(--text-muted);line-height:1.6;">Public accountability structures penalize failure more than they reward innovation. This creates institutional incentives to defend existing approaches rather than test new ones &mdash; even when current approaches are demonstrably underperforming.</span></div>
+            </li>
+            <li style="display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--border-lt);">
+              <span style="display:block;width:6px;height:6px;background:var(--blue);flex-shrink:0;margin-top:6px;"></span>
+              <div><strong style="font-family:'Merriweather',serif;font-weight:700;font-size:14px;color:var(--navy);display:block;margin-bottom:4px;">Procurement Constraints</strong><span style="font-size:14px;color:var(--text-muted);line-height:1.6;">Federal acquisition regulations are designed for predictable, well-defined solutions &mdash; not iterative discovery. Procuring innovative services requires careful compliance navigation that most agencies lack the expertise to execute independently.</span></div>
+            </li>
+            <li style="display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--border-lt);">
+              <span style="display:block;width:6px;height:6px;background:var(--blue);flex-shrink:0;margin-top:6px;"></span>
+              <div><strong style="font-family:'Merriweather',serif;font-weight:700;font-size:14px;color:var(--navy);display:block;margin-bottom:4px;">Stakeholder Complexity</strong><span style="font-size:14px;color:var(--text-muted);line-height:1.6;">Public-sector innovations must satisfy multiple, often competing constituencies: political leadership, frontline staff, oversight bodies, advocacy organizations, and the communities they serve. A solution that works technically can still fail politically.</span></div>
+            </li>
+            <li style="display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--border-lt);border-bottom:1px solid var(--border-lt);">
+              <span style="display:block;width:6px;height:6px;background:var(--blue);flex-shrink:0;margin-top:6px;"></span>
+              <div><strong style="font-family:'Merriweather',serif;font-weight:700;font-size:14px;color:var(--navy);display:block;margin-bottom:4px;">Budget Cycles</strong><span style="font-size:14px;color:var(--text-muted);line-height:1.6;">Annual appropriations cycles make it structurally difficult to fund multi-year innovation initiatives. Promising pilots are abandoned when funding cycles end, and agencies are rarely incentivized to invest in long-horizon capability development.</span></div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-family:'Merriweather',serif;font-weight:700;font-size:18px;color:var(--navy);margin-bottom:14px;">How PPRP Bridges the Gap</h3>
+          <p style="font-size:15px;color:var(--text-muted);line-height:1.75;margin-bottom:20px;">PPRP Innovations has developed a methodology specifically designed for the institutional constraints of government and nonprofits &mdash; not adapted from the private sector, but built from the ground up for public-sector realities.</p>
+          <div class="card" style="margin-bottom:14px;">
+            <h3>Compliance-First Innovation Design</h3>
+            <p>Every innovation initiative is scoped within existing regulatory and procurement frameworks from day one. We identify the innovation space available inside compliance boundaries &mdash; rather than designing solutions that require waivers or exceptions that rarely come.</p>
+          </div>
+          <div class="card" style="margin-bottom:14px;">
+            <h3>Staged Validation Over Big Bets</h3>
+            <p>We structure innovation work as sequential, evidence-gated stages that fit within annual budget cycles. Each stage produces a decision-quality result &mdash; advance, adapt, or stop &mdash; so agencies are never locked into a failing initiative across multiple appropriations.</p>
+          </div>
+          <div class="card" style="margin-bottom:14px;">
+            <h3>Multi-Stakeholder Engagement Built In</h3>
+            <p>Our facilitation methodology maps the full stakeholder landscape at the outset and builds structured engagement touchpoints that create shared ownership across political, operational, and community constituencies before implementation begins.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-gray">
+    <div class="section-inner">
+      <div class="two-col">
+        <div>
+          <h2>Frequently Asked Questions</h2>
+          <ul class="faq-list">
+            <li class="faq-item">
+              <div class="faq-q">What does &ldquo;innovation&rdquo; mean in a government context?</div>
+              <div class="faq-a">In government, innovation means developing and implementing new approaches &mdash; to service delivery, program design, internal processes, or policy &mdash; that produce measurably better outcomes for constituents. It does not mean disruption for its own sake. The most consequential public-sector innovations are often invisible to outsiders: a new data system that cuts processing time in half, a redesigned intake process that doubles program participation, or an evaluation framework that finally gives an agency evidence it can act on.</div>
+            </li>
+            <li class="faq-item">
+              <div class="faq-q">How does PPRP approach innovation differently from private-sector consultants?</div>
+              <div class="faq-a">Most private-sector innovation frameworks assume the freedom to fail fast, pivot quickly, and bypass institutional processes. Government cannot operate that way &mdash; and consultants who bring those assumptions into public-sector work create more problems than they solve. PPRP Innovations builds innovation processes that work within compliance frameworks, fit budget cycles, satisfy oversight requirements, and produce evidence at every stage. We adapt the best of private-sector practice to the actual constraints organizations face.</div>
+            </li>
+            <li class="faq-item">
+              <div class="faq-q">What outcomes should we expect from an innovation engagement?</div>
+              <div class="faq-a">Outcomes vary by engagement scope, but a well-structured innovation engagement typically produces: a clear innovation opportunity inventory tied to organizational priorities, a prioritized pilot portfolio with evidence-based selection criteria, a pilot design and evaluation framework for each initiative, and an implementation roadmap that fits existing budget and procurement cycles. Organizations also typically see measurable improvements in staff capacity to generate and assess ideas &mdash; a capability that persists after the engagement ends.</div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2>Engagement at a Glance</h2>
+          <p style="font-size:15px;color:var(--text-muted);line-height:1.75;margin-bottom:16px;">PPRP Innovations innovation engagements are structured to fit government budget cycles and produce decision-quality evidence at every stage.</p>
+          <div class="stats-strip" style="margin-top:0;margin-bottom:20px;">
+            <div class="stat-cell">
+              <div class="stat-number">3</div>
+              <div class="stat-label">Phase Methodology</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-number">360&deg;</div>
+              <div class="stat-label">Stakeholder Coverage</div>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-block-title">What&rsquo;s Included</div>
+            <ul class="svc-list" style="margin:0;">
+              <li class="svc-item">
+                <div class="svc-name">Innovation Readiness Assessment</div>
+                <div class="svc-desc">Evaluate organizational culture, process maturity, and leadership alignment to establish an honest baseline for innovation capacity.</div>
+              </li>
+              <li class="svc-item">
+                <div class="svc-name">Structured Ideation Facilitation</div>
+                <div class="svc-desc">Multi-stakeholder ideation sessions that surface high-quality ideas from across the organization and prioritize them against mission and feasibility criteria.</div>
+              </li>
+              <li class="svc-item">
+                <div class="svc-name">Pilot Design &amp; Evidence Framework</div>
+                <div class="svc-desc">Design pilot programs with built-in evaluation frameworks that generate clear go/no-go evidence within a single budget cycle.</div>
+              </li>
+              <li class="svc-item" style="border-bottom:none;">
+                <div class="svc-name">Implementation Roadmap</div>
+                <div class="svc-desc">A phased roadmap that sequences innovation activities to fit procurement timelines, budget cycles, and leadership decision windows.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-gray" style="padding-top:14px;padding-bottom:14px;">
+    <div class="section-inner">
+      <p style="font-size:13px;color:var(--text-muted);margin:0;line-height:1.9;">
+        <strong style="color:var(--navy);font-family:'Merriweather',serif;">PPRP Innovations</strong> is headquartered in <strong>Omaha, Nebraska</strong>, serving clients across 12+ U.S. states and 5+ Canadian provinces.
+        &nbsp;&bull;&nbsp; <a href="tel:7572097229" style="color:var(--blue);">(757) 209-7229</a>
+        &nbsp;&bull;&nbsp; <a href="mailto:info@pprpinnovations.com" style="color:var(--blue);">info@pprpinnovations.com</a>
+        &nbsp;&bull;&nbsp; Minority-Owned Federal Contractor
+        &nbsp;&bull;&nbsp; UEI: <span class="mono">HUD6EFHKM7N7</span>
+        &nbsp;&bull;&nbsp; CAGE: <span class="mono">9DRJ3</span>
+      </p>
     </div>
   </div>
 
@@ -1543,357 +1921,526 @@ a { color: var(--blue); }
 
 </section>
 
-<!-- ═══════════════════════════════════════
-     BOOKS
-════════════════════════════════════════ -->
-<section id="page-books" class="page" aria-label="Books">
-
-  <div class="page-header">
-    <div class="page-header-inner">
-      <div class="breadcrumb"><a onclick="showPage('page-home');return false;" href="#">Home</a><span>/</span>Books</div>
-      <h1>Books by Raheem Sanders, MPH</h1>
-      <p>Practical, evidence-based resources for practitioners in government, public health, and mission-driven organizations.</p>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-inner">
-      <h2>Practical Guidance Series</h2>
-      <p class="lead">Raheem Sanders, MPH, Founder &amp; CEO of PPRP Innovations, has authored a series of practical field guides designed to equip public-sector and nonprofit practitioners with the tools, frameworks, and step-by-step methodology needed to build evidence-based programs and make data-driven decisions.</p>
-
-      <div class="book-entry">
-        <div class="book-entry-bar"></div>
-        <div class="book-entry-body">
-          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--orange);margin-bottom:6px;">Volume 1</div>
-          <h3>Practical Guidance for Data-Driven Decision Making</h3>
-          <div class="book-author">Raheem Sanders, MPH &mdash; PPRP Innovations</div>
-          <p>An accessible, field-tested guide for practitioners working in government and nonprofit settings who need to build data infrastructure and transition to evidence-based program management. Covers foundational concepts in data collection design, performance indicator development, and reporting frameworks — written for practitioners, not statisticians.</p>
-          <p style="margin-top:12px;font-size:13px;color:var(--text-muted);">Topics: Data infrastructure &bull; Performance indicators &bull; Evidence-based management &bull; Federal reporting frameworks</p>
-        </div>
-      </div>
-
-      <div class="book-entry">
-        <div class="book-entry-bar"></div>
-        <div class="book-entry-body">
-          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--orange);margin-bottom:6px;">Volume 2</div>
-          <h3>Practical Guidance for Program Evaluation</h3>
-          <div class="book-author">Raheem Sanders, MPH &mdash; PPRP Innovations</div>
-          <p>Building on Volume 1, this guide provides step-by-step methodology for designing and implementing rigorous program evaluations — from logic model development and evaluation design through data collection, analysis, and stakeholder reporting. Essential reading for program managers and evaluation practitioners in public health, government, and mission-driven organizations.</p>
-          <p style="margin-top:12px;font-size:13px;color:var(--text-muted);">Topics: Logic models &bull; Evaluation design &bull; Data collection &bull; Outcome measurement &bull; Stakeholder reporting</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="cta-band">
-    <div class="cta-band-inner">
-      <div><h2>Put These Frameworks to Work</h2><p>The Practical Guidance series distills PPRP's field-tested methodology into accessible resources. Contact us to bring this expertise directly to your organization.</p></div>
-      <a href="#" onclick="showPage('page-contact');return false;" class="btn btn-primary">Contact PPRP Innovations</a>
-    </div>
-  </div>
-
-</section>
-
-<!-- ═══════════════════════════════════════
-     ABOUT
-════════════════════════════════════════ -->
-<section id="page-about" class="page" aria-label="About PPRP Innovations">
-
-  <div class="page-header">
-    <div class="page-header-inner">
-      <div class="breadcrumb"><a onclick="showPage('page-home');return false;" href="#">Home</a><span>/</span>About</div>
-      <h1>About PPRP Innovations</h1>
-      <p>A minority-owned, mission-driven consulting firm headquartered in Omaha, Nebraska, delivering data-driven solutions across the United States and Canada.</p>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-inner">
-      <div class="two-col">
-        <div>
-          <h2>Who We Are</h2>
-          <p style="font-size:16px;color:var(--text-muted);line-height:1.75;margin-bottom:18px;">PPRP Innovations is a data-driven consulting firm specializing in evidence-based solutions for government agencies, nonprofits, and mission-driven organizations. Founded by Raheem Sanders, MPH, PPRP Innovations brings together deep expertise in public health, data management, performance measurement, and strategic planning to deliver measurable impact.</p>
-          <p style="font-size:16px;color:var(--text-muted);line-height:1.75;margin-bottom:18px;">Our name reflects our core philosophy: effective programs require rigorous Planning, Performance measurement, Research, and Program management — the four pillars of everything we do.</p>
-          <p style="font-size:16px;color:var(--text-muted);line-height:1.75;margin-bottom:28px;">As a minority-owned small business, PPRP Innovations is committed to advancing equity in how data and evidence are used in public decision-making. Every community deserves programs and policies grounded in rigorous evidence.</p>
-          <a href="#" onclick="showPage('page-contact');return false;" class="btn btn-primary">Request Capability Statement</a>
-        </div>
-        <div>
-          <h2>Contractor Information</h2>
-          <table class="cred-table" style="margin-bottom:20px;">
-            <caption class="sr-only">PPRP Innovations Contractor Registration Details</caption>
-            <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
-            <tbody>
-              <tr><td>Legal Name</td><td>PPRP Innovations</td></tr>
-              <tr><td>UEI Number</td><td class="mono">HUD6EFHKM7N7</td></tr>
-              <tr><td>CAGE Code</td><td class="mono">9DRJ3</td></tr>
-              <tr><td>Business Type</td><td>Minority-Owned Small Business</td></tr>
-              <tr><td>Registration</td><td>SAM.gov — Active</td></tr>
-              <tr><td>Headquarters</td><td>Omaha, Nebraska 68114</td></tr>
-            </tbody>
-          </table>
-          <div class="info-block" style="margin-bottom:0;">
-            <div class="info-block-title">Geographic Reach</div>
-            <p style="font-size:14px;color:var(--text-muted);margin-bottom:12px;">PPRP serves clients across the United States and Canada, providing both on-site and remote consulting services.</p>
-            <p style="font-size:13px;font-weight:700;color:var(--navy);margin-bottom:6px;">United States — 12+ States</p>
-            <div class="geo-tags">
-              <span class="geo-tag">Nebraska</span><span class="geo-tag">Virginia</span>
-              <span class="geo-tag">Maryland</span><span class="geo-tag">D.C.</span>
-              <span class="geo-tag">Illinois</span><span class="geo-tag">Texas</span>
-              <span class="geo-tag">Georgia</span><span class="geo-tag">California</span>
-              <span class="geo-tag">New York</span><span class="geo-tag">Florida</span>
-              <span class="geo-tag">Ohio</span><span class="geo-tag">Pennsylvania</span>
-            </div>
-            <p style="font-size:13px;font-weight:700;color:var(--navy);margin:14px 0 6px;">Canada — 5+ Provinces</p>
-            <div class="geo-tags">
-              <span class="geo-tag">Ontario</span><span class="geo-tag">British Columbia</span>
-              <span class="geo-tag">Alberta</span><span class="geo-tag">Quebec</span>
-              <span class="geo-tag">Manitoba</span>
+      <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+           ABOUT PAGE
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+      <section id="page-about" class="page" role="main" aria-label="About PPRP Innovations">
+        <div class="page-hero">
+          <div class="container">
+            <div class="page-hero-content">
+              <div class="breadcrumb"><span>Home</span><span class="breadcrumb-sep">â€º</span><span>About</span></div>
+              <h1>About PPRP Innovations</h1>
+              <p class="hero-subtitle">A minority-owned federal contractor delivering data-driven solutions since 2016</p>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </div>
 
-  <div class="section section-gray">
-    <div class="section-inner">
-      <h2>Founder &amp; CEO</h2>
-      <div style="max-width:720px;">
-        <h3 style="font-family:'Merriweather',serif;font-size:20px;color:var(--navy);margin-bottom:4px;">Raheem Sanders, MPH</h3>
-        <p style="font-size:13px;font-weight:700;color:var(--text-muted);letter-spacing:0.05em;text-transform:uppercase;margin-bottom:18px;">Founder &amp; Chief Executive Officer</p>
-        <p style="font-size:16px;color:var(--text-muted);line-height:1.75;margin-bottom:14px;">Raheem Sanders is a public health professional and management consultant with deep expertise in data management, program evaluation, and organizational strategy. He earned his Master of Public Health (MPH) from the University of Nebraska Medical Center (UNMC), where he developed a rigorous foundation in epidemiology, biostatistics, and public health program management.</p>
-        <p style="font-size:16px;color:var(--text-muted);line-height:1.75;margin-bottom:14px;">Through PPRP Innovations, Raheem has led data-driven consulting engagements across federal, state, local, and nonprofit sectors — helping organizations build the evidence base, analytical capabilities, and strategic frameworks needed to achieve measurable mission impact.</p>
-        <p style="font-size:16px;color:var(--text-muted);line-height:1.75;">He is also the author of multiple books on data-driven decision making, program evaluation, and public sector innovation, drawing on consulting experience to provide accessible, practical guidance for practitioners.</p>
-      </div>
-    </div>
-  </div>
+        <div class="container section-pad">
 
-  <div class="cta-band">
-    <div class="cta-band-inner">
-      <div><h2>Partner With PPRP Innovations</h2><p>Contact us to learn how PPRP Innovations can support your organization's data-driven mission.</p></div>
-      <a href="#" onclick="showPage('page-contact');return false;" class="btn btn-primary">Contact Us</a>
-    </div>
-  </div>
-
-</section>
-
-<!-- ═══════════════════════════════════════
-     CONTACT
-════════════════════════════════════════ -->
-<section id="page-contact" class="page" aria-label="Contact Us">
-
-  <div class="page-header">
-    <div class="page-header-inner">
-      <div class="breadcrumb"><a onclick="showPage('page-home');return false;" href="#">Home</a><span>/</span>Contact Us</div>
-      <h1>Contact PPRP Innovations</h1>
-      <p>Ready to drive data-driven results? Reach out to our team to discuss how PPRP Innovations can support your organization's mission.</p>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-inner">
-      <div class="two-col">
-        <div>
-          <h2>Send a Message</h2>
-          <div id="form-success" role="alert" tabindex="-1">
-            <strong>Thank you for your message.</strong> A member of the PPRP Innovations team will respond within 1–2 business days. For immediate assistance, call <a href="tel:7572097229">(757) 209-7229</a>.
+          <!-- Who We Are -->
+          <div class="two-col-layout section-gap">
+            <div class="col-primary">
+              <h2>Who We Are</h2>
+              <p>PPRP Innovations LLC is a minority-owned, SAM.gov-registered small business headquartered in Omaha, Nebraska. Since 2016, we have partnered with federal agencies, state governments, tribal organizations, non-profits, and healthcare systems to deliver rigorous program evaluation, strategic planning, and data analytics services.</p>
+              <p>Our multidisciplinary team combines expertise in public health, social sciences, information technology, and organizational management. We are fluent in federal contracting requirementsâ€”including compliance with OMB Uniform Guidance, GPRA Modernization Act mandates, and evidence-based policy frameworksâ€”and we bring that fluency to every engagement.</p>
+              <p>As a minority-owned enterprise, PPRP Innovations is committed to advancing equity in research design, measurement, and program delivery. We believe that rigorous evidence should inform decisions at every level of government and community.</p>
+            </div>
+            <div class="col-secondary">
+              <div class="contractor-info-card card">
+                <h3 class="card-title">Contractor Information</h3>
+                <table class="info-table">
+                  <tbody>
+                    <tr><th scope="row">Legal Name</th><td>PPRP Innovations LLC</td></tr>
+                    <tr><th scope="row">UEI</th><td>HUD6EFHKM7N7</td></tr>
+                    <tr><th scope="row">CAGE Code</th><td>9DRJ3</td></tr>
+                    <tr><th scope="row">SAM.gov Status</th><td><span class="status-badge status-active">Active</span></td></tr>
+                    <tr><th scope="row">Business Type</th><td>Minority-Owned Small Business</td></tr>
+                    <tr><th scope="row">HQ Location</th><td>Omaha, Nebraska 68114</td></tr>
+                    <tr><th scope="row">Founded</th><td>2016</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
           </div>
-          <form id="contact-form" onsubmit="handleContactSubmit(event);" novalidate aria-describedby="form-required-note">
-            <p id="form-required-note" style="font-size:13px;color:var(--text-muted);margin-bottom:16px;">Fields marked <span style="color:var(--orange);font-weight:700;" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
-            <div class="form-group">
-              <label class="form-label" for="c-name">Full Name <span class="form-required" aria-hidden="true">*</span></label>
-              <input type="text" id="c-name" name="name" class="form-input" placeholder="Your full name" autocomplete="name" required aria-required="true" aria-describedby="c-name-err">
-              <span id="c-name-err" class="form-error" role="alert">Please enter your full name.</span>
+
+          <!-- Geographic Reach -->
+          <div class="section-gap">
+            <h2>Geographic Reach</h2>
+            <p class="section-intro">PPRP Innovations has delivered services across a broad geographic footprint, working directly with clients in 12+ U.S. states and 5+ Canadian provinces.</p>
+            <div class="geo-tags-grid">
+              <div class="geo-tag">Nebraska</div>
+              <div class="geo-tag">Iowa</div>
+              <div class="geo-tag">Kansas</div>
+              <div class="geo-tag">Missouri</div>
+              <div class="geo-tag">Minnesota</div>
+              <div class="geo-tag">Wisconsin</div>
+              <div class="geo-tag">Illinois</div>
+              <div class="geo-tag">Ohio</div>
+              <div class="geo-tag">Maryland</div>
+              <div class="geo-tag">Virginia</div>
+              <div class="geo-tag">Texas</div>
+              <div class="geo-tag">California</div>
+              <div class="geo-tag geo-tag-canada">Ontario</div>
+              <div class="geo-tag geo-tag-canada">Manitoba</div>
+              <div class="geo-tag geo-tag-canada">Saskatchewan</div>
+              <div class="geo-tag geo-tag-canada">Alberta</div>
+              <div class="geo-tag geo-tag-canada">British Columbia</div>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="c-org">Organization</label>
-              <input type="text" id="c-org" name="organization" class="form-input" placeholder="Agency or organization name" autocomplete="organization">
+          </div>
+
+          <!-- Core Philosophy -->
+          <div class="section-gap">
+            <h2>Our Core Philosophy</h2>
+            <p class="section-intro">The name PPRP reflects the four pillars that guide every engagement.</p>
+            <div class="philosophy-grid">
+              <div class="philosophy-card card">
+                <div class="philosophy-letter">P</div>
+                <h3>Planning</h3>
+                <p>Strategic, evidence-informed planning that connects organizational goals to measurable outcomes. We help clients define success before the work begins.</p>
+              </div>
+              <div class="philosophy-card card">
+                <div class="philosophy-letter">P</div>
+                <h3>Performance Measurement</h3>
+                <p>Rigorous indicator development, data collection frameworks, and reporting systems aligned with federal accountability requirements and stakeholder needs.</p>
+              </div>
+              <div class="philosophy-card card">
+                <div class="philosophy-letter">R</div>
+                <h3>Research</h3>
+                <p>Applied social science and public health research methodologiesâ€”both quantitative and qualitativeâ€”deployed to generate actionable insight, not just data.</p>
+              </div>
+              <div class="philosophy-card card">
+                <div class="philosophy-letter">P</div>
+                <h3>Program Management</h3>
+                <p>End-to-end program management expertise ensuring that evaluation findings translate into sustainable, operationally sound improvements.</p>
+              </div>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="c-email">Email Address <span class="form-required" aria-hidden="true">*</span></label>
-              <input type="email" id="c-email" name="email" class="form-input" placeholder="your@agency.gov" autocomplete="email" required aria-required="true" aria-describedby="c-email-err">
-              <span id="c-email-err" class="form-error" role="alert">Please enter a valid email address.</span>
+          </div>
+
+          <!-- Why PPRP -->
+          <div class="section-gap">
+            <h2>Why PPRP Innovations</h2>
+            <div class="three-col-cards">
+              <div class="card feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="4" width="10" height="10" rx="1" fill="currentColor" opacity="0.8"/><rect x="18" y="4" width="10" height="10" rx="1" fill="currentColor" opacity="0.5"/><rect x="4" y="18" width="10" height="10" rx="1" fill="currentColor" opacity="0.5"/><rect x="18" y="18" width="10" height="10" rx="1" fill="currentColor" opacity="0.8"/></svg>
+                </div>
+                <h3>Government-Proven Methodologies</h3>
+                <p>Our frameworks are built on federal standardsâ€”OMB Uniform Guidance, GPRA, CDC evaluation frameworksâ€”so your program meets oversight requirements without retrofitting.</p>
+              </div>
+              <div class="card feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16 8 L16 16 L22 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <h3>Cross-Industry Expertise</h3>
+                <p>Decades of combined experience across public health, housing, workforce development, education, and tribal programs gives us pattern recognition that narrows scope and reduces risk.</p>
+              </div>
+              <div class="card feature-card">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 4 L28 10 L28 22 L16 28 L4 22 L4 10 Z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16 4 L16 28 M4 10 L28 22 M28 10 L4 22" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.5"/></svg>
+                </div>
+                <h3>Minority-Owned Commitment</h3>
+                <p>As a certified minority-owned small business, PPRP Innovations helps agencies meet socioeconomic contracting goals while delivering the technical rigor of a large consulting firm.</p>
+              </div>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="c-phone">Phone Number</label>
-              <input type="tel" id="c-phone" name="phone" class="form-input" placeholder="(xxx) xxx-xxxx" autocomplete="tel">
+          </div>
+
+          <!-- Founder & CEO -->
+          <div class="section-gap">
+            <div class="founder-section card">
+              <div class="founder-layout">
+                <div class="founder-info">
+                  <h2>Founder &amp; Chief Executive Officer</h2>
+                  <h3 class="founder-name">PPRP Innovations Founder</h3>
+                  <p>Our founder is a public health professional and entrepreneur with graduate training from the University of Nebraska Medical Center (UNMC). With more than a decade of experience spanning federal health agencies, state public health departments, tribal health programs, and community-based organizations, he founded PPRP Innovations to close the gap between rigorous evaluation science and practical program improvement.</p>
+                  <p>They specialize in mixed-methods evaluation design, logic model development, federal reporting compliance, and translating complex data findings into decision-ready recommendations for non-technical stakeholders. He is the author of the Practical Guidance Series on program evaluation, published under the PPRP Innovations imprint.</p>
+                  <div class="founder-credentials">
+                    <span class="credential-tag">MPH â€” University of Nebraska Medical Center</span>
+                    <span class="credential-tag">Federal Contractor Specialist</span>
+                    <span class="credential-tag">Program Evaluation Expert</span>
+                    <span class="credential-tag">Published Author</span>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="c-subject">Area of Interest <span class="form-required" aria-hidden="true">*</span></label>
-              <select id="c-subject" name="service" class="form-select" required aria-required="true" aria-describedby="c-subject-err">
-                <option value="">Select a service area...</option>
-                <option value="Data Management &amp; Analytics">Data Management &amp; Analytics</option>
-                <option value="Performance Measurement &amp; Evaluation">Performance Measurement &amp; Evaluation</option>
-                <option value="Strategy &amp; Strategic Planning">Strategy &amp; Strategic Planning</option>
-                <option value="Discovery &amp; User Research">Discovery &amp; User Research</option>
-                <option value="New Product &amp; Business Development">New Product &amp; Business Development</option>
-                <option value="Innovation Development">Innovation Development</option>
-                <option value="General Inquiry">General Inquiry</option>
-              </select>
-              <span id="c-subject-err" class="form-error" role="alert">Please select an area of interest.</span>
+          </div>
+
+        </div><!-- /container -->
+
+        <!-- CTA Band -->
+        <div class="cta-band">
+          <div class="container">
+            <div class="cta-band-inner">
+              <div class="cta-band-text">
+                <h2>Partner With PPRP Innovations</h2>
+                <p>Bring rigorous evaluation and strategic planning expertise to your next program.</p>
+              </div>
+              <div class="cta-band-actions">
+                <button class="btn btn-primary btn-lg" onclick="showPage('page-contact')" aria-label="Contact PPRP Innovations">Contact Us</button>
+                <button class="btn btn-secondary btn-lg" onclick="showPage('page-data')" aria-label="Explore our services">View Services</button>
+              </div>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="c-message">Message <span class="form-required" aria-hidden="true">*</span></label>
-              <textarea id="c-message" name="message" class="form-textarea" placeholder="Describe your project, challenge, or question..." required aria-required="true" aria-describedby="c-message-err"></textarea>
-              <span id="c-message-err" class="form-error" role="alert">Please describe your project or question.</span>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%;">Submit Message</button>
-          </form>
+          </div>
         </div>
-        <div>
-          <h2>Contact Information</h2>
-          <div class="info-block">
-            <div class="info-block-title">Office</div>
-            <div class="info-row">
-              <div class="info-row-label">Headquarters</div>
-              <div class="info-row-value">PPRP Innovations<br>Omaha, Nebraska 68114<br>United States</div>
+
+      </section>
+
+      <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+           CONTACT PAGE
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+      <section id="page-contact" class="page" role="main" aria-label="Contact PPRP Innovations">
+        <div class="page-hero">
+          <div class="container">
+            <div class="page-hero-content">
+              <div class="breadcrumb"><span>Home</span><span class="breadcrumb-sep">â€º</span><span>Contact</span></div>
+              <h1>Contact PPRP Innovations</h1>
+              <p class="hero-subtitle">Start a conversation about your program evaluation or strategic planning needs</p>
             </div>
-            <div class="info-row">
-              <div class="info-row-label">Phone</div>
-              <div class="info-row-value"><a href="tel:7572097229">(757) 209-7229</a></div>
-            </div>
-            <div class="info-row">
-              <div class="info-row-label">Email</div>
-              <div class="info-row-value"><a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a></div>
-            </div>
-            <div class="info-row">
-              <div class="info-row-label">Web</div>
-              <div class="info-row-value">www.pprpinnovations.com</div>
-            </div>
-          </div>
-          <div class="info-block" style="margin-bottom:0;">
-            <div class="info-block-title">Federal Contracting</div>
-            <table class="cred-table" style="margin:0;">
-              <caption class="sr-only">Federal Contracting Registration Numbers</caption>
-              <thead><tr><th scope="col">Identifier</th><th scope="col">Value</th></tr></thead>
-              <tbody>
-                <tr><td>UEI Number</td><td class="mono">HUD6EFHKM7N7</td></tr>
-                <tr><td>CAGE Code</td><td class="mono">9DRJ3</td></tr>
-                <tr><td>Business Type</td><td>Minority-Owned SB</td></tr>
-                <tr><td>SAM.gov</td><td>Active Registration</td></tr>
-              </tbody>
-            </table>
           </div>
         </div>
+
+        <div class="container section-pad">
+
+          <div class="two-col-layout section-gap">
+            <!-- Contact Form -->
+            <div class="col-primary">
+              <h2>Send a Message</h2>
+              <p>Use this form to reach our team. We respond to all inquiries within two business days.</p>
+
+              <form id="contact-form" class="contact-form" onsubmit="handleContactSubmit(event)" novalidate>
+
+                <div class="form-row two-col-form">
+                  <div class="form-group">
+                    <label class="form-label" for="contact-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+                    <input type="text" id="contact-name" name="name" class="form-input" required
+                      autocomplete="name" aria-required="true" placeholder="Your full name">
+                    <span class="field-error" id="error-name" role="alert" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="contact-org">Organization</label>
+                    <input type="text" id="contact-org" name="organization" class="form-input"
+                      autocomplete="organization" placeholder="Agency or organization name">
+                  </div>
+                </div>
+
+                <div class="form-row two-col-form">
+                  <div class="form-group">
+                    <label class="form-label" for="contact-email">Email Address <span class="required" aria-hidden="true">*</span></label>
+                    <input type="email" id="contact-email" name="email" class="form-input" required
+                      autocomplete="email" aria-required="true" placeholder="your@email.gov">
+                    <span class="field-error" id="error-email" role="alert" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="contact-phone">Phone Number</label>
+                    <input type="tel" id="contact-phone" name="phone" class="form-input"
+                      autocomplete="tel" placeholder="(xxx) xxx-xxxx">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contact-interest">Area of Interest <span class="required" aria-hidden="true">*</span></label>
+                  <select id="contact-interest" name="interest" class="form-input form-select" required aria-required="true">
+                    <option value="">â€” Select one â€”</option>
+                    <option value="data-analytics">Data Management &amp; Analytics</option>
+                    <option value="performance">Performance Measurement &amp; Evaluation</option>
+                    <option value="strategy">Strategy &amp; Strategic Planning</option>
+                    <option value="discovery">Discovery &amp; User Research</option>
+                    <option value="new-product">New Product &amp; Business Development</option>
+                    <option value="innovation">Innovation Development</option>
+                    <option value="capability-statement">Capability Statement Request</option>
+                    <option value="general">General Inquiry</option>
+                  </select>
+                  <span class="field-error" id="error-interest" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contact-message">Message <span class="required" aria-hidden="true">*</span></label>
+                  <textarea id="contact-message" name="message" class="form-input form-textarea" required
+                    aria-required="true" rows="6"
+                    placeholder="Briefly describe your project, timeline, and any specific questions you have for our team."></textarea>
+                  <span class="field-error" id="error-message" role="alert" aria-live="polite"></span>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                </div>
+
+                <div id="contact-success" class="form-success" role="alert" aria-live="polite" hidden>
+                  <strong>Thank you for reaching out!</strong> Your message has been received. A member of our team will respond within two business days.
+                </div>
+
+              </form>
+            </div>
+
+            <!-- Contact Info Sidebar -->
+            <div class="col-secondary">
+              <div class="contact-info-card card">
+                <h3 class="card-title">Contact Information</h3>
+                <address class="contact-address">
+                  <div class="contact-row">
+                    <div class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 2C7.24 2 5 4.24 5 7c0 4.25 5 11 5 11s5-6.75 5-11c0-2.76-2.24-5-5-5zm0 6.5A1.5 1.5 0 1 1 10 5a1.5 1.5 0 0 1 0 3z" fill="currentColor"/></svg>
+                    </div>
+                    <div>
+                      <strong>Office</strong><br>
+                      Omaha, Nebraska 68114
+                    </div>
+                  </div>
+                  <div class="contact-row">
+                    <div class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 8.8c.8 1.7 2.1 3 3.8 3.8l1.3-1.3c.2-.2.4-.2.6-.1 1 .3 2.1.5 3.2.5.3 0 .5.2.5.5v3c0 .3-.2.5-.5.5C7.6 15.7 4.3 12.4 4.3 8.5c0-.3.2-.5.5-.5h3c.3 0 .5.2.5.5 0 1.1.2 2.2.5 3.2.1.2 0 .4-.2.6L6.6 8.8z" fill="currentColor"/></svg>
+                    </div>
+                    <div>
+                      <strong>Phone</strong><br>
+                      <a href="tel:+17572097229">(757) 209-7229</a>
+                    </div>
+                  </div>
+                  <div class="contact-row">
+                    <div class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M2 7l8 5 8-5" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <div>
+                      <strong>Email</strong><br>
+                      <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a>
+                    </div>
+                  </div>
+                  <div class="contact-row">
+                    <div class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M10 2c0 0-4 3.6-4 8s4 8 4 8M10 2c0 0 4 3.6 4 8s-4 8-4 8M2 10h16" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <div>
+                      <strong>Web</strong><br>
+                      <a href="#" onclick="showPage('page-home');return false;">pprpinnovations.com</a>
+                    </div>
+                  </div>
+                </address>
+                <div class="business-hours">
+                  <h4>Business Hours</h4>
+                  <p>Monday â€“ Friday<br>8:00 AM â€“ 5:00 PM CT</p>
+                </div>
+              </div>
+
+              <div class="federal-reg-card card">
+                <h3 class="card-title">Federal Contractor Registration</h3>
+                <dl class="reg-list">
+                  <div class="reg-row">
+                    <dt>UEI</dt><dd>HUD6EFHKM7N7</dd>
+                  </div>
+                  <div class="reg-row">
+                    <dt>CAGE Code</dt><dd>9DRJ3</dd>
+                  </div>
+                  <div class="reg-row">
+                    <dt>SAM.gov</dt><dd><span class="status-badge status-active">Active</span></dd>
+                  </div>
+                  <div class="reg-row">
+                    <dt>Business Type</dt><dd>Minority-Owned SB</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div><!-- /two-col-layout -->
+
+          <!-- What to Expect -->
+          <div class="section-gap">
+            <h2>What to Expect</h2>
+            <p class="section-intro">Our engagement process is straightforward and designed to respect your time.</p>
+            <div class="process-steps">
+              <div class="process-step">
+                <div class="step-number" aria-hidden="true">1</div>
+                <div class="step-content">
+                  <h3>Initial Consultation</h3>
+                  <p>Within two business days of your inquiry, a member of our team will reach out to schedule a brief discovery call. This 30-minute conversation helps us understand your program's scope, existing data infrastructure, and evaluation objectives.</p>
+                </div>
+              </div>
+              <div class="process-step">
+                <div class="step-number" aria-hidden="true">2</div>
+                <div class="step-content">
+                  <h3>Needs Assessment</h3>
+                  <p>We conduct a structured needs assessmentâ€”reviewing relevant documents, interviewing key stakeholders, and mapping your current state against best practices. This phase produces a clear picture of priorities and gaps.</p>
+                </div>
+              </div>
+              <div class="process-step">
+                <div class="step-number" aria-hidden="true">3</div>
+                <div class="step-content">
+                  <h3>Proposal &amp; Engagement</h3>
+                  <p>Based on the needs assessment, we develop a tailored scope of work with clear deliverables, timelines, and pricing. For federal procurements, we coordinate with your contracting office to ensure compliance with acquisition regulations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact FAQ -->
+          <div class="section-gap">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+
+              <details class="faq-item">
+                <summary class="faq-question">How quickly can PPRP Innovations respond to a Request for Proposal?</summary>
+                <div class="faq-answer">
+                  <p>For federal procurements with standard notice periods (typically 30 days or more), we can respond to most RFPs. For shorter turnarounds or sole-source justifications, contact us as early as possible so we can assess capacity and coordinate our response team.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary class="faq-question">Does PPRP Innovations work with clients outside the United States?</summary>
+                <div class="faq-answer">
+                  <p>Yes. We have delivered program evaluation and strategic planning services for tribal governments, provincial agencies, and Indigenous health organizations across five Canadian provinces. International engagements are handled on a case-by-case basis; contact us to discuss your specific needs.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary class="faq-question">What information should I include in my initial inquiry?</summary>
+                <div class="faq-answer">
+                  <p>The more context you can provide, the better. Useful details include: the program or agency name, the type of service you're seeking (evaluation, strategic planning, data analytics, etc.), your anticipated timeline, any existing evaluation frameworks or logic models, and the acquisition vehicle you plan to use (GSA Schedule, open market, existing IDIQ, etc.). If you have a Statement of Work or draft RFP, feel free to attach it to your message.</p>
+                </div>
+              </details>
+
+            </div>
+          </div>
+
+        </div><!-- /container -->
+
+        <!-- CTA Band -->
+        <div class="cta-band">
+          <div class="container">
+            <div class="cta-band-inner">
+              <div class="cta-band-text">
+                <h2>Request a Capability Statement</h2>
+                <p>Download our current capability statement to share with your contracting office.</p>
+              </div>
+              <div class="cta-band-actions">
+                <button class="btn btn-primary btn-lg" onclick="showPage('page-contact')" aria-label="Request a Capability Statement">Request Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+         FOOTER
+    â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner container">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <a class="site-logo" href="#" onclick="showPage('page-home');return false;" aria-label="PPRP Innovations â€“ go to home page">
+              <img src="logo-wordmark.png" alt="PPRP Innovations" width="160" height="40" loading="lazy">
+            </a>
+          </div>
+          <p class="footer-tagline">Data Driven Solutions for Evidence Based Results</p>
+          <p class="footer-desc">A minority-owned federal contractor specializing in program evaluation, strategic planning, and data analytics.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><button class="footer-link" onclick="showPage('page-data')">Data Management &amp; Analytics</button></li>
+            <li><button class="footer-link" onclick="showPage('page-performance')">Performance Measurement</button></li>
+            <li><button class="footer-link" onclick="showPage('page-strategy')">Strategy &amp; Planning</button></li>
+            <li><button class="footer-link" onclick="showPage('page-discovery')">Discovery &amp; User Research</button></li>
+            <li><button class="footer-link" onclick="showPage('page-newproduct')">New Product Development</button></li>
+            <li><button class="footer-link" onclick="showPage('page-innovation')">Innovation Development</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Organization</h4>
+          <ul>
+            <li><button class="footer-link" onclick="showPage('page-about')">About PPRP Innovations</button></li>
+            <li><button class="footer-link" onclick="showPage('page-contact')">Contact Us</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            <p>Omaha, Nebraska 68114</p>
+            <p><a href="tel:+17572097229">(757) 209-7229</a></p>
+            <p><a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a></p>
+          </address>
+        </div>
       </div>
-    </div>
-  </div>
-
-</section>
-
-</main>
-
-<!-- Footer -->
-<footer class="site-footer" role="contentinfo">
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <a class="site-logo" onclick="showPage('page-home');return false;" href="#" aria-label="PPRP Innovations Home">
-          <span class="logo-text">PPRP INN</span>
-          <svg class="logo-pie" viewBox="0 0 36 36" width="20" height="20" fill="none" stroke="#BF6221" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M18 4 A14 14 0 1 0 29.12 10.5" /><line x1="18" y1="18" x2="18" y2="4" /><line x1="18" y1="18" x2="29.12" y2="10.5" />
-          </svg>
-          <span class="logo-text">VATIONS</span>
-        </a>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>&copy; 2026 PPRP Innovations LLC. All rights reserved.</span>
+          <span>UEI: HUD6EFHKM7N7 &bull; CAGE: 9DRJ3</span>
+        </div>
       </div>
-      <p>Data Driven Solutions for Evidence Based Results. Serving government agencies and mission-driven organizations across the United States and Canada.</p>
-      <p style="margin-top:10px;font-size:12px;">UEI: HUD6EFHKM7N7 &bull; CAGE: 9DRJ3 &bull; SAM.gov Registered</p>
-    </div>
-    <div class="footer-col">
-      <h4>Services</h4>
-      <ul>
-        <li><a onclick="showPage('page-data')">Data &amp; Analytics</a></li>
-        <li><a onclick="showPage('page-performance')">Performance</a></li>
-        <li><a onclick="showPage('page-strategy')">Strategy</a></li>
-        <li><a onclick="showPage('page-discovery')">Discovery</a></li>
-        <li><a onclick="showPage('page-newproduct')">New Product</a></li>
-        <li><a onclick="showPage('page-innovation')">Innovation</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Organization</h4>
-      <ul>
-        <li><a onclick="showPage('page-about')">About PPRP</a></li>
-        <li><a onclick="showPage('page-books')">Books</a></li>
-        <li><a onclick="showPage('page-contact')">Contact Us</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Contact</h4>
-      <address>
-        Omaha, Nebraska 68114<br>
-        United States<br><br>
-        <a href="tel:7572097229">(757) 209-7229</a><br>
-        <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a>
-      </address>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; 2026 PPRP Innovations. All rights reserved. Minority-Owned Small Business. Omaha, Nebraska.</span>
-    <span>UEI: HUD6EFHKM7N7 &bull; CAGE: 9DRJ3</span>
-  </div>
-</footer>
+    </footer>
 
-<script>
-function showPage(id) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-  var t = document.getElementById(id);
-  if (t) t.classList.add('active');
-  document.querySelectorAll('.site-nav a').forEach(function(a) {
-    a.classList.remove('active');
-    a.removeAttribute('aria-current');
-    var oc = a.getAttribute('onclick') || '';
-    if (oc.indexOf(id) !== -1 && !a.classList.contains('nav-cta')) {
-      a.classList.add('active');
-      a.setAttribute('aria-current', 'page');
+  </div><!-- /#app -->
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(function(p) {
+        p.classList.remove('page-active');
+        p.setAttribute('aria-hidden', 'true');
+      });
+      var target = document.getElementById(id);
+      if (target) {
+        target.classList.add('page-active');
+        target.setAttribute('aria-hidden', 'false');
+      }
+      document.querySelectorAll('.nav-link').forEach(function(a) {
+        var active = (a.dataset.page === id);
+        a.classList.toggle('nav-link-active', active);
+        a.setAttribute('aria-current', active ? 'page' : 'false');
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      document.querySelector('.nav-menu').classList.remove('nav-open');
+      document.querySelector('.nav-toggle').setAttribute('aria-expanded', 'false');
+      var heading = target && target.querySelector('h1');
+      if (heading) { heading.focus(); }
     }
-  });
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-  var nav = document.getElementById('site-nav');
-  if (nav) nav.classList.remove('open');
-  // Move focus to the new page's h1 for screen reader users
-  if (t) {
-    var h1 = t.querySelector('h1');
-    if (h1) { h1.setAttribute('tabindex', '-1'); h1.focus(); }
-  }
-}
-function toggleNav() {
-  var nav = document.getElementById('site-nav');
-  var btn = document.querySelector('.nav-toggle');
-  if (!nav) return;
-  var open = nav.classList.toggle('open');
-  if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-}
-function handleContactSubmit(e) {
-  e.preventDefault();
-  var valid = true;
-  var checks = [
-    { id: 'c-name',    errId: 'c-name-err',    test: function(v){ return v.trim() !== ''; },                                       msg: 'Please enter your full name.' },
-    { id: 'c-email',   errId: 'c-email-err',   test: function(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); },           msg: 'Please enter a valid email address.' },
-    { id: 'c-subject', errId: 'c-subject-err', test: function(v){ return v !== ''; },                                              msg: 'Please select an area of interest.' },
-    { id: 'c-message', errId: 'c-message-err', test: function(v){ return v.trim().length >= 10; },                                 msg: 'Please describe your project or question (at least 10 characters).' }
-  ];
-  var firstErr = null;
-  checks.forEach(function(c) {
-    var el  = document.getElementById(c.id);
-    var err = document.getElementById(c.errId);
-    if (!el) return;
-    if (!c.test(el.value)) {
-      valid = false;
-      el.setAttribute('aria-invalid', 'true');
-      if (err) { err.style.display = 'block'; }
-      if (!firstErr) firstErr = el;
-    } else {
-      el.removeAttribute('aria-invalid');
-      if (err) { err.style.display = 'none'; }
+
+    function toggleNav() {
+      var menu = document.querySelector('.nav-menu');
+      var btn = document.querySelector('.nav-toggle');
+      var isOpen = menu.classList.toggle('nav-open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     }
-  });
-  if (!valid) { if (firstErr) firstErr.focus(); return; }
-  var form    = document.getElementById('contact-form');
-  var success = document.getElementById('form-success');
-  if (form)    form.style.display    = 'none';
-  if (success) { success.style.display = 'block'; success.focus(); }
-}
-</script>
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      var form = document.getElementById('contact-form');
+      var valid = true;
+
+      var fields = [
+        { id: 'contact-name', errorId: 'error-name', msg: 'Please enter your full name.' },
+        { id: 'contact-email', errorId: 'error-email', msg: 'Please enter a valid email address.' },
+        { id: 'contact-interest', errorId: 'error-interest', msg: 'Please select an area of interest.' },
+        { id: 'contact-message', errorId: 'error-message', msg: 'Please enter a message.' }
+      ];
+
+      var firstError = null;
+      fields.forEach(function(f) {
+        var input = document.getElementById(f.id);
+        var errorEl = document.getElementById(f.errorId);
+        var isEmpty = !input.value.trim();
+        var isInvalidEmail = (f.id === 'contact-email') && !isEmpty && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value);
+        if (isEmpty || isInvalidEmail) {
+          errorEl.textContent = f.msg;
+          input.classList.add('field-invalid');
+          input.setAttribute('aria-invalid', 'true');
+          valid = false;
+          if (!firstError) firstError = input;
+        } else {
+          errorEl.textContent = '';
+          input.classList.remove('field-invalid');
+          input.setAttribute('aria-invalid', 'false');
+        }
+      });
+
+      if (!valid) {
+        if (firstError) firstError.focus();
+        return;
+      }
+
+      form.hidden = true;
+      document.getElementById('contact-success').hidden = false;
+    }
+
+    // Initialize first page
+    showPage('page-home');
+  </script>
 </body>
 </html>
