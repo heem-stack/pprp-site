@@ -1,0 +1,243 @@
+﻿<!-- =====================================================================
+     NEW JSON-LD SCHEMAS TO ADD TO index.html
+     Insert all three blocks immediately before </head> (line 1827)
+     ===================================================================== -->
+
+<!-- Schema 1: LocalBusiness
+     WHY: The existing ProfessionalService schema lacks telephone, geo coordinates,
+     opening hours, and priceRange — all critical for Google Business Profile signals
+     and local pack rankings. LocalBusiness (extends ProfessionalService) adds these.
+     PLACE: Before </head>
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "ProfessionalService"],
+  "@id": "https://pprpinnovations.com/#localbusiness",
+  "name": "PPRP Innovations",
+  "alternateName": "PPRP Innovations LLC",
+  "description": "Minority-owned 8(a)-certified federal consulting firm specializing in data analytics, performance measurement, strategic planning, and innovation development. Headquartered in Omaha, Nebraska.",
+  "url": "https://pprpinnovations.com",
+  "telephone": "+1-402-000-0000",
+  "email": "info@pprpinnovations.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Omaha Metro Area",
+    "addressLocality": "Omaha",
+    "addressRegion": "NE",
+    "postalCode": "68102",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 41.2524,
+    "longitude": -95.9980
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "currenciesAccepted": "USD",
+  "paymentAccepted": "Invoice, Government Purchase Order, ACH",
+  "priceRange": "$$",
+  "image": "https://pprpinnovations.com/logo-wordmark.png",
+  "logo": "https://pprpinnovations.com/logo-wordmark.png",
+  "foundingDate": "2016",
+  "identifier": [
+    {"@type": "PropertyValue", "name": "UEI", "value": "HUD6EFHKM7N7"},
+    {"@type": "PropertyValue", "name": "CAGE Code", "value": "9DRJ3"},
+    {"@type": "PropertyValue", "name": "SAM.gov", "value": "Active Registration"}
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "SBA 8(a) Business Development Program Certification"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Minority-Owned Business Enterprise (MBE)"
+    }
+  ],
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "sameAs": [
+    "https://pprpinnovations.com",
+    "https://www.amazon.com/dp/B0BBSNWYK3",
+    "https://www.amazon.com/dp/B0BBSPBDZ3"
+  ]
+}
+</script>
+
+<!-- Schema 2: WebSite with SearchAction (Sitelinks Search Box)
+     WHY: The existing WebSite schema is missing potentialAction / SearchAction.
+     Adding SearchAction tells Google to show a search box in the SERP sitelinks,
+     increasing click-through rate and signals authority.
+     NOTE: This replaces/upgrades the existing WebSite schema (line 1797-1807).
+     Remove the old WebSite block and use this one instead.
+     PLACE: Before </head>
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://pprpinnovations.com/#website",
+  "url": "https://pprpinnovations.com/",
+  "name": "PPRP Innovations",
+  "alternateName": "PPRP Innovations | Federal Consulting & Data Analytics",
+  "description": "Minority-owned 8(a)-certified federal consulting firm specializing in data analytics, performance measurement, and strategic planning for government agencies.",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://pprpinnovations.com/#organization",
+    "name": "PPRP Innovations",
+    "url": "https://pprpinnovations.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://pprpinnovations.com/logo-wordmark.png",
+      "width": 160,
+      "height": 40
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://pprpinnovations.com/?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  },
+  "inLanguage": "en-US"
+}
+</script>
+
+<!-- Schema 3: GovernmentService
+     WHY: Completely absent from the existing schemas. GovernmentService explicitly
+     signals to search engines that PPRP provides services TO government clients.
+     This is the most important schema type for federal contracting SEO — it maps
+     directly to how AI search engines categorize government contractors.
+     PLACE: Before </head>
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GovernmentService",
+  "@id": "https://pprpinnovations.com/#governmentservice",
+  "name": "Federal Consulting and Data Analytics Services",
+  "description": "PPRP Innovations provides federal management consulting, data analytics, performance measurement, strategic planning, and innovation development services to U.S. federal agencies, state and local governments, and federally-funded nonprofits.",
+  "url": "https://pprpinnovations.com",
+  "provider": {
+    "@type": "Organization",
+    "@id": "https://pprpinnovations.com/#organization",
+    "name": "PPRP Innovations",
+    "url": "https://pprpinnovations.com",
+    "identifier": {"@type": "PropertyValue", "name": "UEI", "value": "HUD6EFHKM7N7"}
+  },
+  "serviceType": [
+    "Federal Management Consulting",
+    "Data Analytics and Business Intelligence",
+    "Program Performance Measurement and Evaluation",
+    "Strategic Planning for Federal Contractors",
+    "Discovery and User Research",
+    "New Product and Business Development",
+    "Innovation Development"
+  ],
+  "termsOfService": "https://pprpinnovations.com/#page-contact",
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://pprpinnovations.com/#page-contact",
+    "servicePhone": "+1-402-000-0000",
+    "availableLanguage": "English",
+    "serviceLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Omaha",
+        "addressRegion": "NE",
+        "addressCountry": "US"
+      }
+    }
+  },
+  "audience": {
+    "@type": "Audience",
+    "audienceType": [
+      "Federal Government Agencies",
+      "State and Local Governments",
+      "Nonprofits",
+      "Healthcare Organizations",
+      "Education Institutions",
+      "Federal Contractors"
+    ]
+  },
+  "areaServed": [
+    {"@type": "Country", "name": "United States"},
+    {"@type": "City", "name": "Washington", "containedInPlace": {"@type": "State", "name": "District of Columbia"}},
+    {"@type": "City", "name": "Omaha", "containedInPlace": {"@type": "State", "name": "Nebraska"}},
+    {"@type": "City", "name": "Chicago", "containedInPlace": {"@type": "State", "name": "Illinois"}},
+    {"@type": "City", "name": "Houston", "containedInPlace": {"@type": "State", "name": "Texas"}},
+    {"@type": "City", "name": "Atlanta", "containedInPlace": {"@type": "State", "name": "Georgia"}},
+    {"@type": "City", "name": "Denver", "containedInPlace": {"@type": "State", "name": "Colorado"}},
+    {"@type": "City", "name": "Baltimore", "containedInPlace": {"@type": "State", "name": "Maryland"}},
+    {"@type": "City", "name": "Richmond", "containedInPlace": {"@type": "State", "name": "Virginia"}},
+    {"@type": "City", "name": "Columbus", "containedInPlace": {"@type": "State", "name": "Ohio"}}
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "PPRP Innovations Federal Consulting Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Data Management and Analytics",
+          "url": "https://pprpinnovations.com/#page-data"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Performance Measurement and Evaluation",
+          "url": "https://pprpinnovations.com/#page-performance"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Strategy and Strategic Planning",
+          "url": "https://pprpinnovations.com/#page-strategy"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Discovery and User Research",
+          "url": "https://pprpinnovations.com/#page-discovery"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "New Product and Business Development",
+          "url": "https://pprpinnovations.com/#page-newproduct"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Innovation Development",
+          "url": "https://pprpinnovations.com/#page-innovation"
+        }
+      }
+    ]
+  }
+}
+</script>

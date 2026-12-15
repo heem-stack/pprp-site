@@ -117,6 +117,17 @@ a { color: var(--blue); }
 }
 .gov-banner-text strong { color: var(--text); }
 
+/* -- Trust bar -- */
+.trust-bar {
+  background: var(--blue);
+  color: white;
+  text-align: center;
+  padding: 8px 16px;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+}
+.trust-bar span { margin: 0 6px; }
+
 /* -- Header -- */
 .site-header {
   background: var(--navy);
@@ -163,8 +174,8 @@ a { color: var(--blue); }
   margin: 0 14px;
 }
 .logo-tagline {
-  font-size: 11px;
-  color: rgba(255,255,255,0.65);
+  font-size: 12px;
+  color: rgba(255,255,255,0.80);
   letter-spacing: 0.05em;
   text-transform: uppercase;
   line-height: 1.4;
@@ -211,7 +222,8 @@ a { color: var(--blue); }
   margin-left: 8px;
   background: var(--orange);
   color: var(--white) !important;
-  padding: 8px 16px !important;
+  padding: 10px 20px !important;
+  min-height: 44px !important;
   border-bottom: none !important;
   font-weight: 700 !important;
   transition: background 0.1s !important;
@@ -261,8 +273,8 @@ a { color: var(--blue); }
 }
 
 /* -- Page sections (SPA) -- */
-.page { display: none; }
-.page.active { display: block; }
+.page { display: none; opacity: 0; transition: opacity 0.2s ease; }
+.page.active { display: block; opacity: 1; }
 
 /* -- Page header band -- */
 .page-header {
@@ -925,6 +937,9 @@ button.service-index-item:hover .si-title { color: var(--blue); }
 .mt-24 { margin-top: 24px; }
 .mt-32 { margin-top: 32px; }
 .mb-0 { margin-bottom: 0; }
+
+/* -- Shadow system -- */
+.service-card, .credential-card, .stats-box { box-shadow: var(--shadow-soft); }
 
 /* -- Screen-reader-only -- */
 .sr-only {
@@ -2121,6 +2136,9 @@ button.service-index-item:hover .si-title { color: var(--blue); }
     </nav>
   </div>
 </header>
+<div class="trust-bar">
+  <span>9+ Years</span><span>|</span><span>16+ States</span><span>|</span><span>6 Services</span><span>|</span><span>8(a) Certified</span><span>|</span><span>MBE</span>
+</div>
 
 <main id="main-content">
 
@@ -2240,6 +2258,56 @@ button.service-index-item:hover .si-title { color: var(--blue); }
           </div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- AEO FAQ Section: Answer Engine Optimization for AI Search -->
+  <div class="section" style="background:var(--gray-bg);">
+    <div class="section-inner">
+      <h2>Frequently Asked Questions About PPRP Innovations</h2>
+      <p style="font-size:15px;color:var(--text-muted);margin-bottom:24px;">Direct answers to common questions about PPRP Innovations, our federal credentials, service areas, and procurement process.</p>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <div class="faq-q">What is PPRP Innovations?</div>
+          <div class="faq-a">PPRP Innovations is a minority-owned, SBA 8(a)-certified federal consulting firm founded in 2016 and headquartered in Omaha, Nebraska. We provide data analytics, performance measurement and evaluation, strategic planning, discovery and user research, new product development, and innovation development services to federal agencies, state and local governments, nonprofits, healthcare organizations, and education institutions across 16+ U.S. states.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">Is PPRP Innovations SBA 8(a) certified?</div>
+          <div class="faq-a">Yes. PPRP Innovations is certified through the SBA 8(a) Business Development Program and is also certified as a Minority-Owned Business Enterprise (MBE). Federal contracting officers can award sole-source or competed 8(a) contracts directly to PPRP Innovations without a full competitive process up to applicable thresholds.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">What states does PPRP Innovations serve?</div>
+          <div class="faq-a">PPRP Innovations serves clients across 16+ U.S. states: Nebraska, Iowa, Illinois, Kansas, Missouri, Colorado, Texas, Ohio, Virginia, Maryland, the District of Columbia, Georgia, Oklahoma, Louisiana, North Carolina, and South Carolina. We also provide remote consulting services to organizations nationwide and in select Canadian provinces.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">What NAICS codes does PPRP Innovations use?</div>
+          <div class="faq-a">PPRP Innovations is registered in SAM.gov with NAICS codes 541611 (Administrative Management Consulting), 541618 (Other Management Consulting), 541720 (Social Science Research and Development), and 519190 (All Other Information Services) — covering management consulting, data analytics, program evaluation, and research services.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">How do federal agencies award contracts to PPRP Innovations?</div>
+          <div class="faq-a">Contracting officers can award to PPRP through: (1) SBA 8(a) sole-source awards — direct award without competition; (2) competed 8(a) set-asides; (3) open-market RFP responses; or (4) task orders under existing IDIQs. PPRP is active in SAM.gov with UEI HUD6EFHKM7N7.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">What contract vehicles does PPRP Innovations support?</div>
+          <div class="faq-a">PPRP supports IDIQ task orders, BPAs, 8(a) sole-source awards, open-market RFP competitions, and direct awards. PPRP is registered and active in SAM.gov, making it eligible for all standard federal procurement vehicles.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">What is PPRP Innovations' UEI number?</div>
+          <div class="faq-a">PPRP Innovations' Unique Entity Identifier (UEI) is HUD6EFHKM7N7. CAGE Code: 9DRJ3. The firm is actively registered in SAM.gov and eligible for federal contracting under the SBA 8(a) program and as a Minority-Owned Small Business.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">What AI and data analytics services does PPRP offer federal agencies?</div>
+          <div class="faq-a">PPRP provides AI-enabled federal data analytics including machine learning predictive analytics, automated Python/R data pipelines, natural language processing for federal document analysis, AI-assisted program evaluation, and real-time Tableau/Power BI dashboards. All implementations follow FISMA, FedRAMP, and NIST SP 800-53 security standards.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">Can PPRP Innovations respond to federal RFPs?</div>
+          <div class="faq-a">Yes. PPRP actively responds to federal RFPs, RFQs, and Sources Sought notices. For standard notice periods (30+ days), PPRP prepares comprehensive technical and price proposals. For shorter turnarounds or sole-source justifications, early engagement is recommended — contact us as early as possible.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">Who are PPRP Innovations' typical federal clients?</div>
+          <div class="faq-a">PPRP serves federal civilian and defense program offices, state agencies administering federal grants, federally-funded nonprofits, community health organizations, and educational institutions. We have experience supporting HHS, HUD, and similar agency program areas requiring data analytics, evaluation, or strategic planning.</div>
+        </li>
+      </ul>
     </div>
   </div>
 
@@ -3663,11 +3731,14 @@ button.service-index-item:hover .si-title { color: var(--blue); }
     function showPage(id) {
       document.querySelectorAll('.page').forEach(function(p) {
         p.classList.remove('active');
+        p.style.display = '';
         p.setAttribute('aria-hidden', 'true');
         p.setAttribute('inert', '');
       });
       var target = document.getElementById(id);
       if (target) {
+        target.style.display = 'block';
+        void target.offsetHeight; // force reflow so opacity transition fires
         target.classList.add('active');
         target.setAttribute('aria-hidden', 'false');
         target.removeAttribute('inert');
