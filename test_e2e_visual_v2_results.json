@@ -1,0 +1,259 @@
+{
+  "total": 48,
+  "passed": 48,
+  "failed": 0,
+  "pct": 100.0,
+  "results": [
+    {
+      "name": "T01 Title contains 'PPRP'",
+      "status": "PASS",
+      "detail": "title='PPRP Innovations | Data Driven Solutions for Evidence Based Results'"
+    },
+    {
+      "name": "T02 H1 visible on home",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T03 Nav element visible",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 Data: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-data"
+    },
+    {
+      "name": "T04 Data: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 Performance: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-performance"
+    },
+    {
+      "name": "T04 Performance: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 Strategy: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-strategy"
+    },
+    {
+      "name": "T04 Strategy: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 Discovery: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-discovery"
+    },
+    {
+      "name": "T04 Discovery: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 New Product: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-newproduct"
+    },
+    {
+      "name": "T04 New Product: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 Innovation: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-innovation"
+    },
+    {
+      "name": "T04 Innovation: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 About: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-about"
+    },
+    {
+      "name": "T04 About: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T04 Contact: target gets 'active'",
+      "status": "PASS",
+      "detail": "id=page-contact"
+    },
+    {
+      "name": "T04 Contact: home loses 'active'",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T05a Nav link count is 9",
+      "status": "PASS",
+      "detail": "found 9"
+    },
+    {
+      "name": "T05c No JS TypeError/ReferenceError on nav click",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T06a Form still visible after empty submit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T06b Success NOT shown after empty submit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T07a Success message visible after valid submit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T07b Form hidden after valid submit",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T15 Hero section visible on home",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T16a Service cards \u2265 1 visible",
+      "status": "PASS",
+      "detail": "found 6"
+    },
+    {
+      "name": "T16b Service cards \u2265 6 visible",
+      "status": "PASS",
+      "detail": "found 6"
+    },
+    {
+      "name": "T10a Footer has at least 1 link/button",
+      "status": "PASS",
+      "detail": "found 11"
+    },
+    {
+      "name": "T10c Footer link iteration no exceptions",
+      "status": "PASS",
+      "detail": "0 errors"
+    },
+    {
+      "name": "T08a Hamburger button visible at 375px",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T08b Nav collapsed by default at 375px",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T08c Nav opens after hamburger click",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T08d aria-expanded='true' after hamburger click",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T09a City page h1 contains 'Washington'",
+      "status": "PASS",
+      "detail": "h1='Data Analytics & Performance Management Near Me in Washingto'"
+    },
+    {
+      "name": "T09b City page title not empty",
+      "status": "PASS",
+      "detail": "title='Data Analytics & Performance Management in Washington, DC | PPRP Innovations'"
+    },
+    {
+      "name": "T09c City page no horizontal overflow",
+      "status": "PASS",
+      "detail": "html=0px, body=0px"
+    },
+    {
+      "name": "T11-13 No horizontal overflow at 1440px",
+      "status": "PASS",
+      "detail": "html=0px body=0px"
+    },
+    {
+      "name": "T11-13 No horizontal overflow at 1200px",
+      "status": "PASS",
+      "detail": "html=0px body=0px"
+    },
+    {
+      "name": "T11-13 No horizontal overflow at 768px",
+      "status": "PASS",
+      "detail": "html=0px body=0px"
+    },
+    {
+      "name": "T14a No horizontal overflow at 375px",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "T14b H1 font-size \u2265 16px at 375px",
+      "status": "PASS",
+      "detail": "fontSize=35.2px"
+    },
+    {
+      "name": "T17 Chromium: title contains 'PPRP'",
+      "status": "PASS",
+      "detail": "title='PPRP Innovations | Data Driven Solutions for Evidence Based Results'"
+    },
+    {
+      "name": "T17 Chromium: page-data navigation works",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "T17 Firefox: not installed (skipped)",
+      "status": "SKIP",
+      "detail": "browser not installed"
+    },
+    {
+      "name": "T17 WebKit: not installed (skipped)",
+      "status": "SKIP",
+      "detail": "browser not installed"
+    },
+    {
+      "name": "T18 iPhone SE (375px): page loads",
+      "status": "PASS",
+      "detail": "title='PPRP Innovations | Data Driven Solutions for Evidence Based Results'"
+    },
+    {
+      "name": "T18 iPhone SE (375px): no overflow",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "T18 iPad (768px): page loads",
+      "status": "PASS",
+      "detail": "title='PPRP Innovations | Data Driven Solutions for Evidence Based Results'"
+    },
+    {
+      "name": "T18 iPad (768px): no overflow",
+      "status": "PASS",
+      "detail": "overflow=0px"
+    }
+  ],
+  "js_errors": []
+}
