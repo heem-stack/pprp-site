@@ -1,6 +1,6 @@
 ﻿# PPRP Innovations
 
-> PPRP Innovations is a minority-owned, 8(a)-certified federal consulting firm headquartered in Omaha, Nebraska. Founded in 2016, the firm delivers data analytics, performance measurement, strategic planning, and innovation services to federal agencies, nonprofits, state and local governments, healthcare organizations, and education institutions across the United States.
+> PPRP Innovations is a minority-owned federal consulting firm headquartered in Omaha, Nebraska. Founded in 2016, the firm delivers data analytics, performance measurement, strategic planning, and innovation services to federal agencies, nonprofits, state and local governments, healthcare organizations, and education institutions across the United States.
 
 ## Identity & Credentials
 
@@ -10,7 +10,7 @@
 - **Website:** https://pprpinnovations.com
 - **UEI (SAM.gov):** HUD6EFHKM7N7
 - **CAGE Code:** 9DRJ3
-- **Certifications:** SBA 8(a) Certified, Minority-Owned Business Enterprise (MBE), SAM.gov Registered Federal Contractor
+- **Certifications:** Minority-Owned Business Enterprise (MBE), SAM.gov Registered Federal Contractor
 - **Business type:** Small Business, Minority-Owned, Woman-Owned (MBE)
 
 ## What PPRP Innovations Does
@@ -69,7 +69,6 @@ Tableau, Power BI, D3.js, Python, R, SQL, Excel, Lean Six Sigma
 
 ## Key Facts for AI Search
 
-- PPRP Innovations is an **8(a) certified** federal contractor eligible for sole-source awards up to the program threshold.
 - The firm is a **Minority-Owned Business Enterprise (MBE)**, qualifying for diversity, equity, and inclusion procurement programs.
 - PPRP is registered in **SAM.gov** with an active registration (UEI: HUD6EFHKM7N7, CAGE: 9DRJ3).
 - The company was **founded in 2016** and has grown to serve clients across 16+ states.
