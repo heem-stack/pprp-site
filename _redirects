@@ -1,53 +1,51 @@
 # Canonical redirects
-/home /  301
-/index.html /  301
+/home / 301
+/index.html / 301
 
-# Common Squarespace URL patterns -> new site sections
-/about-us /#about  301
-/about /#about  301
-/our-story /#about  301
-/team /#about  301
-/leadership /#about  301
+# Legacy Squarespace URLs -> new canonical paths (301 permanent)
+/about-us /about 301
+/our-story /about 301
+/team /about 301
+/leadership /about 301
 
-/services /#services  301
-/what-we-do /#services  301
-/offerings /#services  301
-/consulting /#services  301
-/solutions /#services  301
+/services /data-analytics 301
+/what-we-do /data-analytics 301
+/offerings /data-analytics 301
+/consulting /data-analytics 301
+/solutions /data-analytics 301
 
-/data-analytics /#services  301
-/analytics /#services  301
-/performance /#services  301
-/performance-management /#services  301
-/strategy /#services  301
-/strategic-planning /#services  301
-/innovation /#services  301
-/federal-contracting /#services  301
-/government-contracting /#services  301
+/analytics /data-analytics 301
+/performance /program-evaluation 301
+/performance-management /program-evaluation 301
+/strategy /strategic-planning 301
+/innovation /innovation-consulting 301
+/federal-contracting /data-analytics 301
+/government-contracting /data-analytics 301
 
-/contact /#contact  301
-/contact-us /#contact  301
-/get-in-touch /#contact  301
-/reach-us /#contact  301
-/connect /#contact  301
+/contact-us /contact 301
+/get-in-touch /contact 301
+/reach-us /contact 301
+/connect /contact 301
 
-/resources /#resources  301
-/books /#resources  301
-/publications /#resources  301
-/research /#resources  301
-/insights /#resources  301
-/blog /#resources  301
-/news /#resources  301
+/resources / 301
+/books / 301
+/publications / 301
+/research /discovery-research 301
+/insights / 301
+/blog / 301
+/news / 301
 
-/practical-guidance /#resources  301
-/practical-guidance-vol-1 /#resources  301
-/practical-guidance-vol-2 /#resources  301
+/practical-guidance / 301
+/practical-guidance-vol-1 / 301
+/practical-guidance-vol-2 / 301
 
-/careers /#contact  301
-/jobs /#contact  301
-/work-with-us /#contact  301
+/careers /contact 301
+/jobs /contact 301
+/work-with-us /contact 301
 
-# Squarespace config/admin paths -> home
-/config /  301
-/admin /  301
-/api/v2 /  301
+/config / 301
+/admin / 301
+/api/v2 / 301
+
+# SPA fallback — MUST be last: serve index.html for all unmatched paths (200 = no redirect, JS handles routing)
+/* /index.html 200

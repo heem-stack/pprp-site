@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <!-- Home -->
   <url>
@@ -10,44 +9,44 @@
     <priority>1.0</priority>
   </url>
 
-  <!-- Services -->
+  <!-- Service Pages -->
   <url>
-    <loc>https://pprpinnovations.com/#page-data</loc>
+    <loc>https://pprpinnovations.com/data-analytics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://pprpinnovations.com/#page-performance</loc>
+    <loc>https://pprpinnovations.com/program-evaluation</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://pprpinnovations.com/#page-strategy</loc>
+    <loc>https://pprpinnovations.com/strategic-planning</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://pprpinnovations.com/#page-discovery</loc>
+    <loc>https://pprpinnovations.com/discovery-research</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://pprpinnovations.com/#page-newproduct</loc>
+    <loc>https://pprpinnovations.com/new-product-development</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://pprpinnovations.com/#page-innovation</loc>
+    <loc>https://pprpinnovations.com/innovation-consulting</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -55,14 +54,14 @@
 
   <!-- About & Contact -->
   <url>
-    <loc>https://pprpinnovations.com/#page-about</loc>
+    <loc>https://pprpinnovations.com/about</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://pprpinnovations.com/#page-contact</loc>
+    <loc>https://pprpinnovations.com/contact</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
