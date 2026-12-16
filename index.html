@@ -43,9 +43,36 @@
 <meta name="geo.position" content="41.2524;-95.9980">
 <meta name="ICBM" content="41.2524, -95.9980">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/merriweather-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/merriweather-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('/fonts/merriweather-900.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/merriweather-400-italic.woff2') format('woff2');
+}
+</style>
 <style>
 /* -- Tokens -- */
 :root {
@@ -5181,6 +5208,7 @@ SBIR STTR consultant Omaha Nebraska. SBIR STTR consultant Lincoln Nebraska. SBIR
           <ul>
             <li><button class="footer-link" onclick="showPage('page-about')">About PPRP Innovations</button></li>
             <li><button class="footer-link" onclick="showPage('page-contact')">Contact Us</button></li>
+            <li><button class="footer-link" onclick="showPage('page-privacy')">Privacy Policy</button></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -5199,6 +5227,42 @@ SBIR STTR consultant Omaha Nebraska. SBIR STTR consultant Lincoln Nebraska. SBIR
         </div>
       </div>
     </footer>
+
+    <!-- Privacy Policy Page -->
+    <div id="page-privacy" class="page" aria-hidden="true" inert>
+      <section class="hero hero-interior" aria-labelledby="privacy-heading">
+        <div class="container">
+          <div class="hero-content">
+            <h1 id="privacy-heading" tabindex="-1">Privacy Policy</h1>
+            <p class="hero-sub">PPRP Innovations, LLC &mdash; Effective Date: January 1, 2025</p>
+          </div>
+        </div>
+      </section>
+      <section class="section-alt">
+        <div class="container" style="max-width:860px">
+          <h2>1. Information We Collect</h2>
+          <p>We collect information you voluntarily provide when contacting us through this website, including your name, organization, email address, phone number, and message content. We do not use tracking cookies, advertising pixels, or analytics services that collect personal data.</p>
+          <h2>2. How We Use Your Information</h2>
+          <p>Information submitted through our contact form is used solely to respond to your inquiry and to provide the consulting services you have requested. We do not sell, rent, or share your personal information with third parties except as required to fulfill your request or as required by law.</p>
+          <h2>3. Federal Contractor Obligations</h2>
+          <p>As a federal contractor (SAM UEI: HUD6EFHKM7N7 | CAGE: 9DRJ3), PPRP Innovations complies with applicable federal privacy requirements including the Privacy Act of 1974, OMB Circular A-130, and FAR Subpart 24.1 as applicable to our operations.</p>
+          <h2>4. Data Security</h2>
+          <p>This website is served over HTTPS with HSTS enforced. We implement Content Security Policy, X-Frame-Options, and other HTTP security headers to protect your data in transit. Contact form submissions are transmitted directly via your email client to <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a>.</p>
+          <h2>5. Cookies and Tracking</h2>
+          <p>This website does not use cookies, web beacons, or any third-party tracking technologies. No personal data is collected passively through your visit to this site.</p>
+          <h2>6. External Links</h2>
+          <p>This website does not load external scripts, analytics, or advertising services. Any links to external sites are provided for reference only and are governed by those sites&rsquo; own privacy policies.</p>
+          <h2>7. Your Rights</h2>
+          <p>You may request access to, correction of, or deletion of any personal information you have submitted to us by contacting us at <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a>. We will respond within 30 days.</p>
+          <h2>8. Vulnerability Disclosure</h2>
+          <p>To report a security vulnerability, see our <a href="/security.txt">security.txt</a> or contact <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a>. We follow responsible disclosure practices and respond within 72 hours.</p>
+          <h2>9. Changes to This Policy</h2>
+          <p>We may update this Privacy Policy periodically. The effective date at the top of this page indicates when it was last revised. Continued use of this website after any changes constitutes your acceptance of the updated policy.</p>
+          <h2>10. Contact</h2>
+          <p>PPRP Innovations, LLC<br>Omaha, Nebraska 68114<br>Email: <a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a><br>Phone: <a href="tel:+17572097229">(757) 209-7229</a></p>
+        </div>
+      </section>
+    </div>
 
   </div><!-- /#app -->
 
@@ -5266,6 +5330,13 @@ SBIR STTR consultant Omaha Nebraska. SBIR STTR consultant Lincoln Nebraska. SBIR
         description: 'Contact PPRP Innovations for federal consulting, data analytics & program evaluation. HQ in Omaha, NE. 16 US states + Canada. Request a free consultation today.',
         og_title: 'Contact PPRP Innovations | Federal Consulting',
         og_desc: 'Get in touch with PPRP Innovations for federal consulting, data analytics, program evaluation & strategic planning. Serving 16 US states + Canada. Based in Omaha, NE.'
+      },
+      'page-privacy': {
+        slug: '/privacy-policy',
+        title: 'Privacy Policy | PPRP Innovations, LLC',
+        description: 'Privacy Policy for PPRP Innovations, LLC — federal contractor based in Omaha, NE. Covers data collection, use, security, and your rights.',
+        og_title: 'Privacy Policy | PPRP Innovations',
+        og_desc: 'Privacy Policy for PPRP Innovations, LLC — a minority-owned federal consulting firm. We do not use tracking cookies or third-party analytics.'
       }
     };
 
@@ -5364,6 +5435,16 @@ SBIR STTR consultant Omaha Nebraska. SBIR STTR consultant Lincoln Nebraska. SBIR
         return;
       }
 
+      var name = document.getElementById('contact-name').value;
+      var org = document.getElementById('contact-org').value || '';
+      var email = document.getElementById('contact-email').value;
+      var phone = document.getElementById('contact-phone').value || '';
+      var interest = document.getElementById('contact-interest').value;
+      var message = document.getElementById('contact-message').value;
+      var body = 'Name: ' + name + (org ? '\nOrganization: ' + org : '') + '\nEmail: ' + email + (phone ? '\nPhone: ' + phone : '') + '\nArea of Interest: ' + interest + '\n\nMessage:\n' + message;
+      var mailtoUrl = 'mailto:info@pprpinnovations.com?subject=' + encodeURIComponent('Contact Form - ' + interest) + '&body=' + encodeURIComponent(body);
+      window.location.href = mailtoUrl;
+
       form.hidden = true;
       var successEl = document.getElementById('contact-success');
       successEl.removeAttribute('hidden');
@@ -5381,7 +5462,8 @@ SBIR STTR consultant Omaha Nebraska. SBIR STTR consultant Lincoln Nebraska. SBIR
         '/new-product-development': 'page-newproduct',
         '/innovation-consulting': 'page-innovation',
         '/about': 'page-about',
-        '/contact': 'page-contact'
+        '/contact': 'page-contact',
+        '/privacy-policy': 'page-privacy'
       };
       var initialPage = slugToPage[path] || 'page-home';
       showPage(initialPage, false);

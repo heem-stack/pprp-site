@@ -1,0 +1,9 @@
+Contact: mailto:info@pprpinnovations.com
+Expires: 2028-01-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://pprpinnovations.com/.well-known/security.txt
+
+# PPRP Innovations, LLC — Security Disclosure Policy
+# SAM UEI: HUD6EFHKM7N7 | CAGE: 9DRJ3
+# We appreciate responsible disclosure of security vulnerabilities.
+# Please allow up to 72 hours for an initial response.
