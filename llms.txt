@@ -1,5 +1,5 @@
 # PPRP Innovations
-> Minority-owned consulting firm in Omaha, Nebraska, founded in 2016. Data analytics, program evaluation and strategic planning for government agencies, nonprofits and businesses.
+> Minority-owned software development, data science, applied research and consulting firm in Omaha, Nebraska, founded in 2016. Data analytics, program evaluation and strategic planning for government agencies, nonprofits and businesses.
 
 SAM.gov UEI: HUD6EFHKM7N7. CAGE: 9DRJ3. Phone: (757) 209-7229. Email: info@pprpinnovations.com
 
@@ -11,6 +11,15 @@ SAM.gov UEI: HUD6EFHKM7N7. CAGE: 9DRJ3. Phone: (757) 209-7229. Email: info@pprpi
 - [New Product & Business Development](https://pprpinnovations.com/new-product-development): New product consulting: market research, proof of concept, launch planning and business development, plus the Practical Guidance series for founders.
 - [Innovation Development](https://pprpinnovations.com/innovation-consulting): Innovation development consulting: idea generation, rapid prototyping, proof-of-concept testing and building a culture that supports new ideas.
 - [Data Strategy Consulting in Omaha](https://pprpinnovations.com/data-strategy-consulting-omaha)
+- [Software Development](https://pprpinnovations.com/software-development): Custom software, web applications, databases and system integration.
+- [Data Science](https://pprpinnovations.com/data-science): Statistical analysis, predictive modeling and decision intelligence.
+- [Applied Research](https://pprpinnovations.com/applied-research): Needs assessments, disparity research, surveys and feasibility studies.
+
+## Products
+- [Overview](https://pprpinnovations.com/products)
+- [AMUSSIS](https://amussis.pprpinnovations.com/welcome): construction bid software
+- [SymptomsBridge](https://symptomsbridge.com/): free symptom checker; does not diagnose
+- [Nebraska Equity Atlas](https://neequityatlas.com/): public equity data for Nebraska
 
 ## Company
 - [About](https://pprpinnovations.com/about)
