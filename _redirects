@@ -1,6 +1,5 @@
 # Canonical redirects
 /home / 301
-/index.html / 301
 
 # Legacy Squarespace URLs -> new canonical paths (301 permanent)
 /about-us /about 301
@@ -47,5 +46,61 @@
 /admin / 301
 /api/v2 / 301
 
-# SPA fallback — MUST be last: serve index.html for all unmatched paths (200 = no redirect, JS handles routing)
-/* /index.html 200
+# Former site URLs still in Google
+/data-management-analytics /data-analytics 301
+/performance-measurement-evaluation /program-evaluation 301
+/strategy-strategic-planning /strategic-planning 301
+/discovery-user-research /discovery-research 301
+/new-product-business-development /new-product-development 301
+/new-program-development /new-product-development 301
+/innovation-development-1 /innovation-consulting 301
+
+# Duplicate city pages merged into /locations
+/consulting-services-atlanta /locations/ga/atlanta-strategic-planning 301
+/consulting-services-austin /locations/tx/austin-strategic-planning 301
+/consulting-services-baltimore /locations/md/baltimore-strategic-planning 301
+/consulting-services-chicago /locations/il/chicago-strategic-planning 301
+/consulting-services-columbus-oh /locations/oh/columbus-strategic-planning 301
+/consulting-services-dallas /locations/tx/dallas-strategic-planning 301
+/consulting-services-denver /locations/co/denver-strategic-planning 301
+/consulting-services-des-moines /locations/ia/des-moines-strategic-planning 301
+/consulting-services-houston /locations/tx/houston-strategic-planning 301
+/consulting-services-kansas-city /locations/mo/kansas-city-strategic-planning 301
+/consulting-services-lincoln /locations/ne/lincoln-strategic-planning 301
+/consulting-services-omaha /locations/ne/omaha-strategic-planning 301
+/consulting-services-richmond-va /locations/va/richmond-strategic-planning 301
+/consulting-services-st-louis /locations/mo/st-louis-strategic-planning 301
+/consulting-services-virginia-beach /locations/va/virginia-beach-strategic-planning 301
+/consulting-services-washington-dc /locations/dc/washington-strategic-planning 301
+/data-analytics-atlanta /locations/ga/atlanta-data-analytics 301
+/data-analytics-austin /locations/tx/austin-data-analytics 301
+/data-analytics-baltimore /locations/md/baltimore-data-analytics 301
+/data-analytics-chicago /locations/il/chicago-data-analytics 301
+/data-analytics-columbus-oh /locations/oh/columbus-data-analytics 301
+/data-analytics-dallas /locations/tx/dallas-data-analytics 301
+/data-analytics-denver /locations/co/denver-data-analytics 301
+/data-analytics-des-moines /locations/ia/des-moines-data-analytics 301
+/data-analytics-houston /locations/tx/houston-data-analytics 301
+/data-analytics-kansas-city /locations/mo/kansas-city-data-analytics 301
+/data-analytics-lincoln /locations/ne/lincoln-data-analytics 301
+/data-analytics-omaha /locations/ne/omaha-data-analytics 301
+/data-analytics-richmond-va /locations/va/richmond-data-analytics 301
+/data-analytics-st-louis /locations/mo/st-louis-data-analytics 301
+/data-analytics-virginia-beach /locations/va/virginia-beach-data-analytics 301
+/data-analytics-washington-dc /locations/dc/washington-data-analytics 301
+/program-evaluation-atlanta /locations/ga/atlanta-strategic-planning 301
+/program-evaluation-austin /locations/tx/austin-strategic-planning 301
+/program-evaluation-baltimore /locations/md/baltimore-strategic-planning 301
+/program-evaluation-chicago /locations/il/chicago-strategic-planning 301
+/program-evaluation-columbus-oh /locations/oh/columbus-strategic-planning 301
+/program-evaluation-dallas /locations/tx/dallas-strategic-planning 301
+/program-evaluation-denver /locations/co/denver-strategic-planning 301
+/program-evaluation-des-moines /locations/ia/des-moines-strategic-planning 301
+/program-evaluation-houston /locations/tx/houston-strategic-planning 301
+/program-evaluation-kansas-city /locations/mo/kansas-city-strategic-planning 301
+/program-evaluation-lincoln /locations/ne/lincoln-strategic-planning 301
+/program-evaluation-omaha /locations/ne/omaha-strategic-planning 301
+/program-evaluation-richmond-va /locations/va/richmond-strategic-planning 301
+/program-evaluation-st-louis /locations/mo/st-louis-strategic-planning 301
+/program-evaluation-virginia-beach /locations/va/virginia-beach-strategic-planning 301
+/program-evaluation-washington-dc /locations/dc/washington-strategic-planning 301

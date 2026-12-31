@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Product &amp; Business Development | PPRP Innovations</title>
+<meta name="description" content="New product and business development support: market research, proof of concept, launch planning and the Practical Guidance series for entrepreneurs.">
+<link rel="canonical" href="https://pprpinnovations.com/new-product-development">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PPRP Innovations">
+<meta property="og:title" content="New Product &amp; Business Development | PPRP Innovations">
+<meta property="og:description" content="New product and business development support: market research, proof of concept, launch planning and the Practical Guidance series for entrepreneurs.">
+<meta property="og:url" content="https://pprpinnovations.com/new-product-development">
+<meta property="og:image" content="https://pprpinnovations.com/logo-wordmark.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/merriweather-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/merriweather-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('/fonts/merriweather-900.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Merriweather';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/merriweather-400-italic.woff2') format('woff2');
+}
+
+
+/* -- Tokens -- */
+:root {
+  --navy:        #162E51;
+  --navy-mid:    #1B3A6B;
+  --blue:        #005EA2;
+  --blue-hover:  #003D7A;
+  --orange:      #BF6221;
+  --orange-dk:   #9B4D18;
+  --white:       #FFFFFF;
+  --gray-bg:     #F0F0F0;
+  --gray-mid:    #DCDEE0;
+  --gray-dark:   #71767A;
+  --text:        #1B1B1B;
+  --text-muted:  #3D4551;
+  --border:      #A9AEB1;
+  --border-lt:   #DFE1E2;
+  --container:   1140px;
+  --shadow-soft:   0 4px 12px rgba(22, 46, 81, 0.08);
+  --shadow-medium: 0 8px 24px rgba(22, 46, 81, 0.12);
+  --shadow-strong: 0 12px 40px rgba(22, 46, 81, 0.16);
+}
+
+/* -- Reset -- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Calibri', 'Candara', 'Liberation Sans', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--white);
+}
+a { color: var(--blue); }
+
+/* -- Skip link -- */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  background: var(--navy);
+  color: var(--white);
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  z-index: 999;
+}
+.skip-link:focus { top: 0; }
+
+/* -- Official banner -- */
+.gov-banner {
+  background: var(--gray-bg);
+  border-bottom: 1px solid var(--border-lt);
+  padding: 6px 24px;
+}
+.gov-banner-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gov-banner-inner svg { flex-shrink: 0; }
+.gov-banner-text {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: 'Calibri', 'Candara', Arial, sans-serif;
+}
+.gov-banner-text strong { color: var(--text); }
+
+/* -- Header -- */
+.site-header {
+  background: var(--navy);
+  border-bottom: 4px solid var(--blue);
+  overflow-x: hidden;
+}
+.header-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  gap: 24px;
+}
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  text-decoration: none;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.logo-text {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 900;
+  font-size: 19px;
+  color: var(--white);
+  letter-spacing: 0.03em;
+  line-height: 1;
+}
+.logo-pie {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 1px;
+  position: relative;
+  top: -1px;
+}
+.logo-divider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255,255,255,0.25);
+  margin: 0 14px;
+}
+.logo-tagline {
+  font-size: 12px;
+  color: rgba(255,255,255,0.80);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+.footer-brand .logo-img { height: 26px; }
+
+/* -- Navigation -- */
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-wrap: nowrap;
+}
+.site-nav a {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  padding: 14px 10px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  border-bottom: 3px solid transparent;
+  transition: color 0.1s, border-color 0.1s;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.site-nav a:hover {
+  color: var(--white);
+  border-bottom-color: rgba(255,255,255,0.4);
+}
+.site-nav a.active {
+  color: var(--white);
+  border-bottom-color: var(--white);
+}
+.nav-cta {
+  margin-left: 8px;
+  background: var(--orange);
+  color: var(--white) !important;
+  padding: 10px 20px !important;
+  min-height: 44px !important;
+  border-bottom: none !important;
+  font-weight: 700 !important;
+  transition: background 0.1s !important;
+}
+.nav-cta:hover { background: var(--orange-dk) !important; }
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  flex-direction: column;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+}
+@media(max-width: 1080px) {
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 109px;
+    left: 0; right: 0;
+    background: var(--navy);
+    border-bottom: 4px solid var(--blue);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 0 12px;
+    gap: 0;
+    z-index: 200;
+  }
+  .site-nav.nav-open { display: flex; }
+  .site-nav a {
+    padding: 12px 24px;
+    border-bottom: none;
+    border-left: 3px solid transparent;
+    width: 100%;
+  }
+  .site-nav a.active { border-left-color: var(--white); }
+  .nav-cta { margin-left: 0; border-radius: 0; }
+  .nav-toggle { display: flex; }
+  .logo-tagline, .logo-divider { display: none; }
+}
+
+/* -- Page sections (SPA) -- */
+.page { display: none; opacity: 0; transition: opacity 0.2s ease; }
+.page.active { display: block; opacity: 1; }
+
+/* -- Page header band -- */
+.page-header {
+  background: var(--navy);
+  padding: 44px 24px 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.page-header-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+.breadcrumb {
+  font-size: 13px;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-left: 3px solid var(--blue);
+  padding-left: 10px;
+}
+.breadcrumb a {
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  cursor: pointer;
+}
+.breadcrumb a:hover { color: var(--white); text-decoration: underline; }
+.breadcrumb span { color: rgba(255,255,255,0.35); }
+.page-header h1 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 900;
+  font-size: clamp(24px, 4vw, 38px);
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 12px;
+  max-width: 760px;
+}
+.page-header p {
+  font-size: 17px;
+  color: rgba(255,255,255,0.75);
+  max-width: 640px;
+  line-height: 1.65;
+}
+
+/* -- Sections -- */
+.section { padding: 48px 24px; }
+.section-gray { background: var(--gray-bg); }
+.section-navy { background: var(--navy); }
+.section-inner { max-width: var(--container); margin: 0 auto; }
+
+.section h2 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(22px, 3vw, 30px);
+  color: var(--navy);
+  margin-bottom: 16px;
+  line-height: 1.25;
+}
+.section-navy h2 { color: var(--white); }
+.section h2 + .lead { margin-top: 0; }
+.lead {
+  font-size: 17px;
+  color: var(--text-muted);
+  max-width: 700px;
+  margin-bottom: 36px;
+  line-height: 1.7;
+}
+.section-navy .lead { color: rgba(255,255,255,0.75); }
+.section-rule {
+  border: none;
+  border-top: 1px solid var(--border-lt);
+  margin: 48px 0;
+}
+
+/* -- Buttons -- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Calibri', 'Candara', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 13px 24px;
+  min-height: 44px;
+  text-decoration: none;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  border: 2px solid transparent;
+  transition: background 0.1s, color 0.1s, border-color 0.1s;
+  line-height: 1;
+}
+.btn-primary {
+  background: var(--orange);
+  color: var(--white);
+  border-color: var(--orange);
+}
+.btn-primary:hover {
+  background: var(--orange-dk);
+  border-color: var(--orange-dk);
+  color: var(--white);
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--navy);
+  border-color: var(--navy);
+}
+.btn-secondary:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+.btn-outline-white {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255,255,255,0.5);
+}
+.btn-outline-white:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: var(--white);
+}
+.btn-white {
+  background: var(--white);
+  color: var(--orange);
+  border-color: var(--white);
+}
+.btn-white:hover {
+  background: var(--gray-bg);
+  border-color: var(--gray-bg);
+}
+
+/* -- Hero (home page) -- */
+.hero {
+  background: var(--navy);
+  padding: 64px 24px 56px;
+}
+.hero-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+@media(max-width: 768px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 32px; }
+}
+.hero-content h1 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 900;
+  font-size: 2.2rem;
+  color: var(--white);
+  line-height: 1.18;
+  margin-bottom: 20px;
+  letter-spacing: -0.01em;
+}
+.hero-content p {
+  font-size: 17px;
+  color: rgba(255,255,255,0.78);
+  margin-bottom: 28px;
+  line-height: 1.65;
+  max-width: 520px;
+}
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.hero-panel {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  padding: 28px;
+}
+.hero-panel h2 {
+  font-family: 'Merriweather', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.hero-panel h3 {
+  font-family: 'Merriweather', serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.cred-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.cred-item .cred-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+.cred-item .cred-value {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--white);
+  letter-spacing: 0.06em;
+}
+.cred-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cred-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.65);
+}
+.cred-badge::before {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  background: var(--blue);
+  flex-shrink: 0;
+}
+
+/* -- Service list (home) -- */
+.service-index {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--border-lt);
+  border: 1px solid var(--border-lt);
+  margin-top: 32px;
+}
+@media(max-width: 640px) { .service-index { grid-template-columns: 1fr; } }
+.service-index-item {
+  background: var(--white);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+.service-index-item:hover { background: var(--gray-bg); }
+.service-index-item:focus { outline: 3px solid var(--blue); outline-offset: 2px; background: var(--gray-bg); }
+a.service-index-item {
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  font: inherit;
+  text-align: left;
+  width: 100%;
+  background: var(--white);
+}
+.si-title {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--navy);
+  line-height: 1.3;
+}
+.si-title a {
+  color: var(--navy);
+  text-decoration: none;
+}
+.si-title a:hover { color: var(--blue); text-decoration: underline; }
+a.service-index-item:hover .si-title { color: var(--blue); }
+.si-desc {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* -- Standard card grid -- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.card-grid-3 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.card {
+  background: var(--white);
+  border: 1px solid var(--border-lt);
+  border-radius: 2px;
+  padding: 24px;
+}
+.section-gray .card { background: var(--white); }
+.card h3 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--navy);
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+.card p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+.card ul {
+  margin-top: 12px;
+  padding-left: 16px;
+}
+.card ul li {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  line-height: 1.55;
+}
+.card-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+  text-decoration: none;
+}
+.card-link:hover { text-decoration: underline; }
+
+/* -- Phase list -- */
+.phase-list { list-style: none; padding: 0; margin: 0; }
+.phase-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-lt);
+}
+.phase-item:first-child { border-top: 1px solid var(--border-lt); }
+.phase-num {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  background: var(--navy);
+  color: var(--white);
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.phase-content h3 {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--navy);
+  margin-bottom: 5px;
+}
+.phase-content p { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
+
+/* -- Two-column layout -- */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+@media(max-width: 768px) { .two-col { grid-template-columns: 1fr; gap: 32px; } }
+
+/* -- Stats strip -- */
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1px;
+  background: var(--border-lt);
+  border: 1px solid var(--border-lt);
+  margin: 32px 0;
+}
+.stat-cell {
+  background: var(--white);
+  padding: 28px 20px;
+  text-align: left;
+}
+.section-gray .stat-cell { background: var(--gray-bg); }
+.stat-number {
+  font-family: 'Calibri', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: var(--navy);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stat-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* -- FAQ -- */
+.faq-list { list-style: none; }
+.faq-item {
+  border-bottom: 1px solid var(--border-lt);
+  padding: 18px 0;
+}
+.faq-q {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+.faq-a { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
+
+/* -- Service list (detail) -- */
+.svc-list { list-style: none; padding: 0; }
+.svc-item {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-lt);
+}
+.svc-item:first-child { border-top: 1px solid var(--border-lt); }
+.svc-name {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+.svc-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+/* -- Credentials table -- */
+.cred-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+.cred-table th {
+  background: var(--navy);
+  color: var(--white);
+  font-family: 'Calibri', 'Candara', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  text-align: left;
+}
+.cred-table td {
+  padding: 12px 16px;
+  font-size: 15px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border-lt);
+}
+.cred-table tr:last-child td { border-bottom: none; }
+.cred-table tr:nth-child(even) td { background: var(--gray-bg); }
+.mono {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--navy);
+}
+
+/* -- CTA band -- */
+.cta-band {
+  background: var(--navy);
+  padding: 48px 24px;
+}
+.cta-band-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.cta-band h2 {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: clamp(20px, 3vw, 26px);
+  color: var(--white);
+  line-height: 1.25;
+}
+.cta-band p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.72);
+  margin-top: 6px;
+  max-width: 540px;
+}
+
+/* -- Book entry -- */
+.book-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+@media (max-width: 700px) {
+  .book-grid { grid-template-columns: 1fr; }
+}
+.book-entry {
+  display: grid;
+  grid-template-columns: 4px 1fr;
+  gap: 0;
+  margin-bottom: 0;
+  border: 1px solid var(--border-lt);
+}
+.book-entry-bar { background: var(--navy); }
+.book-entry-body { padding: 24px; }
+.book-entry h3 {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+.book-author {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.book-entry p { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
+
+/* -- Contact form -- */
+.form-group { margin-bottom: 20px; }
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: 0.04em;
+  margin-bottom: 5px;
+}
+.form-required { color: var(--orange); margin-left: 2px; }
+.form-input, .form-select, .form-textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  font-family: 'Calibri', 'Candara', Arial, sans-serif;
+  font-size: 15px;
+  color: var(--text);
+  background: var(--white);
+  appearance: none;
+  outline: none;
+  transition: border-color 0.1s;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 2px rgba(0,94,162,0.15);
+}
+.form-textarea { min-height: 130px; resize: vertical; }
+
+/* -- Info block -- */
+.info-block {
+  border: 1px solid var(--border-lt);
+  background: var(--white);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.info-block-title {
+  font-family: 'Merriweather', serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-lt);
+}
+.info-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+.info-row:last-child { margin-bottom: 0; }
+.info-row-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gray-dark);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+.info-row-value {
+  font-size: 16px;
+  color: var(--text);
+  font-weight: 400;
+}
+.info-row-value a { color: var(--blue); text-decoration: none; }
+.info-row-value a:hover { text-decoration: underline; }
+
+/* -- Geography tags -- */
+.geo-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;}
+.geo-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--gray-bg);
+  border: 1px solid var(--border-lt);
+  padding: 3px 10px;
+  letter-spacing: 0.03em;
+}
+
+/* -- Footer -- */
+.site-footer {
+  background: var(--navy);
+  color: rgba(255,255,255,0.65);
+  padding: 48px 24px 32px;
+  border-top: 3px solid var(--blue);
+}
+.footer-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+@media(max-width: 768px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
+@media(max-width: 480px) { .footer-inner { grid-template-columns: 1fr; } }
+.footer-brand .footer-logo { margin-bottom: 14px; }
+.footer-brand p { font-size: 13px; line-height: 1.65; }
+.footer-col h4 {
+  font-family: 'Merriweather', serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 7px; }
+.footer-col ul li a {
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.1s;
+}
+.footer-col ul li a:hover { color: var(--white); }
+.footer-col address { font-style: normal; font-size: 13px; line-height: 1.8; }
+.footer-col address a { color: rgba(255,255,255,0.6); text-decoration: none; }
+.footer-col address a:hover { color: var(--white); }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+}
+
+/* -- Utility -- */
+.mt-24 { margin-top: 24px; }
+.mt-32 { margin-top: 32px; }
+.mb-0 { margin-bottom: 0; }
+
+/* -- Shadow system -- */
+.service-card, .credential-card, .stats-box { box-shadow: var(--shadow-soft); }
+
+/* -- Screen-reader-only -- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* -- Form validation states -- */
+.form-error {
+  display: none;
+  font-size: 13px;
+  color: #d83933;
+  margin-top: 4px;
+}
+.form-input[aria-invalid="true"],
+.form-select[aria-invalid="true"],
+.form-textarea[aria-invalid="true"] {
+  border-color: #d83933;
+}
+#form-success {
+  padding: 16px 20px;
+  background: #ecf3ec;
+  border: 1px solid #538200;
+  color: #1b3a1b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+/* Service Coverage Section */
+.service-coverage {
+  background: #f4f7fb;
+  padding: 56px 0 48px;
+  border-top: 3px solid #005EA2;
+}
+.service-coverage h2 {
+  color: #162E51;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-align: center;
+}
+.coverage-intro {
+  color: #3d3d3d;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 820px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+.coverage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+@media (max-width: 900px) {
+  .coverage-grid { grid-template-columns: 1fr; }
+}
+.coverage-region h3 {
+  color: #005EA2;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--blue);
+}
+.coverage-region ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+.coverage-region ul li {
+  font-size: 0.875rem;
+  color: #3d3d3d;
+  padding: 4px 0;
+  line-height: 1.4;
+}
+.coverage-region ul li strong {
+  color: #162E51;
+}
+.coverage-note {
+  font-size: 0.8rem;
+  color: #666;
+  font-style: italic;
+  margin-top: 12px;
+}
+
+/* =========================================================
+   MISSING CSS — About / Contact pages + Footer
+   ========================================================= */
+
+/* Layout container */
+.container {
+  max-width: var(--container, 1140px);
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* Page hero — matches .page-header style */
+.page-hero {
+  background: var(--navy, #162E51);
+  padding: 48px 0 40px;
+}
+.page-hero h1 {
+  color: #fff;
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 700;
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+.page-hero p,
+.page-hero .hero-subtitle {
+  color: rgba(255,255,255,0.88);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 680px;
+}
+.page-hero .breadcrumb {
+  margin-bottom: 16px;
+}
+.page-hero .breadcrumb a,
+.page-hero .breadcrumb span {
+  color: rgba(255,255,255,0.75);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.page-hero .breadcrumb a:hover { color: #fff; }
+.breadcrumb-sep {
+  margin: 0 6px;
+  color: rgba(255,255,255,0.5);
+}
+
+/* Section spacing helpers */
+.section-pad {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+.section-gap {
+  margin-bottom: 48px;
+}
+.section-intro {
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  max-width: 760px;
+}
+
+/* Two-column layout for About/Contact */
+.two-col-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+@media (max-width: 768px) {
+  .two-col-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+.col-primary,
+.col-secondary {
+  min-width: 0;
+}
+
+/* Card title */
+.card-title {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #162E51;
+  margin: 0 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #BF6221;
+}
+
+/* Info table */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.info-table td {
+  padding: 8px 12px 8px 0;
+  vertical-align: top;
+  color: #333;
+  border-bottom: 1px solid #eee;
+}
+.info-table td:first-child {
+  font-weight: 600;
+  color: #162E51;
+  white-space: nowrap;
+  padding-right: 20px;
+  width: 40%;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.status-active {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* Geo tags grid */
+.geo-tags-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.geo-tag-canada {
+  background: #e8f4fd;
+  color: #0a4f8c;
+  border: 1px solid #bee3f8;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* Philosophy grid */
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+.philosophy-letter {
+  text-align: center;
+  padding: 24px 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-top: 3px solid #BF6221;
+}
+.philosophy-letter .letter {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #162E51;
+  display: block;
+  margin-bottom: 8px;
+}
+.philosophy-letter h3 {
+  font-size: 0.95rem;
+  color: #162E51;
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+.philosophy-letter p {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Three-col cards */
+.three-col-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+.feature-icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Founder layout */
+.founder-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  align-items: start;
+  margin-top: 24px;
+}
+@media (max-width: 768px) {
+  .founder-layout { grid-template-columns: 1fr; }
+}
+.founder-credentials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.credential-tag {
+  background: #162E51;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* CTA band extras */
+.cta-band-text {
+  flex: 1;
+}
+.cta-band-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.btn-lg {
+  padding: 14px 28px;
+  font-size: 1rem;
+}
+
+/* Contact form */
+.form-row {
+  margin-bottom: 20px;
+}
+.two-col-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 600px) {
+  .two-col-form { grid-template-columns: 1fr; }
+}
+.required {
+  color: #c0392b;
+  margin-left: 2px;
+}
+.field-error {
+  color: #c0392b;
+  font-size: 0.82rem;
+  margin-top: 4px;
+  display: none;
+}
+.form-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 24px;
+}
+.form-success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin-top: 20px;
+  font-weight: 600;
+  display: none;
+}
+
+/* Contact info card */
+.contact-info-card {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 28px;
+  border-left: 4px solid #005EA2;
+}
+.contact-address {
+  margin-bottom: 20px;
+}
+.contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.contact-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.business-hours {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #dee2e6;
+}
+.business-hours h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #162E51;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Federal reg card */
+.federal-reg-card {
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 24px;
+  margin-top: 24px;
+}
+.reg-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.reg-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+}
+.reg-row:last-child { border-bottom: none; }
+.reg-row strong {
+  color: #162E51;
+}
+
+/* Process steps */
+.process-steps {
+  counter-reset: steps;
+  margin-top: 24px;
+}
+.process-step {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 24px;
+  align-items: flex-start;
+}
+.step-number {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: #005EA2;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.step-content h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #162E51;
+  margin: 0 0 6px;
+}
+.step-content p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Footer bottom inner */
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Footer link buttons — remove browser default white box */
+.footer-link {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.875rem;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: none;
+  line-height: 1.6;
+  transition: color 0.2s;
+}
+.footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+a.service-index-item{text-decoration:none;display:block}
+a.footer-link{text-decoration:none;display:inline-block}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://pprpinnovations.com/#organization", "name": "PPRP Innovations", "legalName": "PPRP Innovations LLC", "url": "https://pprpinnovations.com/", "logo": "https://pprpinnovations.com/logo-wordmark.png", "image": "https://pprpinnovations.com/logo-wordmark.png", "telephone": "+1-757-209-7229", "email": "info@pprpinnovations.com", "foundingDate": "2016", "address": {"@type": "PostalAddress", "addressLocality": "Omaha", "addressRegion": "NE", "postalCode": "68114", "addressCountry": "US"}, "identifier": [{"@type": "PropertyValue", "name": "UEI", "value": "HUD6EFHKM7N7"}, {"@type": "PropertyValue", "name": "CAGE", "value": "9DRJ3"}]}, {"@type": "WebPage", "url": "https://pprpinnovations.com/new-product-development", "name": "New Product & Business Development | PPRP Innovations", "description": "New product and business development support: market research, proof of concept, launch planning and the Practical Guidance series for entrepreneurs.", "about": {"@id": "https://pprpinnovations.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pprpinnovations.com/"}, {"@type": "ListItem", "position": 2, "name": "New Product & Business Development", "item": "https://pprpinnovations.com/new-product-development"}]}, {"@type": "Service", "name": "Data Management and Analytics Consulting", "description": "Expert data management and analytics consulting using Tableau, Power BI, D3.js, and Python. Includes data strategy, database design, statistical analysis, business intelligence dashboards, and predictive analytics for federal agencies and organizations.", "provider": {"@type": "Organization", "name": "PPRP Innovations", "url": "https://pprpinnovations.com"}, "areaServed": ["Nebraska", "Iowa", "Illinois", "Kansas", "Missouri", "Colorado", "Texas", "Ohio", "Virginia", "Maryland", "District of Columbia", "Georgia", "Oklahoma", "Louisiana", "North Carolina", "South Carolina", "Omaha", "Lincoln", "Des Moines", "Chicago", "Kansas City", "Denver", "Houston", "Dallas", "Austin", "Columbus", "Richmond", "Baltimore", "Washington DC", "Atlanta", "Tulsa", "New Orleans", "Baton Rouge", "Charlotte", "Greenville", "Columbia", "Oklahoma City", "San Antonio", "Fort Worth", "Colorado Springs", "Raleigh", "Norfolk", "Cincinnati", "Cleveland", "Wichita", "Overland Park", "St. Louis", "Aurora CO", "Fort Collins", "Plano", "Arlington VA", "Naperville", "Winston-Salem", "Durham NC", "Greensboro", "Fayetteville NC", "Charleston SC", "Myrtle Beach", "Spartanburg", "Rock Hill SC", "Douglas County NE", "Lancaster County NE", "Sarpy County NE", "Polk County IA", "Linn County IA", "Cook County IL", "DuPage County IL", "Johnson County KS", "Sedgwick County KS", "Jackson County MO", "Denver County CO", "El Paso County CO", "Harris County TX", "Dallas County TX", "Tarrant County TX", "Travis County TX", "Bexar County TX", "Collin County TX", "Denton County TX", "Franklin County OH", "Cuyahoga County OH", "Hamilton County OH", "Montgomery County OH", "Summit County OH", "Lucas County OH", "Fairfax County VA", "Prince William County VA", "Loudoun County VA", "Arlington County VA", "Henrico County VA", "Montgomery County MD", "Prince Georges County MD", "Baltimore County MD", "Anne Arundel County MD", "Howard County MD", "Fulton County GA", "Gwinnett County GA", "DeKalb County GA", "Cobb County GA", "Chatham County GA", "Mecklenburg County NC", "Wake County NC", "Guilford County NC", "Forsyth County NC", "Cumberland County NC", "Greenville County SC", "Richland County SC", "Charleston County SC", "Horry County SC", "Spartanburg County SC", "York County SC", "Tulsa County OK", "Oklahoma County OK", "Cleveland County OK", "Jefferson Parish LA", "East Baton Rouge Parish LA", "Caddo Parish LA", "Ontario", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Toronto", "Ottawa", "Mississauga", "Brampton", "Hamilton", "London ON", "Markham", "Vaughan", "Kitchener", "Windsor ON", "Waterloo ON", "Oakville", "Burlington ON", "Oshawa", "Barrie", "Kingston ON", "Sudbury", "Thunder Bay", "Greater Toronto Area", "Region of Peel", "York Region", "Durham Region", "Halton Region", "Niagara Region", "Waterloo Region", "Ottawa-Gatineau", "Vancouver", "Surrey BC", "Burnaby", "Richmond BC", "Kelowna", "Abbotsford", "Coquitlam", "Langley BC", "Victoria BC", "Nanaimo", "Kamloops", "Prince George", "Metro Vancouver", "Fraser Valley Regional District", "Capital Regional District", "Calgary", "Edmonton", "Red Deer", "Lethbridge", "St. Albert", "Medicine Hat", "Grande Prairie", "Sherwood Park", "Airdrie", "Spruce Grove", "Fort McMurray", "Winnipeg", "Brandon", "Steinbach", "Winkler", "Portage la Prairie", "Selkirk MB", "Thompson MB", "Morden MB", "Saskatoon", "Regina", "Prince Albert", "Moose Jaw", "Lloydminster", "Swift Current", "Yorkton", "North Battleford", "Estevan"], "serviceType": "Management Consulting", "url": "https://pprpinnovations.com/#page-data"}, {"@type": "Service", "name": "Performance Measurement and Evaluation Consulting", "description": "Federal performance measurement and program evaluation consulting. Logic model development, KPI design, Lean Six Sigma, PDSA, statistical process control, and GPRA compliance for government agencies and nonprofits.", "provider": {"@type": "Organization", "name": "PPRP Innovations", "url": "https://pprpinnovations.com"}, "areaServed": ["Nebraska", "Iowa", "Illinois", "Kansas", "Missouri", "Colorado", "Texas", "Ohio", "Virginia", "Maryland", "District of Columbia", "Georgia", "Oklahoma", "Louisiana", "North Carolina", "South Carolina", "Omaha", "Lincoln", "Des Moines", "Chicago", "Kansas City", "Denver", "Houston", "Dallas", "Austin", "Columbus", "Richmond", "Baltimore", "Washington DC", "Atlanta", "Tulsa", "New Orleans", "Baton Rouge", "Charlotte", "Greenville", "Columbia", "Oklahoma City", "San Antonio", "Fort Worth", "Colorado Springs", "Raleigh", "Norfolk", "Cincinnati", "Cleveland", "Wichita", "Overland Park", "St. Louis", "Aurora CO", "Fort Collins", "Plano", "Arlington VA", "Naperville", "Winston-Salem", "Durham NC", "Greensboro", "Fayetteville NC", "Charleston SC", "Myrtle Beach", "Spartanburg", "Rock Hill SC", "Douglas County NE", "Lancaster County NE", "Sarpy County NE", "Polk County IA", "Linn County IA", "Cook County IL", "DuPage County IL", "Johnson County KS", "Sedgwick County KS", "Jackson County MO", "Denver County CO", "El Paso County CO", "Harris County TX", "Dallas County TX", "Tarrant County TX", "Travis County TX", "Bexar County TX", "Collin County TX", "Denton County TX", "Franklin County OH", "Cuyahoga County OH", "Hamilton County OH", "Montgomery County OH", "Summit County OH", "Lucas County OH", "Fairfax County VA", "Prince William County VA", "Loudoun County VA", "Arlington County VA", "Henrico County VA", "Montgomery County MD", "Prince Georges County MD", "Baltimore County MD", "Anne Arundel County MD", "Howard County MD", "Fulton County GA", "Gwinnett County GA", "DeKalb County GA", "Cobb County GA", "Chatham County GA", "Mecklenburg County NC", "Wake County NC", "Guilford County NC", "Forsyth County NC", "Cumberland County NC", "Greenville County SC", "Richland County SC", "Charleston County SC", "Horry County SC", "Spartanburg County SC", "York County SC", "Tulsa County OK", "Oklahoma County OK", "Cleveland County OK", "Jefferson Parish LA", "East Baton Rouge Parish LA", "Caddo Parish LA", "Ontario", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Toronto", "Ottawa", "Mississauga", "Brampton", "Hamilton", "London ON", "Markham", "Vaughan", "Kitchener", "Windsor ON", "Waterloo ON", "Oakville", "Burlington ON", "Oshawa", "Barrie", "Kingston ON", "Sudbury", "Thunder Bay", "Greater Toronto Area", "Region of Peel", "York Region", "Durham Region", "Halton Region", "Niagara Region", "Waterloo Region", "Ottawa-Gatineau", "Vancouver", "Surrey BC", "Burnaby", "Richmond BC", "Kelowna", "Abbotsford", "Coquitlam", "Langley BC", "Victoria BC", "Nanaimo", "Kamloops", "Prince George", "Metro Vancouver", "Fraser Valley Regional District", "Capital Regional District", "Calgary", "Edmonton", "Red Deer", "Lethbridge", "St. Albert", "Medicine Hat", "Grande Prairie", "Sherwood Park", "Airdrie", "Spruce Grove", "Fort McMurray", "Winnipeg", "Brandon", "Steinbach", "Winkler", "Portage la Prairie", "Selkirk MB", "Thompson MB", "Morden MB", "Saskatoon", "Regina", "Prince Albert", "Moose Jaw", "Lloydminster", "Swift Current", "Yorkton", "North Battleford", "Estevan"], "serviceType": "Management Consulting", "url": "https://pprpinnovations.com/#page-performance"}, {"@type": "Service", "name": "Strategy and Strategic Planning Consulting", "description": "Strategic planning consulting including business plan development, marketing plan development, SWOT analysis, organizational strategy, and strategic framework design for federal contractors, nonprofits, and businesses.", "provider": {"@type": "Organization", "name": "PPRP Innovations", "url": "https://pprpinnovations.com"}, "areaServed": ["Nebraska", "Iowa", "Illinois", "Kansas", "Missouri", "Colorado", "Texas", "Ohio", "Virginia", "Maryland", "District of Columbia", "Georgia", "Oklahoma", "Louisiana", "North Carolina", "South Carolina", "Omaha", "Lincoln", "Des Moines", "Chicago", "Kansas City", "Denver", "Houston", "Dallas", "Austin", "Columbus", "Richmond", "Baltimore", "Washington DC", "Atlanta", "Tulsa", "New Orleans", "Baton Rouge", "Charlotte", "Greenville", "Columbia", "Oklahoma City", "San Antonio", "Fort Worth", "Colorado Springs", "Raleigh", "Norfolk", "Cincinnati", "Cleveland", "Wichita", "Overland Park", "St. Louis", "Aurora CO", "Fort Collins", "Plano", "Arlington VA", "Naperville", "Winston-Salem", "Durham NC", "Greensboro", "Fayetteville NC", "Charleston SC", "Myrtle Beach", "Spartanburg", "Rock Hill SC", "Douglas County NE", "Lancaster County NE", "Sarpy County NE", "Polk County IA", "Linn County IA", "Cook County IL", "DuPage County IL", "Johnson County KS", "Sedgwick County KS", "Jackson County MO", "Denver County CO", "El Paso County CO", "Harris County TX", "Dallas County TX", "Tarrant County TX", "Travis County TX", "Bexar County TX", "Collin County TX", "Denton County TX", "Franklin County OH", "Cuyahoga County OH", "Hamilton County OH", "Montgomery County OH", "Summit County OH", "Lucas County OH", "Fairfax County VA", "Prince William County VA", "Loudoun County VA", "Arlington County VA", "Henrico County VA", "Montgomery County MD", "Prince Georges County MD", "Baltimore County MD", "Anne Arundel County MD", "Howard County MD", "Fulton County GA", "Gwinnett County GA", "DeKalb County GA", "Cobb County GA", "Chatham County GA", "Mecklenburg County NC", "Wake County NC", "Guilford County NC", "Forsyth County NC", "Cumberland County NC", "Greenville County SC", "Richland County SC", "Charleston County SC", "Horry County SC", "Spartanburg County SC", "York County SC", "Tulsa County OK", "Oklahoma County OK", "Cleveland County OK", "Jefferson Parish LA", "East Baton Rouge Parish LA", "Caddo Parish LA", "Ontario", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Toronto", "Ottawa", "Mississauga", "Brampton", "Hamilton", "London ON", "Markham", "Vaughan", "Kitchener", "Windsor ON", "Waterloo ON", "Oakville", "Burlington ON", "Oshawa", "Barrie", "Kingston ON", "Sudbury", "Thunder Bay", "Greater Toronto Area", "Region of Peel", "York Region", "Durham Region", "Halton Region", "Niagara Region", "Waterloo Region", "Ottawa-Gatineau", "Vancouver", "Surrey BC", "Burnaby", "Richmond BC", "Kelowna", "Abbotsford", "Coquitlam", "Langley BC", "Victoria BC", "Nanaimo", "Kamloops", "Prince George", "Metro Vancouver", "Fraser Valley Regional District", "Capital Regional District", "Calgary", "Edmonton", "Red Deer", "Lethbridge", "St. Albert", "Medicine Hat", "Grande Prairie", "Sherwood Park", "Airdrie", "Spruce Grove", "Fort McMurray", "Winnipeg", "Brandon", "Steinbach", "Winkler", "Portage la Prairie", "Selkirk MB", "Thompson MB", "Morden MB", "Saskatoon", "Regina", "Prince Albert", "Moose Jaw", "Lloydminster", "Swift Current", "Yorkton", "North Battleford", "Estevan"], "serviceType": "Management Consulting", "url": "https://pprpinnovations.com/#page-strategy"}, {"@type": "Service", "name": "Discovery and User Research Consulting", "description": "Discovery and user research consulting including stakeholder interviews, user journey mapping, needs assessments, human-centered design research, and requirements gathering for government agencies and organizations.", "provider": {"@type": "Organization", "name": "PPRP Innovations", "url": "https://pprpinnovations.com"}, "areaServed": ["Nebraska", "Iowa", "Illinois", "Kansas", "Missouri", "Colorado", "Texas", "Ohio", "Virginia", "Maryland", "District of Columbia", "Georgia", "Oklahoma", "Louisiana", "North Carolina", "South Carolina", "Omaha", "Lincoln", "Des Moines", "Chicago", "Kansas City", "Denver", "Houston", "Dallas", "Austin", "Columbus", "Richmond", "Baltimore", "Washington DC", "Atlanta", "Tulsa", "New Orleans", "Baton Rouge", "Charlotte", "Greenville", "Columbia", "Oklahoma City", "San Antonio", "Fort Worth", "Colorado Springs", "Raleigh", "Norfolk", "Cincinnati", "Cleveland", "Wichita", "Overland Park", "St. Louis", "Aurora CO", "Fort Collins", "Plano", "Arlington VA", "Naperville", "Winston-Salem", "Durham NC", "Greensboro", "Fayetteville NC", "Charleston SC", "Myrtle Beach", "Spartanburg", "Rock Hill SC", "Douglas County NE", "Lancaster County NE", "Sarpy County NE", "Polk County IA", "Linn County IA", "Cook County IL", "DuPage County IL", "Johnson County KS", "Sedgwick County KS", "Jackson County MO", "Denver County CO", "El Paso County CO", "Harris County TX", "Dallas County TX", "Tarrant County TX", "Travis County TX", "Bexar County TX", "Collin County TX", "Denton County TX", "Franklin County OH", "Cuyahoga County OH", "Hamilton County OH", "Montgomery County OH", "Summit County OH", "Lucas County OH", "Fairfax County VA", "Prince William County VA", "Loudoun County VA", "Arlington County VA", "Henrico County VA", "Montgomery County MD", "Prince Georges County MD", "Baltimore County MD", "Anne Arundel County MD", "Howard County MD", "Fulton County GA", "Gwinnett County GA", "DeKalb County GA", "Cobb County GA", "Chatham County GA", "Mecklenburg County NC", "Wake County NC", "Guilford County NC", "Forsyth County NC", "Cumberland County NC", "Greenville County SC", "Richland County SC", "Charleston County SC", "Horry County SC", "Spartanburg County SC", "York County SC", "Tulsa County OK", "Oklahoma County OK", "Cleveland County OK", "Jefferson Parish LA", "East Baton Rouge Parish LA", "Caddo Parish LA", "Ontario", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Toronto", "Ottawa", "Mississauga", "Brampton", "Hamilton", "London ON", "Markham", "Vaughan", "Kitchener", "Windsor ON", "Waterloo ON", "Oakville", "Burlington ON", "Oshawa", "Barrie", "Kingston ON", "Sudbury", "Thunder Bay", "Greater Toronto Area", "Region of Peel", "York Region", "Durham Region", "Halton Region", "Niagara Region", "Waterloo Region", "Ottawa-Gatineau", "Vancouver", "Surrey BC", "Burnaby", "Richmond BC", "Kelowna", "Abbotsford", "Coquitlam", "Langley BC", "Victoria BC", "Nanaimo", "Kamloops", "Prince George", "Metro Vancouver", "Fraser Valley Regional District", "Capital Regional District", "Calgary", "Edmonton", "Red Deer", "Lethbridge", "St. Albert", "Medicine Hat", "Grande Prairie", "Sherwood Park", "Airdrie", "Spruce Grove", "Fort McMurray", "Winnipeg", "Brandon", "Steinbach", "Winkler", "Portage la Prairie", "Selkirk MB", "Thompson MB", "Morden MB", "Saskatoon", "Regina", "Prince Albert", "Moose Jaw", "Lloydminster", "Swift Current", "Yorkton", "North Battleford", "Estevan"], "serviceType": "Management Consulting", "url": "https://pprpinnovations.com/#page-discovery"}, {"@type": "Service", "name": "New Product and Business Development Consulting", "description": "New product and business development consulting including market research, business plan writing, marketing plan development, go-to-market strategy, and commercialization planning for startups, federal contractors, and enterprises.", "provider": {"@type": "Organization", "name": "PPRP Innovations", "url": "https://pprpinnovations.com"}, "areaServed": ["Nebraska", "Iowa", "Illinois", "Kansas", "Missouri", "Colorado", "Texas", "Ohio", "Virginia", "Maryland", "District of Columbia", "Georgia", "Oklahoma", "Louisiana", "North Carolina", "South Carolina", "Omaha", "Lincoln", "Des Moines", "Chicago", "Kansas City", "Denver", "Houston", "Dallas", "Austin", "Columbus", "Richmond", "Baltimore", "Washington DC", "Atlanta", "Tulsa", "New Orleans", "Baton Rouge", "Charlotte", "Greenville", "Columbia", "Oklahoma City", "San Antonio", "Fort Worth", "Colorado Springs", "Raleigh", "Norfolk", "Cincinnati", "Cleveland", "Wichita", "Overland Park", "St. Louis", "Aurora CO", "Fort Collins", "Plano", "Arlington VA", "Naperville", "Winston-Salem", "Durham NC", "Greensboro", "Fayetteville NC", "Charleston SC", "Myrtle Beach", "Spartanburg", "Rock Hill SC", "Douglas County NE", "Lancaster County NE", "Sarpy County NE", "Polk County IA", "Linn County IA", "Cook County IL", "DuPage County IL", "Johnson County KS", "Sedgwick County KS", "Jackson County MO", "Denver County CO", "El Paso County CO", "Harris County TX", "Dallas County TX", "Tarrant County TX", "Travis County TX", "Bexar County TX", "Collin County TX", "Denton County TX", "Franklin County OH", "Cuyahoga County OH", "Hamilton County OH", "Montgomery County OH", "Summit County OH", "Lucas County OH", "Fairfax County VA", "Prince William County VA", "Loudoun County VA", "Arlington County VA", "Henrico County VA", "Montgomery County MD", "Prince Georges County MD", "Baltimore County MD", "Anne Arundel County MD", "Howard County MD", "Fulton County GA", "Gwinnett County GA", "DeKalb County GA", "Cobb County GA", "Chatham County GA", "Mecklenburg County NC", "Wake County NC", "Guilford County NC", "Forsyth County NC", "Cumberland County NC", "Greenville County SC", "Richland County SC", "Charleston County SC", "Horry County SC", "Spartanburg County SC", "York County SC", "Tulsa County OK", "Oklahoma County OK", "Cleveland County OK", "Jefferson Parish LA", "East Baton Rouge Parish LA", "Caddo Parish LA", "Ontario", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Toronto", "Ottawa", "Mississauga", "Brampton", "Hamilton", "London ON", "Markham", "Vaughan", "Kitchener", "Windsor ON", "Waterloo ON", "Oakville", "Burlington ON", "Oshawa", "Barrie", "Kingston ON", "Sudbury", "Thunder Bay", "Greater Toronto Area", "Region of Peel", "York Region", "Durham Region", "Halton Region", "Niagara Region", "Waterloo Region", "Ottawa-Gatineau", "Vancouver", "Surrey BC", "Burnaby", "Richmond BC", "Kelowna", "Abbotsford", "Coquitlam", "Langley BC", "Victoria BC", "Nanaimo", "Kamloops", "Prince George", "Metro Vancouver", "Fraser Valley Regional District", "Capital Regional District", "Calgary", "Edmonton", "Red Deer", "Lethbridge", "St. Albert", "Medicine Hat", "Grande Prairie", "Sherwood Park", "Airdrie", "Spruce Grove", "Fort McMurray", "Winnipeg", "Brandon", "Steinbach", "Winkler", "Portage la Prairie", "Selkirk MB", "Thompson MB", "Morden MB", "Saskatoon", "Regina", "Prince Albert", "Moose Jaw", "Lloydminster", "Swift Current", "Yorkton", "North Battleford", "Estevan"], "serviceType": "Management Consulting", "url": "https://pprpinnovations.com/#page-newproduct"}, {"@type": "Service", "name": "Innovation Development Consulting", "description": "Innovation development consulting using Blue Ocean Strategy, SCAMPER, and design thinking frameworks. Build innovation culture, ideation programs, and evidence-based innovation pipelines for public sector and private organizations.", "provider": {"@type": "Organization", "name": "PPRP Innovations", "url": "https://pprpinnovations.com"}, "areaServed": ["Nebraska", "Iowa", "Illinois", "Kansas", "Missouri", "Colorado", "Texas", "Ohio", "Virginia", "Maryland", "District of Columbia", "Georgia", "Oklahoma", "Louisiana", "North Carolina", "South Carolina", "Omaha", "Lincoln", "Des Moines", "Chicago", "Kansas City", "Denver", "Houston", "Dallas", "Austin", "Columbus", "Richmond", "Baltimore", "Washington DC", "Atlanta", "Tulsa", "New Orleans", "Baton Rouge", "Charlotte", "Greenville", "Columbia", "Oklahoma City", "San Antonio", "Fort Worth", "Colorado Springs", "Raleigh", "Norfolk", "Cincinnati", "Cleveland", "Wichita", "Overland Park", "St. Louis", "Aurora CO", "Fort Collins", "Plano", "Arlington VA", "Naperville", "Winston-Salem", "Durham NC", "Greensboro", "Fayetteville NC", "Charleston SC", "Myrtle Beach", "Spartanburg", "Rock Hill SC", "Douglas County NE", "Lancaster County NE", "Sarpy County NE", "Polk County IA", "Linn County IA", "Cook County IL", "DuPage County IL", "Johnson County KS", "Sedgwick County KS", "Jackson County MO", "Denver County CO", "El Paso County CO", "Harris County TX", "Dallas County TX", "Tarrant County TX", "Travis County TX", "Bexar County TX", "Collin County TX", "Denton County TX", "Franklin County OH", "Cuyahoga County OH", "Hamilton County OH", "Montgomery County OH", "Summit County OH", "Lucas County OH", "Fairfax County VA", "Prince William County VA", "Loudoun County VA", "Arlington County VA", "Henrico County VA", "Montgomery County MD", "Prince Georges County MD", "Baltimore County MD", "Anne Arundel County MD", "Howard County MD", "Fulton County GA", "Gwinnett County GA", "DeKalb County GA", "Cobb County GA", "Chatham County GA", "Mecklenburg County NC", "Wake County NC", "Guilford County NC", "Forsyth County NC", "Cumberland County NC", "Greenville County SC", "Richland County SC", "Charleston County SC", "Horry County SC", "Spartanburg County SC", "York County SC", "Tulsa County OK", "Oklahoma County OK", "Cleveland County OK", "Jefferson Parish LA", "East Baton Rouge Parish LA", "Caddo Parish LA", "Ontario", "British Columbia", "Alberta", "Manitoba", "Saskatchewan", "Toronto", "Ottawa", "Mississauga", "Brampton", "Hamilton", "London ON", "Markham", "Vaughan", "Kitchener", "Windsor ON", "Waterloo ON", "Oakville", "Burlington ON", "Oshawa", "Barrie", "Kingston ON", "Sudbury", "Thunder Bay", "Greater Toronto Area", "Region of Peel", "York Region", "Durham Region", "Halton Region", "Niagara Region", "Waterloo Region", "Ottawa-Gatineau", "Vancouver", "Surrey BC", "Burnaby", "Richmond BC", "Kelowna", "Abbotsford", "Coquitlam", "Langley BC", "Victoria BC", "Nanaimo", "Kamloops", "Prince George", "Metro Vancouver", "Fraser Valley Regional District", "Capital Regional District", "Calgary", "Edmonton", "Red Deer", "Lethbridge", "St. Albert", "Medicine Hat", "Grande Prairie", "Sherwood Park", "Airdrie", "Spruce Grove", "Fort McMurray", "Winnipeg", "Brandon", "Steinbach", "Winkler", "Portage la Prairie", "Selkirk MB", "Thompson MB", "Morden MB", "Saskatoon", "Regina", "Prince Albert", "Moose Jaw", "Lloydminster", "Swift Current", "Yorkton", "North Battleford", "Estevan"], "serviceType": "Management Consulting", "url": "https://pprpinnovations.com/#page-innovation"}, {"@type": "Service", "name": "New Product & Business Development", "url": "https://pprpinnovations.com/new-product-development", "provider": {"@id": "https://pprpinnovations.com/#organization"}}]}</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<div class="gov-banner" aria-label="Federal contractor credentials">
+  <div class="gov-banner-inner">
+    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" aria-hidden="true">
+      <rect y="0" width="16" height="2" fill="#B22234"/>
+      <rect y="2" width="16" height="2" fill="#FFFFFF"/>
+      <rect y="4" width="16" height="2" fill="#B22234"/>
+      <rect y="6" width="16" height="2" fill="#FFFFFF"/>
+      <rect y="8" width="16" height="2" fill="#B22234"/>
+      <rect y="10" width="16" height="2" fill="#FFFFFF"/>
+      <rect y="12" width="16" height="2" fill="#B22234"/>
+      <rect x="0" y="0" width="7" height="8" fill="#3C3B6E"/>
+    </svg>
+    <span class="gov-banner-text">
+      <strong>Registered Federal Contractor</strong> &mdash;
+      UEI: HUD6EFHKM7N7 &bull; CAGE: 9DRJ3 &bull; SAM.gov Registered &bull; MBE
+    </span>
+  </div>
+</div>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a class="site-logo" href="/" aria-label="PPRP Innovations Home">
+      <img src="/logo-wordmark.png" alt="PPRP Innovations" class="logo-img" width="160" height="40">
+      <div class="logo-divider" aria-hidden="true"></div>
+      <span class="logo-tagline">Data Driven Solutions<br>for Evidence Based Results</span>
+    </a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" role="navigation" aria-label="Main navigation">
+      <a href="/" class="nav-link" data-page="page-home">Home</a>
+      <a href="/data-analytics" class="nav-link" data-page="page-data">Data &amp; Analytics</a>
+      <a href="/program-evaluation" class="nav-link" data-page="page-performance">Performance</a>
+      <a href="/strategic-planning" class="nav-link" data-page="page-strategy">Strategy</a>
+      <a href="/discovery-research" class="nav-link" data-page="page-discovery">Discovery</a>
+      <a href="/new-product-development" aria-current="page" class="nav-link active" data-page="page-newproduct">New Product</a>
+      <a href="/innovation-consulting" class="nav-link" data-page="page-innovation">Innovation</a>
+      <a href="/about" class="nav-link" data-page="page-about">About</a>
+      <a href="/contact" class="nav-link nav-cta" data-page="page-contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+<div id="page-newproduct" class="page active">
+
+  <div class="page-header">
+    <div class="page-header-inner">
+      <div class="breadcrumb"><a href="/">Home</a><span>/</span>New Product &amp; Business Development</div>
+      <h1>New Product &amp; Business Development</h1>
+      <p>Launch and scale new products, programs, and business initiatives with structured development frameworks and evidence-based strategies proven in both public and private sectors.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-inner">
+      <h2>Practical Guidance Series</h2>
+      <p class="lead">Starting a business but unsure how to begin? Our comprehensive Practical Guidance resources are specifically designed to support entrepreneurs from diverse and underrepresented communities, fostering inclusive business growth across all industries. Each volume provides actionable frameworks, data-driven strategies, and practical tools for sustainable business success.</p>
+      <div class="book-grid">
+        <div class="book-entry">
+          <div class="book-entry-bar"></div>
+          <div class="book-entry-body">
+            <h3>Practical Guidance Vol. 1</h3>
+            <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
+            <ul style="margin:12px 0 16px;padding-left:18px;">
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Business idea validation and market research</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Legal formation and structure optimization</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Financial planning and funding strategies</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Proof of concept development and testing</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Foundation building for scalable growth</li>
+            </ul>
+            <a href="https://www.amazon.com/dp/B0BBSNWYK3" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Get on Amazon &rarr;</a>
+          </div>
+        </div>
+        <div class="book-entry">
+          <div class="book-entry-bar"></div>
+          <div class="book-entry-body">
+            <h3>Practical Guidance Vol. 2</h3>
+            <div style="font-size:13px;color:var(--text-muted);margin:4px 0 12px;font-style:italic;">By PPRP Innovations &bull; 2024</div>
+            <ul style="margin:12px 0 16px;padding-left:18px;">
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Market research and hypothesis validation methodologies</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Customer acquisition and retention systems</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Brand identity development and positioning</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Target audience analysis and engagement</li>
+              <li style="font-size:15px;color:var(--text-muted);margin-bottom:5px;line-height:1.55;">Data-driven marketing strategy implementation</li>
+            </ul>
+            <a href="https://www.amazon.com/dp/B0BBSPBDZ3" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size:13px;padding:9px 18px;">Get on Amazon &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-gray">
+    <div class="section-inner">
+      <h2>Who Benefits</h2>
+      <p class="lead">The Practical Guidance series and PPRP Innovations' business development services are designed to serve entrepreneurs and organizations at every stage of growth.</p>
+      <div class="card-grid card-grid-3">
+        <div class="card">
+          <h3>Aspiring Entrepreneurs from Underrepresented Communities</h3>
+          <p>First-time founders from minority, women-owned, and disadvantaged business communities gain structured frameworks, practical tools, and expert guidance to launch with confidence and build sustainable enterprises.</p>
+        </div>
+        <div class="card">
+          <h3>Existing Small Businesses Seeking Growth</h3>
+          <p>Established small businesses ready to scale receive evidence-based strategies for market expansion, customer acquisition, operational systems development, and revenue diversification.</p>
+        </div>
+        <div class="card">
+          <h3>Federal Contractors Diversifying Revenue Streams</h3>
+          <p>Federal contractors seeking to expand beyond government work gain the market research, business development, and product strategy support needed to successfully enter commercial markets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-inner">
+      <h2>Frequently Asked Questions</h2>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <div class="faq-q">Who are the Practical Guidance books written for?</div>
+          <div class="faq-a">The Practical Guidance series was written for entrepreneurs from diverse and underrepresented communities building businesses across any industry. Volume 1 addresses early-stage startup fundamentals &mdash; from idea validation and legal formation to financial planning and proof-of-concept development. Volume 2 focuses on growth-stage strategies including market research, customer acquisition, brand development, and data-driven marketing. Both volumes provide immediately actionable frameworks that do not require a business school background.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">How does PPRP support minority-owned business development?</div>
+          <div class="faq-a">PPRP Innovations is itself a minority-owned federal contractor, and our commitment to inclusive entrepreneurship is both personal and programmatic. We provide business growth training, technical assistance, and startup consulting specifically designed for minority-owned, women-owned, and disadvantaged business enterprises &mdash; delivered by practitioners who understand the unique challenges and opportunities that underrepresented entrepreneurs face in both government contracting and commercial markets.</div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">What is the difference between new product development and business development?</div>
+          <div class="faq-a">New product development focuses on creating, validating, and launching a specific product or program &mdash; from concept and market research through proof-of-concept, iteration, and go-to-market execution. Business development is broader, encompassing the strategies, relationships, and systems an organization builds to grow its market presence, revenue base, and operational capacity over time. PPRP Innovations integrates both disciplines: we help clients develop and launch new offerings while simultaneously building the organizational capability needed to sustain long-term growth.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section section-gray">
+    <div class="section-inner">
+      <div class="two-col">
+        <div>
+          <h2>Solutions for New Product Development</h2>
+          <ul class="svc-list">
+            <li class="svc-item"><div class="svc-name">Product Scope, Strategy &amp; Planning</div><div class="svc-desc">Define product vision, scope requirements, develop feature roadmaps, and build go-to-market strategies aligned to mission and market opportunity.</div></li>
+            <li class="svc-item"><div class="svc-name">Proof-Of-Concept Design &amp; Development</div><div class="svc-desc">Develop proof-of-concept solutions and conduct iterative user testing to validate assumptions and refine solutions before full-scale launch.</div></li>
+            <li class="svc-item"><div class="svc-name">Innovation &amp; Market Research Consultation</div><div class="svc-desc">Conduct rigorous market research and innovation analysis to validate product concepts and identify high-impact opportunities.</div></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Solutions for Business Development</h2>
+          <ul class="svc-list">
+            <li class="svc-item"><div class="svc-name">Business Growth Training &amp; Strategic Workshops</div><div class="svc-desc">Equip your team with the frameworks, skills, and strategic insights needed to accelerate business growth and market expansion.</div></li>
+            <li class="svc-item"><div class="svc-name">New Business Technical Assistance &amp; Startup Consulting</div><div class="svc-desc">Hands-on guidance for new ventures &mdash; from entity formation and business planning through early operations and market entry.</div></li>
+            <li class="svc-item"><div class="svc-name">Business Expansion &amp; Market Growth Support</div><div class="svc-desc">Identify, cultivate, and structure strategic partnerships and market entry strategies that expand organizational capacity and reach.</div></li>
+            <li class="svc-item"><div class="svc-name">Business Operations Systems Development</div><div class="svc-desc">Build the operational infrastructure &mdash; processes, systems, and workflows &mdash; needed to scale efficiently and sustainably.</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section section-gray" style="padding-top:14px;padding-bottom:14px;">
+    <div class="section-inner">
+      <p style="font-size:13px;color:var(--text-muted);margin:0;line-height:1.9;">
+        <strong style="color:var(--navy);font-family:'Merriweather',serif;">PPRP Innovations</strong> is headquartered in <strong>Omaha, Nebraska</strong>, serving clients across 16+ U.S. states.
+        &nbsp;&bull;&nbsp; <a href="tel:7572097229" style="color:var(--blue);">(757) 209-7229</a>
+        &nbsp;&bull;&nbsp; <a href="mailto:info@pprpinnovations.com" style="color:var(--blue);">info@pprpinnovations.com</a>
+        &nbsp;&bull;&nbsp; Minority-Owned Federal Contractor
+        &nbsp;&bull;&nbsp; UEI: <span class="mono">HUD6EFHKM7N7</span>
+        &nbsp;&bull;&nbsp; CAGE: <span class="mono">9DRJ3</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <div class="cta-band-inner">
+      <div><h2>Launch Your Next Initiative</h2><p>PPRP Innovations provides the strategic frameworks to take your ideas from concept to impact.</p></div>
+      <a href="/contact" class="btn btn-primary">Let's Build Together</a>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer" role="contentinfo">
+      <div class="footer-inner container">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <a class="site-logo" href="/" aria-label="PPRP Innovations &ndash; go to home page">
+              <img src="/logo-wordmark.png" alt="PPRP Innovations" width="160" height="40" loading="lazy">
+            </a>
+          </div>
+          <p class="footer-tagline">Data Driven Solutions for Evidence Based Results</p>
+          <p class="footer-desc">A minority-owned federal contractor specializing in program evaluation, strategic planning, and data analytics.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a class="footer-link" href="/data-analytics">Data Management &amp; Analytics</a></li>
+            <li><a class="footer-link" href="/program-evaluation">Performance Measurement</a></li>
+            <li><a class="footer-link" href="/strategic-planning">Strategy &amp; Planning</a></li>
+            <li><a class="footer-link" href="/discovery-research">Discovery &amp; User Research</a></li>
+            <li><a class="footer-link" href="/new-product-development">New Product Development</a></li>
+            <li><a class="footer-link" href="/innovation-consulting">Innovation Development</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Organization</h4>
+          <ul>
+            <li><a class="footer-link" href="/about">About PPRP Innovations</a></li>
+            <li><a class="footer-link" href="/contact">Contact Us</a></li>
+            <li><a class="footer-link" href="/locations">Service Areas</a></li>
+            <li><a class="footer-link" href="/privacy-policy">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            <p>Omaha, Nebraska 68114</p>
+            <p><a href="tel:+17572097229">(757) 209-7229</a></p>
+            <p><a href="mailto:info@pprpinnovations.com">info@pprpinnovations.com</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>&copy; 2026 PPRP Innovations LLC. All rights reserved.</span>
+          <span>UEI: HUD6EFHKM7N7 &bull; CAGE: 9DRJ3</span>
+        </div>
+      </div>
+    </footer>
+<script>function toggleNav(){var o=document.querySelector('.site-nav').classList.toggle('nav-open');document.querySelector('.nav-toggle').setAttribute('aria-expanded',o?'true':'false');}
+</script>
+</body>
+</html>
