@@ -4,12 +4,13 @@
 SAM.gov UEI: HUD6EFHKM7N7. CAGE: 9DRJ3. Phone: (757) 209-7229. Email: info@pprpinnovations.com
 
 ## Services
-- [Data Management & Analytics](https://pprpinnovations.com/data-analytics): Data management and analytics consulting for public agencies and nonprofits: data governance, Power BI and Tableau dashboards, and clear reporting.
-- [Performance Measurement & Evaluation](https://pprpinnovations.com/program-evaluation): Program evaluation and performance measurement for agencies and nonprofits: logic models, KPIs, outcome evaluation and quality improvement.
-- [Strategy & Strategic Planning](https://pprpinnovations.com/strategic-planning): Strategic planning consulting that turns priorities into a workable plan: facilitation, process improvement and measures you can track over time.
+- [Data Management & Analytics](https://pprpinnovations.com/data-analytics): Data analytics services in Omaha, Nebraska: Power BI and Tableau dashboards, data integration, data quality and reporting for agencies and nonprofits.
+- [Performance Measurement & Evaluation](https://pprpinnovations.com/program-evaluation): Performance measurement consulting and program evaluation in Omaha, Nebraska: logic models, KPIs, outcome evaluation and grant reporting.
+- [Strategy & Strategic Planning](https://pprpinnovations.com/strategic-planning): Strategic planning consultants in Omaha, Nebraska. We facilitate your plan, set measurable goals and build the business or marketing plan behind it.
 - [Discovery & User Research](https://pprpinnovations.com/discovery-research): Discovery and user research for public programs: stakeholder analysis, needs assessments, interviews and research design that inform decisions.
-- [New Product & Business Development](https://pprpinnovations.com/new-product-development): New product and business development support: market research, proof of concept, launch planning and the Practical Guidance series for entrepreneurs.
+- [New Product & Business Development](https://pprpinnovations.com/new-product-development): New product consulting: market research, proof of concept, launch planning and business development, plus the Practical Guidance series for founders.
 - [Innovation Development](https://pprpinnovations.com/innovation-consulting): Innovation development consulting: idea generation, rapid prototyping, proof-of-concept testing and building a culture that supports new ideas.
+- [Data Strategy Consulting in Omaha](https://pprpinnovations.com/data-strategy-consulting-omaha)
 
 ## Company
 - [About](https://pprpinnovations.com/about)

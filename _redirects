@@ -67,7 +67,7 @@
 /consulting-services-houston /locations/tx/houston-strategic-planning 301
 /consulting-services-kansas-city /locations/mo/kansas-city-strategic-planning 301
 /consulting-services-lincoln /locations/ne/lincoln-strategic-planning 301
-/consulting-services-omaha /locations/ne/omaha-strategic-planning 301
+/consulting-services-omaha /strategic-planning 301
 /consulting-services-richmond-va /locations/va/richmond-strategic-planning 301
 /consulting-services-st-louis /locations/mo/st-louis-strategic-planning 301
 /consulting-services-virginia-beach /locations/va/virginia-beach-strategic-planning 301
@@ -83,7 +83,7 @@
 /data-analytics-houston /locations/tx/houston-data-analytics 301
 /data-analytics-kansas-city /locations/mo/kansas-city-data-analytics 301
 /data-analytics-lincoln /locations/ne/lincoln-data-analytics 301
-/data-analytics-omaha /locations/ne/omaha-data-analytics 301
+/data-analytics-omaha /data-analytics 301
 /data-analytics-richmond-va /locations/va/richmond-data-analytics 301
 /data-analytics-st-louis /locations/mo/st-louis-data-analytics 301
 /data-analytics-virginia-beach /locations/va/virginia-beach-data-analytics 301
@@ -99,8 +99,11 @@
 /program-evaluation-houston /locations/tx/houston-strategic-planning 301
 /program-evaluation-kansas-city /locations/mo/kansas-city-strategic-planning 301
 /program-evaluation-lincoln /locations/ne/lincoln-strategic-planning 301
-/program-evaluation-omaha /locations/ne/omaha-strategic-planning 301
+/program-evaluation-omaha /program-evaluation 301
 /program-evaluation-richmond-va /locations/va/richmond-strategic-planning 301
 /program-evaluation-st-louis /locations/mo/st-louis-strategic-planning 301
 /program-evaluation-virginia-beach /locations/va/virginia-beach-strategic-planning 301
 /program-evaluation-washington-dc /locations/dc/washington-strategic-planning 301
+/locations/ne/omaha-data-analytics /data-analytics 301
+/locations/ne/omaha-strategic-planning /strategic-planning 301
+/locations/ne/omaha-innovation-consulting /innovation-consulting 301

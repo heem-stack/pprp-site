@@ -1430,6 +1430,8 @@ a.service-index-item:hover .si-title { color: var(--blue); }
 
 a.service-index-item{text-decoration:none;display:block}
 a.footer-link{text-decoration:none;display:inline-block}
+.service-index>.service-index-item:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:768px){.stats-strip>.stat-cell:last-child:nth-child(odd){grid-column:1/-1}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://pprpinnovations.com/#organization", "name": "PPRP Innovations", "legalName": "PPRP Innovations LLC", "url": "https://pprpinnovations.com/", "logo": "https://pprpinnovations.com/logo-wordmark.png", "image": "https://pprpinnovations.com/logo-wordmark.png", "telephone": "+1-757-209-7229", "email": "info@pprpinnovations.com", "foundingDate": "2016", "address": {"@type": "PostalAddress", "addressLocality": "Omaha", "addressRegion": "NE", "postalCode": "68114", "addressCountry": "US"}, "identifier": [{"@type": "PropertyValue", "name": "UEI", "value": "HUD6EFHKM7N7"}, {"@type": "PropertyValue", "name": "CAGE", "value": "9DRJ3"}]}, {"@type": "WebPage", "url": "https://pprpinnovations.com/privacy-policy", "name": "Privacy Policy | PPRP Innovations", "description": "How PPRP Innovations LLC collects, uses and protects information submitted through this website, and how to contact us about your data.", "about": {"@id": "https://pprpinnovations.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pprpinnovations.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://pprpinnovations.com/privacy-policy"}]}]}</script>
 </head>
@@ -1528,6 +1530,7 @@ a.footer-link{text-decoration:none;display:inline-block}
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
+            <li><a class="footer-link" href="/data-strategy-consulting-omaha">Data Strategy Consulting</a></li>
             <li><a class="footer-link" href="/data-analytics">Data Management &amp; Analytics</a></li>
             <li><a class="footer-link" href="/program-evaluation">Performance Measurement</a></li>
             <li><a class="footer-link" href="/strategic-planning">Strategy &amp; Planning</a></li>
