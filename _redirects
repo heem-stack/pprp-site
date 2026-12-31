@@ -107,3 +107,10 @@
 /locations/ne/omaha-data-analytics /data-analytics 301
 /locations/ne/omaha-strategic-planning /strategic-planning 301
 /locations/ne/omaha-innovation-consulting /innovation-consulting 301
+
+# Internal files removed from the site
+/cloudflare-security-playbook.md / 301
+/cloudflare_info.txt / 301
+/geo-keywords-matrix.txt / 301
+/seo-gap-report.md / 301
+/test_unit_integration.py / 301
